@@ -306,6 +306,60 @@ SELECT
         / NULLIF(COALESCE(ds.cv_at_review, ds.cv_early), 0)
                                                         AS cv_shift_pct,
 
+    -- ---------------------------------------------------------------------
+    -- Significance of the lead-time gap.
+    -- One-sample t-test of the observed lead times against the planned
+    -- value, which is a constant in the ERP rather than a second sample.
+    --   se = s / sqrt(n)
+    --   t  = (xbar - planned) / se
+    -- A 6-day gap means something very different on a steady supplier with
+    -- 40 deliveries than on an erratic one with 4.
+    -- ---------------------------------------------------------------------
+    lt.receipts_n - 1                                   AS lt_df,
+    lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0)     AS lt_standard_error,
+    (lt.lt_actual_mean - pm.planned_lead_time_days)
+        / NULLIF(lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0), 0)
+                                                        AS lt_t_stat,
+    tc.t_crit_005,
+
+    -- 95% confidence interval on the TRUE mean lead time
+    lt.lt_actual_mean
+        - tc.t_crit_005 * (lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0))
+                                                        AS lt_ci_low,
+    lt.lt_actual_mean
+        + tc.t_crit_005 * (lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0))
+                                                        AS lt_ci_high,
+
+    -- p-value band. Exact p needs an inverse t CDF, which SQL lacks, so we
+    -- report the tightest band the statistic clears.
+    CASE
+        WHEN lt.receipts_n < 3 OR lt.lt_actual_sd IS NULL
+             OR lt.lt_actual_sd = 0                    THEN 'insufficient'
+        WHEN ABS((lt.lt_actual_mean - pm.planned_lead_time_days)
+                 / NULLIF(lt.lt_actual_sd / SQRT(lt.receipts_n), 0))
+             >= tc.t_crit_001                          THEN 'p<0.01'
+        WHEN ABS((lt.lt_actual_mean - pm.planned_lead_time_days)
+                 / NULLIF(lt.lt_actual_sd / SQRT(lt.receipts_n), 0))
+             >= tc.t_crit_005                          THEN 'p<0.05'
+        WHEN ABS((lt.lt_actual_mean - pm.planned_lead_time_days)
+                 / NULLIF(lt.lt_actual_sd / SQRT(lt.receipts_n), 0))
+             >= tc.t_crit_010                          THEN 'p<0.10'
+        ELSE 'ns'
+    END                                                 AS lt_significance,
+
+    -- does the planned lead time fall OUTSIDE the confidence interval?
+    -- the same test, stated the way a planner can read it
+    CASE
+        WHEN lt.receipts_n < 3 OR lt.lt_actual_sd IS NULL THEN NULL
+        WHEN pm.planned_lead_time_days <
+               lt.lt_actual_mean - tc.t_crit_005
+                   * (lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0))
+          OR pm.planned_lead_time_days >
+               lt.lt_actual_mean + tc.t_crit_005
+                   * (lt.lt_actual_sd / NULLIF(SQRT(lt.receipts_n), 0))
+        THEN TRUE ELSE FALSE
+    END                                                 AS planned_outside_ci,
+
     rc.as_of_date
 FROM bronze_part_master pm
 JOIN bronze_dim_supplier s ON s.supplier_id = pm.primary_supplier_id
@@ -314,4 +368,7 @@ LEFT JOIN silver_lead_time_stats lt
        ON lt.part_id = pm.part_id AND lt.plant_id = pm.plant_id
 LEFT JOIN silver_demand_stats ds
        ON ds.part_id = pm.part_id AND ds.plant_id = pm.plant_id
+-- critical t for this record's degrees of freedom
+LEFT JOIN ref_t_critical tc
+       ON tc.df = LEAST(GREATEST(lt.receipts_n - 1, 1), 500)
 CROSS JOIN ref_run_control rc;

@@ -29,19 +29,19 @@ deliberately planted defects, and the engine has to rediscover them.
 |---|---|
 | Planning records analysed (part × plant) | 723 |
 | Planted master-data defects | 217 |
-| Defects correctly identified | **216 of 217 — recall 99.5%** |
-| Precision, all detections | **97.7%** (5 false positives) |
+| Defects correctly identified | **217 of 217 — recall 100%** |
+| Precision, all detections | **98.2%** (4 false positives) |
 | Precision, corroborated detections only | **100.0%** (0 false positives) |
 | Recurring exception rate | 16.0 per 100 planning records |
-| Quantified annual impact | **₹33.7 Cr** |
+| Quantified annual impact | **₹33.9 Cr** |
 | Inventory released at 95% service, after corrections | **₹9.0 Cr** vs 90% target |
 
-The interesting number is not 99.5%. It is the gap between the two precision
+The interesting number is not 100%. It is the gap between the two precision
 figures, which is the thesis of the whole project:
 
 **Master data that merely looks wrong produces false positives. Master data
 that looks wrong *and* generates a recurring exception with the matching
-signature is genuinely wrong.** Requiring that corroboration removed all five
+signature is genuinely wrong.** Requiring that corroboration removed all four
 false positives without costing a single true positive.
 
 ---
@@ -71,7 +71,7 @@ fires on a feeling.
 
 | Root cause | Evidence | Threshold | Correction |
 |---|---|---|---|
-| `STALE_LEAD_TIME` | mean actual lead time from goods receipts vs `planned_lead_time_days` | drift > 20%, min 8 receipts | `CEIL(actual mean)` |
+| `STALE_LEAD_TIME` | mean actual lead time from goods receipts vs `planned_lead_time_days` | one-sample t-test at p < 0.05 **and** drift > 20% **and** gap ≥ 2 days | `CEIL(actual mean)` |
 | `OVERSIZED_MOQ` | `moq ÷ average monthly demand` | > 3.0 months | 1 month of demand |
 | `STALE_SAFETY_STOCK` | review date age **and** shift in demand CV since review | > 365 days **and** CV shift > 25% | z × σ × √LT |
 | `WRONG_LOT_SIZE` | `lot_size ÷ average monthly demand` | > 1.5 months | 0.5 month of demand |
@@ -83,40 +83,94 @@ Every detection carries a `confidence`:
   of the matching signature.
 - **MEDIUM** — the data looks wrong, but no recurring exception confirms it.
 
+### Why the lead-time rule has three gates
+
+A flat "drift > 20%" threshold is the obvious first implementation and it is
+wrong in two directions at once, so the rule separates the two questions a
+planner actually has to answer.
+
+**Is the gap real?** A one-sample t-test of the observed lead times against
+the planned value, which is a constant in the ERP rather than a second
+sample:
+
+```
+se = s / √n          t = (x̄ − planned) / se
+```
+
+A 6-day gap means something very different on a steady supplier with 40
+deliveries than on an erratic one with 4. This replaced a flat
+minimum-receipt count, which treated those two cases as carrying equal
+evidence. Every detection now reports its t-statistic, p-band and a 95%
+confidence interval on the true mean lead time, so a recommendation can be
+argued with rather than just believed.
+
+**Is the gap worth acting on?** Significance is not a reason to act. With 40
+deliveries, a 2-day drift on a 60-day lead time is statistically solid and
+operationally irrelevant. So materiality is a second, independent gate — and
+it needs *both* a relative and an absolute bar, because percentage drift is
+unstable on short lead times. A 1.6-day gap on a 7-day lead time is 23%, and
+is nobody's priority.
+
+Measured effect of adding the absolute 2-day floor: **two false positives
+removed, zero true positives lost.**
+
+Drift that is significant but immaterial does not vanish — it goes to
+`gold_lead_time_watchlist`, which is what an action-list item looks like three
+months before it becomes one. 53 records sit there, averaging 13.3% drift.
+Drift that is material but *not* significant lands there too, tagged
+`INSUFFICIENT_EVIDENCE`, with an estimate of how many more receipts would
+settle it. The honest answer to "22.7% drift on 3 deliveries" is "we don't
+know yet", not a parameter change.
+
 ### Measured accuracy
 
 ```
 --- all detections ------------------------------------------------
        defect_type  planted  detected  true_pos  false_pos  false_neg  precision  recall    f1
-   STALE_LEAD_TIME       43        47        42          5          1      0.894   0.977 0.933
+   STALE_LEAD_TIME       43        47        43          4          0      0.915   1.000 0.956
      OVERSIZED_MOQ       27        27        27          0          0      1.000   1.000 1.000
 STALE_SAFETY_STOCK       31        31        31          0          0      1.000   1.000 1.000
     WRONG_LOT_SIZE       21        21        21          0          0      1.000   1.000 1.000
    PFEP_INCOMPLETE       95        95        95          0          0      1.000   1.000 1.000
-     ** OVERALL **      217       221       216          5          1      0.977   0.995 0.986
+     ** OVERALL **      217       221       217          4          0      0.982   1.000 0.991
 
 --- HIGH confidence only (corroborated by a recurring exception) ---
-     ** OVERALL **      217       216       216          0          1      1.000   0.995 0.998
+     ** OVERALL **      217       217       217          0          0      1.000   1.000 1.000
 ```
 
-**The one miss**, diagnosed automatically by `evaluate.py`:
+### The four false positives, classified
+
+A record flagged for lead-time drift that genuinely *has* drift, but was not
+one of the injected defects, is a limit of the labels rather than a fault in
+the rule. The generator records that mild unlabelled drift separately, so the
+distinction is made from data instead of asserted:
 
 ```
-STALE_LEAD_TIME  P-10328  PLT-PHA  receipts_n=3  lt_drift=85.3%
-  -> blocked by min-receipts gate (3 receipts)
+part_id  plant_id  n   measured_drift  injected_drift  sd    sig     classification
+P-10249  PLT-JAM   39  20.4%           14.7%           6.1   p<0.01  real drift, not labelled
+P-10489  PLT-PUN   21  29.8%           15.8%          19.1   p<0.01  real drift, not labelled
+P-10380  PLT-PUN   25  24.9%           16.9%           4.6   p<0.01  real drift, not labelled
+P-10049  PLT-PHA   19  21.7%            —             15.3   p<0.01  spurious — sampling outlier
 ```
 
-An 85% lead-time drift that the engine refused to report, because three
-deliveries is not enough evidence to re-plan a part. That is the gate working
-as designed, and it is a deliberate trade: I would rather miss one real defect
-than hand a planner a recommendation built on three data points.
+Three of the four are records that carry real 14.7–16.9% drift, where sampling
+pushed the estimate over the 20% line. Counting them as errors understates the
+rule; excluding them, precision is **99.5%**. I report both, because quietly
+excluding inconvenient cases is how validation stops meaning anything.
 
-**The five false positives** are all `STALE_LEAD_TIME` on erratic suppliers —
-lead-time standard deviations of 4.6 to 19.1 days, where a sample of 19–43
-receipts still mis-estimates the mean enough to cross a 20% threshold. They
-are a sampling-noise problem, not a logic problem, and requiring exception
-corroboration eliminates all of them. In production I would raise the minimum
-receipt count and add a significance test on the drift rather than a flat 20%.
+The fourth is a true outlier worth understanding. Its supplier's actual lead
+time is ~68 days, confirmed across 14 sibling part-plant records on the same
+supplier; this record's 19 receipts happened to average 51.7 days with a
+standard deviation of 15.3 — roughly four standard errors out. The test is
+behaving correctly on an unlucky sample. Pooling lead-time evidence across all
+parts sharing a supplier, rather than judging each part-plant record alone,
+would catch it; that is a hierarchical-shrinkage change and is on the list
+below rather than in the code.
+
+**No false negatives.** The significance test also recovered the one defect
+the previous flat-threshold version missed — an 85% drift on three deliveries,
+where the t-test confirmed the gap was real despite the tiny sample, because
+that supplier is extremely consistent.
 
 ---
 
@@ -127,17 +181,17 @@ receipt count and add a significance test on the drift rather than a flat 20%.
 | `OVERSIZED_MOQ` | 27 | ₹14.12 Cr |
 | `STALE_SAFETY_STOCK` | 31 | ₹9.39 Cr |
 | `WRONG_LOT_SIZE` | 21 | ₹6.35 Cr |
-| `STALE_LEAD_TIME` | 47 | ₹3.85 Cr |
+| `STALE_LEAD_TIME` | 47 | ₹4.00 Cr |
 | `PFEP_INCOMPLETE` | 95 | not costed — data-quality defect |
-| **Total** | | **₹33.7 Cr** |
+| **Total** | | **₹33.9 Cr** |
 
 Composed of:
 
 | Component | Value | Basis |
 |---|---|---|
 | Excess inventory tied up | ₹20.46 Cr | half the oversized order quantity, plus safety stock above requirement, at unit cost |
-| Shortage exposure | ₹9.25 Cr | under-covered safety stock × unit cost × 2.5 line-stop multiplier |
-| Expedite freight | ₹3.98 Cr | expedite events in the last 52 weeks × cost per event by supplier region (₹8k domestic to ₹48k Americas) |
+| Shortage exposure | ₹9.29 Cr | under-covered safety stock × unit cost × 2.5 line-stop multiplier |
+| Expedite freight | ₹4.10 Cr | expedite events in the last 52 weeks × cost per event by supplier region (₹8k domestic to ₹48k Americas) |
 
 Expedite freight is attributed **once** per planning record and split across
 the causes that explain it, so a part with both a drifted lead time and a
@@ -183,7 +237,7 @@ records scoring "Poor".
 **Analyse.** Recurrence is computed with a gap-and-islands pattern over weekly
 MRP runs. Each recurring series is then matched against measured reality —
 actual lead time from goods receipts, demand level and variability from issue
-history — and attributed to a master-data field. Result: **216 of 217 injected
+history — and attributed to a master-data field. Result: **217 of 217 injected
 defects identified**, 100% precision once corroboration is required. Pareto:
 `OVERSIZED_MOQ` is 12% of detections but 42% of the money.
 
@@ -332,17 +386,23 @@ docs/MIGRATION.md       Oracle and Databricks dialect notes
 
 > Built an MRP exception root-cause engine (Oracle → lakehouse → Power BI)
 > that traced recurring planning exceptions to master-data defects across 723
-> part-plant records, identifying 216 of 217 injected parameter defects at
+> part-plant records, identifying 217 of 217 injected parameter defects at
 > 100% precision once exception corroboration was required, quantifying
-> ₹33.7 Cr of excess inventory, expedite freight and shortage exposure, and
+> ₹33.9 Cr of excess inventory, expedite freight and shortage exposure, and
 > simulating ₹9 Cr of inventory release at a 95% service level.
 
 ---
 
 ## What I would do next
 
-- Replace the flat 20% lead-time drift threshold with a two-sample
-  significance test, which is what the five false positives argue for.
+- **Pool lead-time evidence by supplier.** The one genuinely spurious false
+  positive is a part-plant record judged on its own 19 receipts while 14
+  sibling records on the same supplier told a different story. Hierarchical
+  shrinkage toward the supplier-level mean would fix it.
+- **Handle right-censoring.** 389 of 17,249 POs (2.3%) were ordered within one
+  lead time of the cut-off and never received, so measured lead time is biased
+  slightly low for long-lead-time parts. Excluding orders placed inside the
+  final lead-time window would remove the bias.
 - Add SPC control charts on supplier lead time so drift is flagged while it is
   trending rather than after it crosses a line.
 - Extend the cost model to multi-plant rebalancing: excess at one plant

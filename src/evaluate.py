@@ -123,11 +123,17 @@ def diagnose_misses(con, truth: pd.DataFrame, pred: pd.DataFrame) -> pd.DataFram
             ROUND(p.cv_shift_pct * 100, 1)        AS cv_shift_pct,
             COALESCE(CASE
                 WHEN m.defect_type = 'STALE_LEAD_TIME'
-                     AND p.receipts_n < 8
-                     THEN 'blocked by min-receipts gate (' || p.receipts_n || ' receipts)'
+                     AND (p.lt_significance NOT IN ('p<0.05','p<0.01')
+                          OR NOT p.planned_outside_ci)
+                     THEN 'not significant: ' || p.receipts_n
+                          || ' receipts, 95% CI ' || ROUND(p.lt_ci_low,1)
+                          || '-' || ROUND(p.lt_ci_high,1)
+                          || 'd still contains planned '
+                          || p.planned_lead_time_days || 'd'
                 WHEN m.defect_type = 'STALE_LEAD_TIME'
-                     THEN 'measured drift ' || ROUND(p.lt_drift_pct*100,1)
-                          || '% fell under the 20% threshold'
+                     THEN 'significant but immaterial: drift '
+                          || ROUND(p.lt_drift_pct*100,1)
+                          || '% is under the 20% action threshold'
                 WHEN m.defect_type = 'STALE_SAFETY_STOCK'
                      AND p.ss_review_age_days <= 365
                      THEN 'review date not yet older than 365 days'
@@ -200,24 +206,82 @@ def main() -> None:
         )
     ]
     if len(fps):
-        print("\n--- FALSE POSITIVES ------------------------------------------------")
+        print("\n--- FALSE POSITIVES, CLASSIFIED ------------------------------------")
+        print("    Not every miss-label is a logic error. A record flagged for")
+        print("    lead-time drift that genuinely HAS drift, but was not one of")
+        print("    the injected defects, is a limit of the labels rather than a")
+        print("    fault in the rule. unlabelled_drift.csv records those, so the")
+        print("    distinction can be made from data instead of asserted.\n")
+
+        nd_path = os.path.join(C.DATA_DIR, "unlabelled_drift.csv")
+        if os.path.exists(nd_path):
+            con.register("nd_tbl", pd.read_csv(nd_path))
+        else:
+            con.register(
+                "nd_tbl",
+                pd.DataFrame(
+                    columns=["part_id", "plant_id", "unlabelled_drift_pct"]
+                ),
+            )
+
         con.register("fp_tbl", fps[["part_id", "plant_id", "root_cause_code"]])
+        fp_detail = con.execute(
+            """
+            SELECT
+                f.root_cause_code,
+                f.part_id,
+                f.plant_id,
+                p.receipts_n,
+                ROUND(p.lt_drift_pct * 100, 1)              AS measured_drift_pct,
+                ROUND(nd.unlabelled_drift_pct * 100, 1)     AS real_drift_pct,
+                ROUND(p.lt_actual_sd, 1)                    AS lt_sd,
+                p.lt_significance,
+                CASE
+                    WHEN nd.part_id IS NOT NULL
+                    THEN 'REAL DRIFT, NOT LABELLED (' ||
+                         ROUND(nd.unlabelled_drift_pct * 100, 1) || '% injected)'
+                    ELSE 'SPURIOUS - sampling noise'
+                END                                         AS classification
+            FROM fp_tbl f
+            JOIN silver_planning_record p
+              ON p.part_id = f.part_id AND p.plant_id = f.plant_id
+            LEFT JOIN nd_tbl nd
+              ON nd.part_id = f.part_id AND nd.plant_id = f.plant_id
+            ORDER BY classification, p.receipts_n
+            """
+        ).df()
+        print(fp_detail.to_string(index=False))
+
+        n_real = int((fp_detail["classification"].str.startswith("REAL")).sum())
+        n_spurious = len(fp_detail) - n_real
         print(
-            con.execute(
-                """
-                SELECT f.root_cause_code, f.part_id, f.plant_id,
-                       p.receipts_n,
-                       ROUND(p.lt_drift_pct*100,1) AS lt_drift_pct,
-                       ROUND(p.lt_actual_mean,1)   AS lt_actual_mean,
-                       p.planned_lead_time_days,
-                       ROUND(p.lt_actual_sd,1)     AS lt_actual_sd
-                FROM fp_tbl f
-                JOIN silver_planning_record p
-                  ON p.part_id=f.part_id AND p.plant_id=f.plant_id
-                ORDER BY f.root_cause_code, p.receipts_n
-                """
-            ).df().to_string(index=False)
+            f"\n    {n_real} of {len(fp_detail)} false positives are records with"
+            f" genuine but unlabelled drift;\n    {n_spurious} are spurious."
         )
+        fp_detail.to_csv(
+            os.path.join(C.GOLD_DIR, "gold_model_false_positives.csv"), index=False
+        )
+
+    # ---- what the two gates each contributed ---------------------------
+    print("\n--- LEAD-TIME GATES ------------------------------------------------")
+    print(
+        con.execute(
+            """
+            SELECT watch_reason,
+                   COUNT(*)                        AS records,
+                   ROUND(AVG(lt_drift_pct), 1)     AS avg_drift_pct,
+                   ROUND(AVG(receipts_n), 1)       AS avg_receipts,
+                   ROUND(AVG(receipts_needed_est)) AS avg_receipts_needed
+            FROM gold_lead_time_watchlist
+            GROUP BY watch_reason
+            ORDER BY records DESC
+            """
+        ).df().to_string(index=False)
+    )
+    print(
+        "\n    MONITOR               = real drift, under the 20% action bar"
+        "\n    INSUFFICIENT_EVIDENCE = drift looks large, CI too wide to act on"
+    )
 
     # ---- persist for the Power BI "Control" page -----------------------
     os.makedirs(C.GOLD_DIR, exist_ok=True)

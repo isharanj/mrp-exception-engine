@@ -1,0 +1,5 @@
+root_cause_code,part_id,plant_id,receipts_n,measured_drift_pct,real_drift_pct,lt_sd,lt_significance,classification
+STALE_LEAD_TIME,P-10249,PLT-JAM,39,20.4,14.7,6.1,p<0.01,"REAL DRIFT, NOT LABELLED (14.7% injected)"
+STALE_LEAD_TIME,P-10489,PLT-PUN,21,29.8,15.8,19.1,p<0.01,"REAL DRIFT, NOT LABELLED (15.8% injected)"
+STALE_LEAD_TIME,P-10380,PLT-PUN,25,24.9,16.9,4.6,p<0.01,"REAL DRIFT, NOT LABELLED (16.9% injected)"
+STALE_LEAD_TIME,P-10049,PLT-PHA,19,21.7,,15.3,p<0.01,SPURIOUS - sampling noise

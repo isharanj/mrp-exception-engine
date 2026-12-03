@@ -98,6 +98,8 @@ WITH base AS (
         COALESCE(rp.rec_resched_out, 0)  AS rec_resched_out,
         COALESCE(rp.messages_52w, 0)     AS messages_52w,
         rc.lead_time_drift_threshold,
+        rc.lead_time_drift_days_threshold,
+        rc.lead_time_monitor_threshold,
         rc.lead_time_min_receipts,
         rc.moq_months_threshold,
         rc.lot_size_months_threshold,
@@ -125,16 +127,33 @@ SELECT
     END                                                     AS confidence,
     'lead_time_drift_pct'                                   AS evidence_metric,
     ROUND(lt_drift_pct * 100, 1)                            AS evidence_value,
-    'actual mean ' || ROUND(lt_actual_mean, 1) || 'd over ' || receipts_n
-        || ' receipts vs planned ' || planned_lead_time_days || 'd'
+    'actual mean ' || ROUND(lt_actual_mean, 1) || 'd (95% CI '
+        || ROUND(lt_ci_low, 1) || '-' || ROUND(lt_ci_high, 1) || ') over '
+        || receipts_n || ' receipts vs planned '
+        || planned_lead_time_days || 'd; drift '
+        || ROUND(lt_drift_pct * 100, 1) || '%, t='
+        || ROUND(lt_t_stat, 2) || ' ' || lt_significance
                                                             AS evidence_detail,
     CAST(planned_lead_time_days AS VARCHAR)                 AS current_setting,
     CAST(CAST(CEIL(lt_actual_mean) AS INTEGER) AS VARCHAR)  AS recommended_setting,
     'planned_lead_time_days'                                AS parameter_name,
     messages_52w
 FROM base
+-- GATE 1  evidence: enough deliveries to compute a sample SD at all
 WHERE receipts_n >= lead_time_min_receipts
+-- GATE 2  significance: the gap is distinguishable from sampling noise.
+--         Replaces a flat minimum-receipt count, which treated a steady
+--         supplier and an erratic one as carrying equal evidence.
+  AND planned_outside_ci
+  AND lt_significance IN ('p<0.05', 'p<0.01')
+-- GATE 3  materiality: the gap is big enough to be worth re-planning.
+--         Significance alone is not a reason to act; with 40 deliveries a
+--         2-day drift on a 60-day lead time is significant and irrelevant.
+--         Both a relative AND an absolute bar, because percentage drift is
+--         unstable on short lead times: 1.6 days on a 7-day lead time is
+--         23% and still not worth anyone's afternoon.
   AND lt_drift_pct > lead_time_drift_threshold
+  AND ABS(lt_gap_days) >= lead_time_drift_days_threshold
 
 UNION ALL
 
@@ -235,6 +254,99 @@ FROM base
 WHERE pack_size IS NULL
    OR storage_location IS NULL
    OR delivery_frequency IS NULL;
+
+-- ---------------------------------------------------------------------------
+-- 3.2b  LEAD-TIME WATCHLIST  (the Control phase, and an honesty mechanism)
+--
+--       Two kinds of drift that deliberately do NOT reach the action list:
+--
+--       MONITOR  - significant and real, but below the 20% materiality bar.
+--                  Not worth re-planning today; worth watching, because this
+--                  is what an action-list item looks like three months
+--                  before it becomes one.
+--
+--       INSUFFICIENT_EVIDENCE
+--                - the measured gap is large but the confidence interval is
+--                  too wide to act on, almost always a part with very few
+--                  deliveries. The honest answer is "we don't know yet, go
+--                  get more data", not a parameter change.
+--
+--       Keeping these out of gold_root_cause is what stops the action list
+--       filling up with items a planner cannot defend.
+-- ---------------------------------------------------------------------------
+CREATE OR REPLACE TABLE gold_lead_time_watchlist AS
+SELECT
+    p.part_id,
+    p.plant_id,
+    p.plant_name,
+    p.commodity,
+    p.abc_class,
+    p.planner_id,
+    p.supplier_id,
+    p.supplier_name,
+    p.supplier_country,
+    p.supplier_region,
+    p.reliability_tier,
+
+    p.planned_lead_time_days,
+    ROUND(p.lt_actual_mean, 1)                      AS lt_actual_mean,
+    ROUND(p.lt_actual_sd, 1)                        AS lt_actual_sd,
+    p.receipts_n,
+    ROUND(p.lt_drift_pct * 100, 1)                  AS lt_drift_pct,
+    ROUND(p.lt_t_stat, 2)                           AS lt_t_stat,
+    p.lt_significance,
+    ROUND(p.lt_ci_low, 1)                           AS lt_ci_low,
+    ROUND(p.lt_ci_high, 1)                          AS lt_ci_high,
+    ROUND(p.lt_standard_error, 2)                   AS lt_standard_error,
+
+    CASE
+        WHEN p.lt_drift_pct > rc.lead_time_drift_threshold
+             AND (p.lt_significance NOT IN ('p<0.05', 'p<0.01')
+                  OR NOT p.planned_outside_ci)
+        THEN 'INSUFFICIENT_EVIDENCE'
+        ELSE 'MONITOR'
+    END                                             AS watch_reason,
+
+    CASE
+        WHEN p.lt_drift_pct > rc.lead_time_drift_threshold
+             AND (p.lt_significance NOT IN ('p<0.05', 'p<0.01')
+                  OR NOT p.planned_outside_ci)
+        THEN 'measured drift ' || ROUND(p.lt_drift_pct * 100, 1)
+             || '% but only ' || p.receipts_n
+             || ' receipts; 95% CI ' || ROUND(p.lt_ci_low, 1) || '-'
+             || ROUND(p.lt_ci_high, 1) || 'd still contains planned '
+             || p.planned_lead_time_days || 'd'
+        ELSE 'drift ' || ROUND(p.lt_drift_pct * 100, 1) || '% is '
+             || p.lt_significance || ' but under the 20% action threshold'
+    END                                             AS watch_detail,
+
+    -- how many more deliveries would be needed to resolve an
+    -- insufficient-evidence case at the current observed effect size
+    CASE
+        WHEN ABS(p.lt_actual_mean - p.planned_lead_time_days) > 0
+        THEN CEIL(
+                POWER(
+                    1.96 * p.lt_actual_sd
+                    / ABS(p.lt_actual_mean - p.planned_lead_time_days), 2
+                )
+             )
+        ELSE NULL
+    END                                             AS receipts_needed_est
+FROM silver_planning_record p
+CROSS JOIN ref_run_control rc
+WHERE p.receipts_n >= 2
+  AND p.lt_drift_pct IS NOT NULL
+  AND (
+        -- significant but immaterial
+        (p.lt_drift_pct > rc.lead_time_monitor_threshold
+         AND p.lt_drift_pct <= rc.lead_time_drift_threshold
+         AND p.lt_significance IN ('p<0.05', 'p<0.01')
+         AND p.planned_outside_ci)
+     OR -- material but not significant
+        (p.lt_drift_pct > rc.lead_time_drift_threshold
+         AND (p.lt_significance NOT IN ('p<0.05', 'p<0.01')
+              OR NOT p.planned_outside_ci))
+      );
 
 -- ---------------------------------------------------------------------------
 -- 3.3  Cost impact per detected root cause

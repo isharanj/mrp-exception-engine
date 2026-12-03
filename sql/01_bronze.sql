@@ -38,6 +38,13 @@ SELECT * FROM read_csv_auto('{BRONZE}/supplier_scorecard.csv', header = true);
 -- Reference data used by the engine
 -- ---------------------------------------------------------------------------
 
+-- Two-tailed critical t values by degrees of freedom, used by the lead-time
+-- drift significance test. Precomputed in Python (scipy) because SQL has no
+-- inverse t-distribution; the engine only compares |t| to a column, so the
+-- test ports to Oracle and Databricks unchanged.
+CREATE OR REPLACE TABLE ref_t_critical AS
+SELECT * FROM read_csv_auto('{BRONZE}/ref_t_critical.csv', header = true);
+
 -- z-multiplier per target service level (normal inverse CDF, precomputed
 -- because DuckDB/Oracle SQL has no norm.ppf)
 CREATE OR REPLACE TABLE ref_service_level_z (
@@ -70,7 +77,9 @@ SELECT DATE '{AS_OF}'                   AS as_of_date,
        0.22                             AS inventory_carrying_rate,
        2.5                              AS shortage_penalty_multiplier,
        0.20                             AS lead_time_drift_threshold,
-       8                                AS lead_time_min_receipts,
+       2.0                              AS lead_time_drift_days_threshold,
+       0.10                             AS lead_time_monitor_threshold,
+       3                                AS lead_time_min_receipts,
        3.0                              AS moq_months_threshold,
        1.5                              AS lot_size_months_threshold,
        365                              AS ss_review_stale_days,

@@ -89,8 +89,28 @@ N_NATURAL_DRIFT = 45
 # ---------------------------------------------------------------------------
 # Detection thresholds  (these are the "rules" of the root-cause engine)
 # ---------------------------------------------------------------------------
-LEAD_TIME_DRIFT_PCT      = 0.20   # |actual - planned| / planned
-LEAD_TIME_MIN_RECEIPTS   = 8      # don't judge a supplier on 2 deliveries
+# --- lead-time drift ------------------------------------------------------
+# Two gates, deliberately separate concerns:
+#
+#   1. SIGNIFICANCE. Is the gap between actual and planned lead time
+#      distinguishable from sampling noise, given this supplier's own
+#      variability and how many deliveries we have? One-sample t-test of the
+#      observed lead times against the planned value (a constant in the ERP).
+#      This replaces a flat minimum-receipt count: 8 steady deliveries and 8
+#      erratic ones carry very different amounts of evidence.
+#
+#   2. MATERIALITY. Is the gap big enough to be worth re-planning? A 2-day
+#      drift on a 60-day lead time can be highly significant with enough
+#      deliveries and still not worth a planner's afternoon. Significance
+#      without an effect size is how you generate noise.
+#
+# A detection needs BOTH. Drift that is significant but below the action
+# threshold goes to a watchlist instead of the action list.
+LEAD_TIME_DRIFT_PCT      = 0.20   # materiality: action threshold, relative
+LEAD_TIME_DRIFT_DAYS     = 2.0    # materiality: action threshold, absolute
+LEAD_TIME_MONITOR_PCT    = 0.10   # materiality: watchlist threshold
+LEAD_TIME_ALPHA          = 0.05   # significance level, two-tailed
+LEAD_TIME_MIN_RECEIPTS   = 3      # bare floor: need n>=3 for a sample SD
 MOQ_MONTHS_OF_DEMAND     = 3.0    # MOQ > 3x average monthly demand
 LOT_SIZE_MONTHS_DEMAND   = 1.5    # lot size > 1.5x average monthly demand
 SS_REVIEW_STALE_DAYS     = 365    # safety stock not reviewed in over a year

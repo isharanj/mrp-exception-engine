@@ -36,6 +36,7 @@ Create one surrogate key and use it as the only relationship column.
 | `fct_recurrence` | `silver_exception_recurrence.csv` | fact | part × plant × type |
 | `fct_model_accuracy` | `gold_model_accuracy.csv` | fact | defect type × operating point |
 | `fct_lead_time` | `silver_lead_time_stats.csv` | fact | part × plant |
+| `fct_watchlist` | `gold_lead_time_watchlist.csv` | fact | part × plant |
 | `fct_supplier_scorecard` | `bronze_supplier_scorecard.csv` | fact | supplier × quarter |
 
 ### Relationships
@@ -449,6 +450,8 @@ DIVIDE (
 | KPI row | 3 × Card | `Recurring Exceptions per 100 Records`, `PFEP Health Score`, `Drift Alert` |
 | Trend | Line chart | Axis `dim_date[Month]`, Values `Exception Messages`, split by `dim_exception_type[direction]` |
 | Drift watch | Table | `supplier_name`, `lt_recent_mean`, `lt_prior_mean`, `Drift Re-emerging` (% format), `Drift Alert` — conditional icon on the alert |
+| **Watchlist** | Table, from `gold_lead_time_watchlist.csv` | `part_id`, `plant_name`, `supplier_name`, `lt_drift_pct`, `lt_ci_low`–`lt_ci_high`, `lt_significance`, `watch_reason`, `watch_detail`, `receipts_needed_est`. Slice by `watch_reason` |
+| Watchlist KPIs | 2 × Card | `COUNTROWS` filtered to `watch_reason = "MONITOR"` and to `"INSUFFICIENT_EVIDENCE"` |
 | Supplier OTD | Line chart | Axis `fct_supplier_scorecard[quarter]`, Values `Supplier OTD %`, legend `dim_supplier[region]` |
 | Accuracy | Table + slicer | `fct_model_accuracy` with the `operating_point` slicer; show `precision`, `recall`, `f1` by `defect_type` |
 

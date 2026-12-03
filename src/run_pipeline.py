@@ -20,6 +20,7 @@ GOLD_EXPORTS = [
     "gold_root_cause",
     "gold_cost_impact_ranked",
     "gold_action_list",
+    "gold_lead_time_watchlist",
     "gold_exception_heatmap",
     "gold_whatif_service_level",
     "gold_pfep_health",

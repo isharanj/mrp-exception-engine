@@ -346,6 +346,9 @@ def build_part_master(
                 "_annual_value": annual_value,
                 # private columns the engine must not read
                 "_true_lead_time_days": true_lt,
+                # how far planned was deliberately moved off true, so the
+                # evaluation can quantify unlabelled drift on healthy records
+                "_lt_planned_factor": factor,
                 "_lead_time_sigma_days": float(sup["lead_time_sigma_days"]),
                 "_avg_weekly": float(r["avg_weekly"]),
                 "_sd_weekly_post": float(r["sd_weekly_post"]),
@@ -527,6 +530,28 @@ def make_exceptions(rng: np.random.Generator, pm: pd.DataFrame) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 # 7. second source: supplier scorecards (CSV / Excel in the real world)
 # ---------------------------------------------------------------------------
+def make_t_critical() -> pd.DataFrame:
+    """
+    Two-tailed critical t values by degrees of freedom.
+
+    SQL has no inverse t-distribution, exactly as it has no inverse normal,
+    so the critical values are precomputed here and shipped as reference data.
+    The engine then only has to compare |t| against a column, which keeps the
+    test portable to Oracle and Databricks unchanged.
+    """
+    from scipy.stats import t as tdist
+
+    dfs = list(range(1, 501))
+    return pd.DataFrame(
+        {
+            "df": dfs,
+            "t_crit_010": [round(float(tdist.ppf(1 - 0.10 / 2, d)), 6) for d in dfs],
+            "t_crit_005": [round(float(tdist.ppf(1 - 0.05 / 2, d)), 6) for d in dfs],
+            "t_crit_001": [round(float(tdist.ppf(1 - 0.01 / 2, d)), 6) for d in dfs],
+        }
+    )
+
+
 def make_scorecards(
     rng: np.random.Generator, suppliers: pd.DataFrame, receipts: pd.DataFrame,
     pos: pd.DataFrame
@@ -629,6 +654,7 @@ def main() -> None:
         "demand_history": demand,
         "mrp_exception_messages": exceptions,
         "supplier_scorecard": scorecards,
+        "ref_t_critical": make_t_critical(),
     }
     for name, df in out.items():
         path = os.path.join(C.BRONZE_DIR, f"{name}.csv")
@@ -638,6 +664,21 @@ def main() -> None:
     gt_path = os.path.join(C.DATA_DIR, "ground_truth.csv")
     ground_truth.to_csv(gt_path, index=False)
     print(f"      wrote ground_truth            {len(ground_truth):>8,} rows")
+
+    # Records carrying mild, UNLABELLED lead-time drift. These are not planted
+    # defects and must not be detected, but they do have real drift, so when
+    # the engine flags one it is a labelling limitation rather than a logic
+    # error. evaluate.py uses this to classify false positives honestly.
+    nd = pm.loc[
+        pm["_natural_drift"],
+        ["part_id", "plant_id", "planned_lead_time_days",
+         "_true_lead_time_days", "_lt_planned_factor"],
+    ].copy()
+    nd["unlabelled_drift_pct"] = (nd["_lt_planned_factor"] - 1.0).abs().round(4)
+    nd = nd.rename(columns={"_true_lead_time_days": "true_lead_time_days"})
+    nd = nd.drop(columns=["_lt_planned_factor"])
+    nd.to_csv(os.path.join(C.DATA_DIR, "unlabelled_drift.csv"), index=False)
+    print(f"      wrote unlabelled_drift        {len(nd):>8,} rows")
 
     print("\nPlanted defect summary (what the engine must rediscover):")
     print(ground_truth["defect_type"].value_counts().to_string())
