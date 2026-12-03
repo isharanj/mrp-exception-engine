@@ -1,0 +1,724 @@
+part_id,plant_id,plant_name,commodity,abc_class,planner_id,supplier_id,supplier_name,supplier_region,completeness_score,accuracy_score,pfep_health_score,pfep_health_band,pack_size,storage_location,delivery_frequency,planned_lead_time_days,moq,lot_size,safety_stock_qty,ss_review_age_days,lt_drift_pct,moq_months_of_demand,messages_52w,recurring_type_count
+P-10150,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-01,SUP-0019,Adams Zuniga and Wong,Domestic,45,40,85,At risk,20.0,PHA-2B-18,,21,1173,610,233,186,0.3,1.53,5,0
+P-10421,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-02,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,20.0,JAM-2D-59,WEEKLY,19,364,75,58,152,8.0,1.23,5,0
+P-10021,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-03,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,50.0,PHA-6B-33,WEEKLY,41,1065,180,152,84,8.0,1.55,5,0
+P-10033,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-04,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,20.0,PHA-2A-53,FORTNIGHTLY,10,768,399,60,287,2.5,1.16,4,0
+P-10024,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,200.0,PUN-6B-20,MONTHLY,21,345,457,82,270,0.6,0.56,2,0
+P-10033,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,200.0,PUN-5A-93,DAILY,9,942,187,48,223,4.9,1.46,4,0
+P-10148,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-07,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,40,100,Healthy,20.0,PUN-3B-46,2X_WEEK,10,544,751,111,199,0.0,0.69,3,0
+P-10024,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,200.0,PHA-6C-15,2X_WEEK,21,326,321,85,140,3.1,0.58,6,0
+P-10271,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-09,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,10.0,PUN-5B-93,MONTHLY,23,1156,712,158,148,13.6,1.53,3,0
+P-10174,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-10,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,10.0,PUN-5D-40,MONTHLY,37,774,454,196,39,0.7,1.52,5,0
+P-10024,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-11,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,200.0,JAM-1D-51,2X_WEEK,21,748,444,76,217,2.7,1.42,1,0
+P-10310,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-12,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,20.0,PHA-4D-49,DAILY,45,338,263,231,49,1.7,0.57,8,0
+P-10008,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-01,SUP-0050,Harris Collins and Carney,APAC,60,30,90,Healthy,10.0,PUN-5C-46,2X_WEEK,44,903,287,176,550,1.2,1.5,32,1
+P-10329,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-02,SUP-0021,Gray-Mayo,Domestic,30,40,70,At risk,,,DAILY,19,143,197,36,163,5.3,0.54,4,0
+P-10214,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-03,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,24.0,JAM-7A-22,DAILY,19,855,219,116,92,14.0,1.56,9,0
+P-10359,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-04,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,48.0,PHA-1D-43,DAILY,36,211,142,86,117,13.1,0.93,6,0
+P-10155,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,100.0,PUN-1A-48,MONTHLY,56,330,342,183,108,2.4,0.41,5,0
+P-10104,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-06,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,20.0,JAM-8C-85,2X_WEEK,20,356,165,58,31,5.9,1.39,3,0
+P-10104,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-07,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,45,40,85,At risk,,PUN-7A-27,WEEKLY,20,116,224,71,203,5.8,0.46,8,0
+P-10100,PLT-PUN,Pune Engine Plant,Piston,A,PLN-08,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,48.0,PUN-3B-69,MONTHLY,23,706,531,222,150,13.8,0.75,8,0
+P-10037,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-09,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,48.0,PUN-1B-16,DAILY,46,304,45,87,168,17.3,1.4,9,0
+P-10471,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,SUP-0048,Martin Rose and Obrien,APAC,15,40,55,Poor,,,,52,172,166,72,79,1.0,0.67,7,0
+P-10198,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-11,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,50.0,PHA-2A-19,2X_WEEK,7,196,456,77,246,3.6,0.41,8,0
+P-10174,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-12,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,100.0,PHA-2D-45,MONTHLY,38,501,191,179,122,0.1,1.27,6,0
+P-10155,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-01,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,100.0,PHA-5C-77,WEEKLY,55,307,440,168,139,1.2,0.42,5,0
+P-10392,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-02,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,40,100,Healthy,50.0,PHA-5B-91,WEEKLY,12,366,146,56,82,6.4,1.38,6,0
+P-10313,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-03,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,20.0,PHA-8B-57,FORTNIGHTLY,23,415,468,190,122,12.1,0.63,6,0
+P-10471,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-04,SUP-0048,Martin Rose and Obrien,APAC,60,40,100,Healthy,20.0,JAM-1C-10,MONTHLY,51,276,174,79,122,9.9,1.12,11,0
+P-10198,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,200.0,PUN-5B-63,MONTHLY,8,215,441,85,185,7.8,0.48,5,0
+P-10166,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,SUP-0023,Perez Inc,Domestic,30,40,70,At risk,200.0,,,9,695,410,85,115,9.4,0.92,10,0
+P-10131,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-07,SUP-0002,Doyle Ltd,Domestic,60,30,90,Healthy,24.0,PHA-8D-27,DAILY,9,4208,433,79,49,3.7,6.22,70,3
+P-10199,PLT-PUN,Pune Engine Plant,Piston,A,PLN-08,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,50.0,PUN-8D-49,2X_WEEK,53,621,931,195,30,1.7,0.61,3,0
+P-10487,PLT-JAM,Jamshedpur Components,Piston,A,PLN-09,SUP-0042,George Group,Europe,60,40,100,Healthy,100.0,JAM-3B-17,WEEKLY,52,1447,744,313,291,6.0,1.46,5,0
+P-10456,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,20.0,PHA-3B-55,MONTHLY,17,312,133,78,211,7.8,1.07,1,0
+P-10174,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-11,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,48.0,JAM-7A-37,DAILY,42,345,94,196,52,8.2,0.94,9,0
+P-10199,PLT-JAM,Jamshedpur Components,Piston,A,PLN-12,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,100.0,JAM-2C-16,FORTNIGHTLY,54,1416,939,192,281,3.1,1.43,5,0
+P-10310,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-01,SUP-0045,Arroyo Miller and Tucker,Europe,60,25,85,At risk,10.0,JAM-5B-75,MONTHLY,44,2349,1435,198,35,11.9,5.48,71,3
+P-10192,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-02,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,20.0,PUN-6D-13,FORTNIGHTLY,7,236,84,53,101,4.8,0.88,7,0
+P-10278,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-03,SUP-0002,Doyle Ltd,Domestic,45,40,85,At risk,100.0,PUN-2B-98,,8,121,160,16,47,13.5,0.71,3,0
+P-10347,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-04,SUP-0018,Flowers Martin and Kelly,Domestic,60,25,85,At risk,100.0,PHA-1C-53,2X_WEEK,11,136,191,35,117,30.5,0.66,44,2
+P-10092,PLT-PUN,Pune Engine Plant,Piston,A,PLN-05,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,50.0,PUN-3B-16,2X_WEEK,57,671,506,213,235,7.3,0.79,8,0
+P-10359,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-06,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,50.0,PUN-3A-20,MONTHLY,38,162,123,83,296,6.6,0.88,2,0
+P-10301,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-07,SUP-0012,Dudley Group,Domestic,60,15,75,At risk,100.0,PUN-6D-54,DAILY,13,196,153,33,499,62.8,1.21,43,2
+P-10426,PLT-JAM,Jamshedpur Components,Piston,A,PLN-08,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,50.0,JAM-7A-71,FORTNIGHTLY,49,1398,797,172,265,3.7,1.36,12,0
+P-10072,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-09,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,100.0,PUN-3A-34,DAILY,20,248,224,66,39,11.3,0.89,4,0
+P-10038,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-10,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,200.0,PUN-1B-69,MONTHLY,52,698,359,297,51,2.1,0.99,6,0
+P-10091,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-11,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,10.0,JAM-7C-49,2X_WEEK,29,179,122,38,121,5.4,0.87,4,0
+P-10252,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-12,SUP-0012,Dudley Group,Domestic,45,40,85,At risk,24.0,PHA-7B-53,,20,226,34,44,92,12.0,1.51,6,0
+P-10344,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-01,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,100.0,PHA-2D-92,FORTNIGHTLY,54,515,324,121,259,5.7,1.56,3,0
+P-10152,PLT-PHA,Phaltan Megasite,Piston,A,PLN-02,SUP-0026,Wilkerson-Day,Domestic,45,40,85,At risk,,PHA-6D-85,DAILY,23,1136,457,108,90,9.0,1.42,6,0
+P-10376,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-03,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,20.0,JAM-6A-26,2X_WEEK,7,162,197,36,181,2.7,0.74,3,0
+P-10354,PLT-PHA,Phaltan Megasite,Piston,A,PLN-04,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,50.0,PHA-8B-95,MONTHLY,16,1426,940,148,22,7.7,1.34,9,0
+P-10202,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-05,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,48.0,PUN-8B-35,2X_WEEK,15,109,133,43,58,1.1,0.54,10,0
+P-10294,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-06,SUP-0002,Doyle Ltd,Domestic,60,40,100,Healthy,200.0,PUN-4C-56,DAILY,9,197,166,32,104,8.9,1.17,6,0
+P-10237,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-07,SUP-0046,Spence PLC,Europe,45,40,85,At risk,,PUN-5C-70,MONTHLY,56,145,53,77,60,1.4,0.77,6,0
+P-10326,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-08,SUP-0022,Watts Robinson and Nguyen,Domestic,15,40,55,Poor,,,,8,162,190,22,126,9.2,0.68,3,0
+P-10097,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-09,SUP-0060,Gomez-Jenkins,EMEA,60,30,90,Healthy,100.0,PUN-4D-90,FORTNIGHTLY,40,570,287,148,454,4.2,1.5,41,2
+P-10408,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,SUP-0008,Henderson Ramirez and Lewis,Domestic,15,40,55,Poor,,,,9,156,106,19,158,12.1,1.04,8,0
+P-10341,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-11,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,24.0,PHA-6B-14,FORTNIGHTLY,57,83,174,103,200,6.3,0.4,8,0
+P-10398,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-12,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,100.0,JAM-2B-51,MONTHLY,20,189,56,22,198,2.8,1.0,2,0
+P-10406,PLT-PUN,Pune Engine Plant,Piston,A,PLN-01,SUP-0003,Mcclain Miller and Henderson,Domestic,45,40,85,At risk,10.0,,FORTNIGHTLY,9,426,526,105,289,3.5,0.41,7,0
+P-10289,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-02,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,24.0,JAM-7B-22,2X_WEEK,54,192,54,68,299,0.5,1.27,5,0
+P-10320,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-03,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,10.0,JAM-8B-76,WEEKLY,20,250,85,52,97,0.2,1.06,6,0
+P-10311,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-04,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,200.0,PUN-7D-39,DAILY,14,340,108,74,297,6.4,1.23,3,0
+P-10465,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-05,SUP-0035,Dyer Potter and Mack,Europe,60,30,90,Healthy,100.0,JAM-7D-68,FORTNIGHTLY,62,399,82,159,449,6.4,1.11,42,2
+P-10456,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-06,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,10.0,JAM-8A-61,2X_WEEK,17,346,81,61,174,16.1,1.55,8,0
+P-10056,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,30,90,Healthy,10.0,PUN-3A-76,2X_WEEK,20,6252,805,153,259,10.0,7.21,68,3
+P-10112,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-08,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,20.0,JAM-7A-35,DAILY,9,148,80,22,195,1.0,0.55,8,0
+P-10437,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-09,SUP-0054,Robinson Jones and Welch,Americas,15,40,55,Poor,,,,39,274,49,70,23,1.9,1.33,4,0
+P-10289,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-10,SUP-0047,Anderson Group,Europe,60,30,90,Healthy,50.0,PUN-6B-65,MONTHLY,52,912,98,63,277,18.6,6.65,57,3
+P-10035,PLT-JAM,Jamshedpur Components,Piston,A,PLN-11,SUP-0042,George Group,Europe,45,40,85,At risk,100.0,JAM-7A-24,,52,477,708,246,34,6.3,0.52,4,0
+P-10086,PLT-PUN,Pune Engine Plant,Piston,A,PLN-12,SUP-0052,Walker LLC,APAC,60,30,90,Healthy,20.0,PUN-4D-29,2X_WEEK,30,714,297,155,480,5.2,1.16,35,2
+P-10104,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-01,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,15,40,55,Poor,,,,20,249,159,47,85,0.3,1.51,11,0
+P-10232,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,SUP-0035,Dyer Potter and Mack,Europe,60,25,85,At risk,48.0,JAM-7B-81,MONTHLY,36,332,274,123,241,77.5,0.84,61,2
+P-10452,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-03,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,10.0,JAM-1A-10,FORTNIGHTLY,53,144,76,102,72,1.5,0.78,3,0
+P-10451,PLT-JAM,Jamshedpur Components,Piston,A,PLN-04,SUP-0008,Henderson Ramirez and Lewis,Domestic,15,40,55,Poor,,,,10,898,349,158,296,9.1,1.06,4,0
+P-10392,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-05,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,40,100,Healthy,50.0,JAM-6D-12,FORTNIGHTLY,12,96,38,34,208,6.0,0.55,6,0
+P-10216,PLT-JAM,Jamshedpur Components,Piston,A,PLN-06,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,100.0,JAM-4C-50,2X_WEEK,52,1363,220,293,78,2.2,1.51,6,0
+P-10263,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-07,SUP-0059,Lee-Davis,Americas,30,40,70,At risk,,PHA-2B-18,,67,234,58,60,179,2.1,1.39,2,0
+P-10118,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,SUP-0049,Hickman Ltd,APAC,60,25,85,At risk,200.0,PHA-7A-49,MONTHLY,55,735,509,122,143,38.1,1.36,55,2
+P-10085,PLT-JAM,Jamshedpur Components,Piston,A,PLN-09,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,30,90,Healthy,200.0,JAM-7A-91,WEEKLY,10,4872,517,101,161,13.3,7.36,65,3
+P-10182,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-10,SUP-0017,James Group,Domestic,60,40,100,Healthy,200.0,JAM-3D-23,WEEKLY,20,325,128,55,275,16.9,1.33,5,0
+P-10423,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-11,SUP-0051,Brooks Lam and Hayes,APAC,60,40,100,Healthy,50.0,PUN-2A-81,FORTNIGHTLY,49,224,165,93,96,3.7,1.1,5,0
+P-10489,PLT-PUN,Pune Engine Plant,Piston,A,PLN-12,SUP-0036,Rodriguez-Graham,Europe,60,25,85,At risk,48.0,PUN-3C-98,FORTNIGHTLY,46,923,492,417,166,29.8,1.08,11,0
+P-10318,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-01,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,20.0,JAM-4A-96,DAILY,17,213,123,48,235,1.0,0.82,5,0
+P-10371,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-02,SUP-0027,Baker and Sons,Domestic,60,25,85,At risk,50.0,PHA-3C-75,WEEKLY,21,295,1092,82,508,1.0,1.17,76,4
+P-10201,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-03,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,24.0,JAM-3D-37,FORTNIGHTLY,8,231,34,16,183,10.8,1.59,2,0
+P-10169,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-04,SUP-0039,Harrell LLC,Europe,60,40,100,Healthy,24.0,JAM-7B-78,FORTNIGHTLY,41,129,30,24,151,3.5,1.17,2,0
+P-10439,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-05,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,200.0,JAM-1A-82,WEEKLY,9,135,123,18,95,4.4,0.72,3,0
+P-10354,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,200.0,PUN-6A-11,MONTHLY,18,666,243,113,224,5.9,0.82,7,0
+P-10434,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-07,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,20.0,PHA-4B-77,WEEKLY,9,609,428,69,125,2.2,1.19,4,0
+P-10022,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-08,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,10.0,PHA-6C-96,FORTNIGHTLY,51,98,112,48,174,7.4,0.41,4,0
+P-10070,PLT-PHA,Phaltan Megasite,Piston,A,PLN-09,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,100.0,PHA-7C-98,MONTHLY,43,1364,1062,155,51,9.7,1.27,5,0
+P-10042,PLT-JAM,Jamshedpur Components,Piston,A,PLN-10,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,50.0,JAM-4D-52,2X_WEEK,65,1599,984,183,80,1.9,1.6,3,0
+P-10155,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-11,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,20.0,JAM-8C-80,2X_WEEK,53,655,331,104,278,0.3,1.5,5,0
+P-10201,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-12,SUP-0022,Watts Robinson and Nguyen,Domestic,60,25,85,At risk,48.0,PHA-4D-42,MONTHLY,5,126,95,15,31,48.5,0.91,52,2
+P-10305,PLT-PHA,Phaltan Megasite,Piston,A,PLN-01,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,50.0,PHA-7A-12,MONTHLY,22,612,532,196,28,1.5,0.65,5,0
+P-10113,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-02,SUP-0031,Burton Ltd,Europe,60,30,90,Healthy,48.0,PHA-8A-92,2X_WEEK,55,584,143,183,618,1.2,1.6,40,2
+P-10237,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-03,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,24.0,PHA-4B-65,FORTNIGHTLY,53,97,75,59,237,3.7,0.72,4,0
+P-10241,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-04,SUP-0030,Snyder Campos and Callahan,Europe,60,30,90,Healthy,200.0,PUN-7B-83,DAILY,57,132,206,89,616,5.7,0.53,37,2
+P-10068,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-05,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,24.0,PHA-5A-59,FORTNIGHTLY,21,315,53,55,68,11.4,1.53,11,0
+P-10042,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0059,Lee-Davis,Americas,60,30,90,Healthy,200.0,PUN-6B-78,2X_WEEK,67,1185,578,142,526,3.3,1.27,46,2
+P-10398,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-07,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,30,90,Healthy,48.0,PHA-4B-12,DAILY,21,639,104,17,168,1.9,4.64,74,3
+P-10492,PLT-PHA,Phaltan Megasite,Piston,A,PLN-08,SUP-0021,Gray-Mayo,Domestic,60,30,90,Healthy,48.0,PHA-2B-48,FORTNIGHTLY,18,860,284,94,541,13.5,1.44,38,2
+P-10299,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-09,SUP-0019,Adams Zuniga and Wong,Domestic,60,40,100,Healthy,50.0,JAM-6B-84,2X_WEEK,21,175,240,117,280,1.1,0.47,2,0
+P-10473,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-10,SUP-0040,Romero Gonzalez and Brooks,Europe,60,25,85,At risk,48.0,PHA-4D-19,DAILY,32,496,172,86,72,31.8,1.32,46,2
+P-10164,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-11,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,30,90,Healthy,20.0,JAM-7A-28,MONTHLY,21,190,40,30,498,2.7,1.49,50,2
+P-10123,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-12,SUP-0037,Smith-Bowen,Europe,60,40,100,Healthy,10.0,PUN-6C-61,WEEKLY,59,268,92,80,151,7.0,0.85,7,0
+P-10496,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-01,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,20.0,JAM-3D-43,FORTNIGHTLY,54,166,157,72,293,2.1,1.04,5,0
+P-10160,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-02,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,24.0,PHA-7A-15,DAILY,21,180,35,35,132,10.8,1.33,2,0
+P-10159,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-03,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,48.0,PHA-6C-19,MONTHLY,15,231,163,59,252,0.8,1.0,6,0
+P-10001,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-04,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,100.0,JAM-8D-75,MONTHLY,47,188,102,60,175,4.4,1.06,5,0
+P-10319,PLT-PHA,Phaltan Megasite,Piston,A,PLN-05,SUP-0038,Baker Mason and White,Europe,60,25,85,At risk,20.0,PHA-8D-18,2X_WEEK,38,681,899,295,56,41.0,0.67,50,2
+P-10026,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,48.0,PUN-1A-16,FORTNIGHTLY,20,557,265,132,289,4.2,0.79,3,0
+P-10391,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-07,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,50.0,PHA-8B-68,DAILY,56,300,146,71,27,0.0,1.59,1,0
+P-10410,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-08,SUP-0034,Frazier Inc,Europe,30,40,70,At risk,,,DAILY,52,358,230,88,72,4.1,1.47,7,0
+P-10001,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,10.0,PHA-7B-17,DAILY,44,145,158,60,106,3.4,0.83,6,0
+P-10121,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-11,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,20.0,JAM-6A-27,FORTNIGHTLY,18,102,28,39,67,8.2,0.75,4,0
+P-10473,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-12,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,24.0,JAM-6D-98,MONTHLY,43,485,89,115,202,4.0,1.37,4,0
+P-10462,PLT-PUN,Pune Engine Plant,Piston,A,PLN-01,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,100.0,PUN-8D-23,2X_WEEK,12,814,747,97,138,3.4,0.88,4,0
+P-10439,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-02,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,200.0,PUN-3A-45,WEEKLY,8,87,154,15,39,0.5,0.56,4,0
+P-10432,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-03,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,20.0,JAM-1C-16,MONTHLY,21,1595,557,180,127,1.4,0.96,5,0
+P-10238,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-04,SUP-0007,Blake and Sons,Domestic,60,25,85,At risk,10.0,PUN-3D-71,2X_WEEK,32,245,124,69,62,36.3,1.19,55,2
+P-10067,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-05,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,200.0,PHA-2C-32,DAILY,10,1329,505,172,247,7.8,0.73,5,0
+P-10391,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-06,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,20.0,JAM-2C-42,2X_WEEK,53,228,142,66,68,8.3,1.3,9,0
+P-10012,PLT-PHA,Phaltan Megasite,Piston,A,PLN-07,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,48.0,PHA-4C-70,MONTHLY,20,1092,455,114,275,2.4,1.04,8,0
+P-10336,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-08,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,200.0,PUN-5D-95,FORTNIGHTLY,20,226,145,31,237,0.6,1.47,5,0
+P-10395,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-09,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,24.0,PUN-6D-27,MONTHLY,21,75,37,19,184,7.9,0.62,2,0
+P-10160,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-10,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,15,40,55,Poor,,,,20,88,71,28,211,2.2,0.73,6,0
+P-10258,PLT-PHA,Phaltan Megasite,Piston,A,PLN-11,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,24.0,PHA-4B-74,MONTHLY,17,331,470,94,206,7.7,0.57,3,0
+P-10318,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-12,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,100.0,PHA-6B-49,2X_WEEK,17,255,100,35,41,10.5,1.28,4,0
+P-10371,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-01,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,24.0,PUN-8A-13,WEEKLY,19,280,119,51,70,9.2,1.45,2,0
+P-10500,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,SUP-0051,Brooks Lam and Hayes,APAC,15,40,55,Poor,,,,51,170,85,69,116,0.6,0.85,3,0
+P-10206,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-03,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,50.0,PHA-2A-39,MONTHLY,19,203,81,47,291,3.1,0.98,2,0
+P-10109,PLT-PUN,Pune Engine Plant,Piston,A,PLN-04,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,50.0,PUN-5C-38,DAILY,14,718,370,63,178,1.7,1.14,2,0
+P-10346,PLT-PHA,Phaltan Megasite,Piston,A,PLN-05,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,48.0,PHA-2C-37,DAILY,8,578,372,49,216,4.9,1.3,4,0
+P-10492,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,50.0,PUN-3A-62,MONTHLY,20,409,354,138,249,16.6,0.81,5,0
+P-10455,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-07,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,20.0,PHA-5B-91,2X_WEEK,45,156,174,88,37,2.8,0.72,6,0
+P-10154,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-08,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,50.0,PUN-1D-56,DAILY,40,164,124,46,230,8.5,1.14,5,0
+P-10342,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-09,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,50.0,JAM-8C-43,FORTNIGHTLY,20,84,44,24,133,1.5,0.71,5,0
+P-10475,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-10,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,200.0,JAM-7C-67,FORTNIGHTLY,18,290,150,47,213,0.7,1.45,11,0
+P-10343,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-11,SUP-0029,Ross Robinson and Bright,Domestic,60,25,85,At risk,24.0,PHA-1A-17,DAILY,17,186,130,25,35,29.2,0.97,51,2
+P-10352,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-12,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,100.0,PUN-2A-52,DAILY,41,77,117,50,63,1.1,0.55,6,0
+P-10405,PLT-JAM,Jamshedpur Components,Piston,A,PLN-01,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,40,100,Healthy,24.0,JAM-7C-53,MONTHLY,10,513,215,46,281,2.1,1.22,1,0
+P-10475,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-02,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,20.0,PHA-2A-87,MONTHLY,18,165,136,53,242,6.0,0.83,2,0
+P-10402,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-03,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,10.0,PUN-8C-31,DAILY,45,168,116,49,200,6.4,1.16,9,0
+P-10002,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-04,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,10.0,PHA-7C-34,DAILY,41,127,86,33,197,9.9,1.02,7,0
+P-10292,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-05,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,50.0,PHA-8D-87,WEEKLY,8,173,88,16,120,7.8,1.44,1,0
+P-10164,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-06,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,20.0,PHA-7C-68,WEEKLY,20,92,83,20,296,9.8,0.88,6,0
+P-10422,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-07,SUP-0048,Martin Rose and Obrien,APAC,15,40,55,Poor,,,,51,114,153,88,184,2.5,0.71,4,0
+P-10309,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,48.0,PHA-5B-53,DAILY,10,134,164,55,166,1.3,0.4,2,0
+P-10337,PLT-JAM,Jamshedpur Components,Piston,A,PLN-09,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,48.0,JAM-6A-71,2X_WEEK,36,676,387,92,235,7.2,1.03,9,0
+P-10417,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-10,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,24.0,JAM-7C-26,FORTNIGHTLY,14,251,222,36,98,1.9,1.09,1,0
+P-10374,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-11,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,200.0,JAM-3D-17,2X_WEEK,47,158,83,53,144,19.3,1.41,6,0
+P-10113,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-12,SUP-0031,Burton Ltd,Europe,60,30,90,Healthy,200.0,JAM-3D-17,2X_WEEK,57,228,88,119,441,2.9,0.82,41,2
+P-10449,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-01,SUP-0055,Jones Inc,Americas,60,25,85,At risk,100.0,JAM-1D-38,MONTHLY,25,252,385,129,233,52.0,0.63,54,2
+P-10389,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,100.0,JAM-1A-84,2X_WEEK,19,179,123,20,246,5.3,1.11,5,0
+P-10238,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-03,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,24.0,PHA-1B-58,WEEKLY,20,281,53,43,107,2.7,1.56,5,0
+P-10325,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-04,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,48.0,PHA-4B-50,FORTNIGHTLY,53,2337,1127,307,124,2.0,1.57,9,0
+P-10343,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,SUP-0029,Ross Robinson and Bright,Domestic,15,40,55,Poor,,,,12,186,61,23,94,4.0,1.03,7,0
+P-10273,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,100.0,PUN-1C-61,WEEKLY,43,353,144,73,118,7.6,1.44,4,0
+P-10388,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-07,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,20.0,JAM-5B-77,MONTHLY,21,166,37,52,60,1.6,0.99,6,0
+P-10299,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-08,SUP-0019,Adams Zuniga and Wong,Domestic,60,40,100,Healthy,10.0,PUN-3B-86,FORTNIGHTLY,21,244,241,81,157,0.9,0.83,1,0
+P-10001,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-09,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,100.0,PUN-5C-58,WEEKLY,44,86,55,65,162,4.1,0.61,6,0
+P-10455,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-10,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,20.0,JAM-2A-37,WEEKLY,46,137,113,94,42,1.3,0.69,4,0
+P-10374,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-11,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,30,90,Healthy,24.0,PHA-6A-13,WEEKLY,55,94,32,40,545,0.3,0.87,45,2
+P-10121,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-12,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,100.0,PUN-1A-72,2X_WEEK,18,106,106,36,264,1.1,0.95,5,0
+P-10401,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-01,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,48.0,PHA-2A-73,MONTHLY,7,791,316,99,258,2.3,1.21,6,0
+P-10042,PLT-PHA,Phaltan Megasite,Piston,A,PLN-02,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,24.0,PHA-5D-79,FORTNIGHTLY,68,736,676,125,116,0.3,1.05,7,0
+P-10496,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-03,SUP-0058,Johnston Sanchez and Kennedy,Americas,45,40,85,At risk,200.0,,FORTNIGHTLY,54,112,95,71,98,1.9,0.9,7,0
+P-10383,PLT-PUN,Pune Engine Plant,Piston,A,PLN-04,SUP-0037,Smith-Bowen,Europe,60,40,100,Healthy,48.0,PUN-4C-44,DAILY,56,259,406,123,103,8.5,0.45,7,0
+P-10087,PLT-PHA,Phaltan Megasite,Valve,A,PLN-05,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,100.0,PHA-7A-29,MONTHLY,19,1599,1175,394,30,5.4,0.73,2,0
+P-10193,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-06,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,24.0,PUN-4A-94,DAILY,13,127,93,34,269,0.5,0.81,3,0
+P-10337,PLT-PHA,Phaltan Megasite,Piston,A,PLN-07,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,10.0,PHA-4B-17,2X_WEEK,39,793,234,89,214,6.7,1.31,4,0
+P-10258,PLT-PUN,Pune Engine Plant,Piston,A,PLN-08,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,48.0,PUN-7A-13,2X_WEEK,16,427,251,63,165,6.5,0.86,7,0
+P-10389,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-09,SUP-0016,Galloway-Wyatt,Domestic,60,25,85,At risk,100.0,PUN-3A-87,MONTHLY,29,229,118,20,269,32.4,1.53,48,2
+P-10464,PLT-PUN,Pune Engine Plant,Piston,A,PLN-10,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,10.0,PUN-6C-51,FORTNIGHTLY,8,494,158,25,28,7.4,1.35,7,0
+P-10032,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-11,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,48.0,PUN-3C-51,FORTNIGHTLY,14,271,352,83,186,5.2,0.55,7,0
+P-10027,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-12,SUP-0048,Martin Rose and Obrien,APAC,60,40,100,Healthy,48.0,PUN-4C-87,FORTNIGHTLY,49,702,408,122,68,14.3,1.07,2,0
+P-10197,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-01,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,100.0,JAM-2B-60,2X_WEEK,44,60,43,43,143,4.7,0.45,3,0
+P-10188,PLT-JAM,Jamshedpur Components,Valve,A,PLN-02,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,48.0,JAM-8B-47,2X_WEEK,56,1772,1072,626,165,3.6,0.86,5,0
+P-10486,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-03,SUP-0051,Brooks Lam and Hayes,APAC,60,40,100,Healthy,50.0,PUN-3D-41,2X_WEEK,51,666,426,96,108,0.4,1.35,4,0
+P-10129,PLT-PHA,Phaltan Megasite,Piston,A,PLN-04,SUP-0053,Chapman and Sons,Americas,60,30,90,Healthy,24.0,PHA-7A-87,WEEKLY,37,600,97,61,603,9.2,1.3,34,2
+P-10422,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-05,SUP-0048,Martin Rose and Obrien,APAC,60,40,100,Healthy,100.0,PHA-3B-97,MONTHLY,49,197,79,56,261,19.0,1.38,9,0
+P-10346,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,48.0,PUN-7C-33,WEEKLY,9,224,366,39,166,1.9,0.61,3,0
+P-10481,PLT-PUN,Pune Engine Plant,Valve,A,PLN-07,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,10.0,PUN-8B-94,DAILY,48,2089,1482,703,227,6.5,0.97,5,0
+P-10180,PLT-JAM,Jamshedpur Components,Valve,A,PLN-08,SUP-0049,Hickman Ltd,APAC,60,15,75,At risk,48.0,JAM-1A-33,WEEKLY,21,3256,1510,231,599,60.6,1.55,49,2
+P-10253,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-09,SUP-0059,Lee-Davis,Americas,60,35,95,Healthy,200.0,PUN-3D-29,DAILY,70,1534,7498,444,211,1.1,0.9,36,2
+P-10089,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-10,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,48.0,PHA-2D-13,FORTNIGHTLY,38,390,268,165,168,5.0,0.74,5,0
+P-10227,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-11,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,200.0,PUN-8A-31,FORTNIGHTLY,46,136,118,38,291,4.8,0.97,4,0
+P-10370,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-12,SUP-0049,Hickman Ltd,APAC,60,40,100,Healthy,10.0,PHA-3C-21,MONTHLY,34,56,74,20,283,4.5,0.75,3,0
+P-10315,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-01,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,20.0,JAM-7A-29,WEEKLY,13,103,82,27,224,1.9,0.98,6,0
+P-10286,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,SUP-0044,Allen-Allen,Europe,60,30,90,Healthy,50.0,JAM-7A-13,WEEKLY,39,1054,112,40,161,0.9,6.25,70,3
+P-10032,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-03,SUP-0011,Blair PLC,Domestic,45,40,85,At risk,48.0,,WEEKLY,14,705,432,80,142,9.0,1.56,3,0
+P-10309,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-04,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,100.0,JAM-5B-13,FORTNIGHTLY,9,293,205,38,185,9.7,1.04,5,0
+P-10443,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,SUP-0040,Romero Gonzalez and Brooks,Europe,15,40,55,Poor,,,,42,130,161,62,237,2.9,0.74,4,0
+P-10272,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-06,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,30,90,Healthy,10.0,JAM-7C-33,2X_WEEK,12,86,37,13,616,5.7,0.93,40,2
+P-10136,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,SUP-0029,Ross Robinson and Bright,Domestic,60,30,90,Healthy,24.0,PUN-2B-89,FORTNIGHTLY,12,249,253,32,415,2.6,0.73,42,2
+P-10393,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,SUP-0007,Blake and Sons,Domestic,15,40,55,Poor,,,,20,162,62,33,43,1.2,0.81,7,0
+P-10370,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-09,SUP-0049,Hickman Ltd,APAC,60,40,100,Healthy,48.0,JAM-7A-79,MONTHLY,35,113,37,22,144,3.6,1.55,8,0
+P-10196,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-10,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,48.0,JAM-4D-54,DAILY,14,717,176,55,98,5.7,1.56,4,0
+P-10404,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-11,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,10.0,PHA-1D-17,MONTHLY,53,470,141,214,294,1.5,0.7,7,0
+P-10188,PLT-PHA,Phaltan Megasite,Valve,A,PLN-12,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,50.0,PHA-7B-60,2X_WEEK,52,2627,1080,587,67,4.1,1.42,9,0
+P-10325,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-01,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,100.0,JAM-3A-46,2X_WEEK,56,813,635,274,150,7.3,0.65,4,0
+P-10146,PLT-PUN,Pune Engine Plant,Valve,A,PLN-02,SUP-0012,Dudley Group,Domestic,60,25,85,At risk,10.0,PUN-3C-50,2X_WEEK,13,1334,1913,175,24,59.4,0.67,52,2
+P-10036,PLT-PHA,Phaltan Megasite,Piston,A,PLN-03,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,100.0,PHA-2C-37,FORTNIGHTLY,67,620,184,215,291,2.1,1.29,2,0
+P-10288,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-04,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,10.0,JAM-3A-50,MONTHLY,45,114,88,39,94,1.1,0.71,2,0
+P-10040,PLT-JAM,Jamshedpur Components,Piston,A,PLN-05,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,24.0,JAM-6D-74,MONTHLY,8,351,144,71,191,1.5,0.96,5,0
+P-10317,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-06,SUP-0047,Anderson Group,Europe,45,40,85,At risk,,PUN-5D-20,DAILY,51,1568,814,304,185,0.7,1.3,5,0
+P-10105,PLT-PUN,Pune Engine Plant,Valve,A,PLN-07,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,20.0,PUN-1A-82,MONTHLY,20,1561,379,308,93,2.3,0.99,6,0
+P-10407,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-08,SUP-0059,Lee-Davis,Americas,60,35,95,Healthy,200.0,PUN-7A-77,DAILY,68,662,1599,223,47,3.1,1.07,42,2
+P-10482,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-09,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,20.0,PUN-1D-42,FORTNIGHTLY,18,67,34,18,218,4.1,0.67,3,0
+P-10415,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-10,SUP-0057,Washington Ryan and Cummings,Americas,60,25,85,At risk,10.0,JAM-1C-19,WEEKLY,59,746,191,255,184,25.2,1.5,50,2
+P-10004,PLT-JAM,Jamshedpur Components,Valve,A,PLN-11,SUP-0017,James Group,Domestic,60,40,100,Healthy,10.0,JAM-5C-96,DAILY,18,1720,1040,194,21,3.2,0.91,5,0
+P-10188,PLT-PUN,Pune Engine Plant,Valve,A,PLN-12,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,200.0,PUN-1A-25,DAILY,56,2146,747,486,90,0.3,1.25,2,0
+P-10383,PLT-JAM,Jamshedpur Components,Piston,A,PLN-01,SUP-0037,Smith-Bowen,Europe,15,40,55,Poor,,,,53,233,426,100,160,4.2,0.5,4,0
+P-10205,PLT-PUN,Pune Engine Plant,Piston,A,PLN-02,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,20.0,PUN-2C-22,MONTHLY,20,374,407,157,201,0.3,0.51,4,0
+P-10142,PLT-PHA,Phaltan Megasite,Piston,A,PLN-03,SUP-0056,Jones-Young,Americas,60,35,95,Healthy,20.0,PHA-4C-89,FORTNIGHTLY,40,574,2442,128,193,1.3,1.21,38,2
+P-10346,PLT-JAM,Jamshedpur Components,Piston,A,PLN-04,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,10.0,JAM-4B-70,FORTNIGHTLY,9,151,170,31,201,1.0,0.48,9,0
+P-10223,PLT-PUN,Pune Engine Plant,Piston,A,PLN-05,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,24.0,PUN-3D-71,MONTHLY,13,691,346,37,262,0.9,1.36,3,0
+P-10039,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,SUP-0040,Romero Gonzalez and Brooks,Europe,60,25,85,At risk,100.0,PUN-1A-85,DAILY,66,178,87,34,139,40.1,1.38,51,2
+P-10361,PLT-JAM,Jamshedpur Components,Valve,A,PLN-07,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,48.0,JAM-5A-75,DAILY,66,1292,1216,436,210,0.6,0.87,5,0
+P-10286,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-08,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,48.0,PUN-2B-12,2X_WEEK,39,81,91,39,234,4.7,0.55,4,0
+P-10227,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-09,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,100.0,PHA-7B-73,WEEKLY,48,187,103,36,283,4.4,1.56,4,0
+P-10211,PLT-PUN,Pune Engine Plant,Piston,A,PLN-10,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,24.0,PUN-8A-93,2X_WEEK,48,225,73,94,171,4.8,0.76,1,0
+P-10281,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-11,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,48.0,JAM-5C-76,WEEKLY,40,93,62,56,181,0.5,0.83,3,0
+P-10136,PLT-PHA,Phaltan Megasite,Piston,A,PLN-12,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,200.0,PHA-8C-68,DAILY,12,347,212,24,233,2.1,1.17,7,0
+P-10065,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-01,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,10.0,PHA-6C-38,WEEKLY,59,1499,455,351,297,11.1,1.1,4,0
+P-10004,PLT-PUN,Pune Engine Plant,Valve,A,PLN-02,SUP-0017,James Group,Domestic,60,30,90,Healthy,48.0,PUN-6C-24,MONTHLY,17,992,1092,163,419,1.7,0.57,39,2
+P-10095,PLT-PUN,Pune Engine Plant,Valve,A,PLN-03,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,48.0,PUN-6D-18,2X_WEEK,19,1176,1245,415,285,1.9,0.66,3,0
+P-10296,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-04,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,10.0,PUN-3B-78,DAILY,64,86,31,27,156,3.7,0.92,6,0
+P-10317,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-05,SUP-0047,Anderson Group,Europe,60,35,95,Healthy,10.0,PHA-1A-45,DAILY,52,1098,4966,268,280,9.6,1.08,43,2
+P-10219,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0013,Arnold Ltd,Domestic,15,40,55,Poor,,,,19,143,243,66,243,4.3,0.42,5,0
+P-10293,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-07,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,24.0,PHA-2A-41,FORTNIGHTLY,15,224,110,81,124,2.8,0.63,5,0
+P-10211,PLT-PHA,Phaltan Megasite,Piston,A,PLN-08,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,48.0,PHA-1B-41,DAILY,46,240,219,75,192,1.0,0.9,4,0
+P-10475,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-09,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,48.0,PUN-5C-85,DAILY,19,197,121,31,288,1.1,1.53,13,0
+P-10435,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-10,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,200.0,PUN-7B-41,MONTHLY,19,50,18,13,228,0.0,0.85,6,0
+P-10244,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-11,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,200.0,JAM-1D-24,FORTNIGHTLY,17,45,36,17,46,10.1,0.66,3,0
+P-10227,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-12,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,50.0,JAM-2C-47,FORTNIGHTLY,46,135,64,27,188,0.4,1.27,5,0
+P-10413,PLT-PUN,Pune Engine Plant,Piston,A,PLN-01,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,48.0,PUN-6B-15,FORTNIGHTLY,36,446,179,88,260,9.7,0.71,3,0
+P-10393,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-02,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,200.0,PUN-1C-79,WEEKLY,20,155,81,20,191,0.7,1.0,3,0
+P-10485,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-03,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,200.0,JAM-6B-51,WEEKLY,17,134,224,58,238,10.4,0.57,6,0
+P-10428,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-04,SUP-0059,Lee-Davis,Americas,60,25,85,At risk,24.0,JAM-6A-27,FORTNIGHTLY,42,2337,774,300,213,63.0,1.45,61,2
+P-10197,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-05,SUP-0050,Harris Collins and Carney,APAC,30,40,70,At risk,200.0,,,48,141,82,35,234,9.2,1.55,3,0
+P-10337,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,SUP-0054,Robinson Jones and Welch,Americas,60,25,85,At risk,100.0,PUN-4B-45,FORTNIGHTLY,22,368,276,50,201,58.7,0.89,45,2
+P-10281,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-07,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,10.0,PUN-1A-69,DAILY,40,69,28,42,199,2.2,0.73,4,0
+P-10401,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-08,SUP-0018,Flowers Martin and Kelly,Domestic,30,40,70,At risk,,,MONTHLY,8,298,147,86,163,10.7,0.69,3,0
+P-10273,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-09,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,200.0,JAM-2D-64,FORTNIGHTLY,42,84,105,49,41,0.6,0.53,5,0
+P-10363,PLT-PHA,Phaltan Megasite,Valve,A,PLN-10,SUP-0050,Harris Collins and Carney,APAC,60,25,85,At risk,50.0,PHA-3A-28,WEEKLY,28,1910,1474,527,274,60.4,0.88,55,2
+P-10258,PLT-JAM,Jamshedpur Components,Piston,A,PLN-11,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,20.0,JAM-1C-96,DAILY,16,215,230,40,289,12.1,0.64,3,0
+P-10082,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-12,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,100.0,PHA-7C-53,WEEKLY,54,89,40,28,54,10.2,1.42,6,0
+P-10288,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-01,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,200.0,PUN-1D-57,2X_WEEK,46,56,26,40,218,1.3,0.46,9,0
+P-10393,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,20.0,JAM-8A-26,WEEKLY,21,139,37,18,60,0.6,0.95,6,0
+P-10440,PLT-JAM,Jamshedpur Components,Filter,A,PLN-03,SUP-0054,Robinson Jones and Welch,Americas,15,40,55,Poor,,,,39,990,917,339,287,0.7,0.52,13,0
+P-10338,PLT-PUN,Pune Engine Plant,Filter,A,PLN-04,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,24.0,PUN-8A-43,WEEKLY,19,2046,1264,210,140,2.6,1.05,3,0
+P-10403,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-05,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,50.0,PUN-7D-29,WEEKLY,18,95,137,32,188,2.1,0.67,8,0
+P-10135,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-06,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,24.0,PUN-8A-73,2X_WEEK,15,946,724,159,191,9.3,1.01,8,0
+P-10060,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-07,SUP-0015,Williams and Sons,Domestic,15,40,55,Poor,,,,15,215,338,49,178,3.1,0.62,7,0
+P-10298,PLT-JAM,Jamshedpur Components,Filter,A,PLN-08,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,48.0,JAM-6B-57,DAILY,16,2853,1080,366,225,4.2,1.6,8,0
+P-10110,PLT-PUN,Pune Engine Plant,Piston,A,PLN-09,SUP-0003,Mcclain Miller and Henderson,Domestic,60,40,100,Healthy,24.0,PUN-6B-31,WEEKLY,9,311,110,37,167,1.1,0.61,8,0
+P-10338,PLT-PHA,Phaltan Megasite,Filter,A,PLN-10,SUP-0016,Galloway-Wyatt,Domestic,60,35,95,Healthy,50.0,PHA-1A-11,DAILY,18,1598,8988,208,90,16.7,0.84,36,2
+P-10342,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-11,SUP-0027,Baker and Sons,Domestic,60,30,90,Healthy,20.0,PUN-5D-51,2X_WEEK,21,92,55,13,593,9.2,1.37,34,2
+P-10013,PLT-PHA,Phaltan Megasite,Filter,A,PLN-12,SUP-0051,Brooks Lam and Hayes,APAC,60,40,100,Healthy,24.0,PHA-8C-19,MONTHLY,49,1133,555,470,236,1.7,0.65,3,0
+P-10089,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-01,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,10.0,PUN-3D-24,MONTHLY,39,206,325,116,102,3.5,0.59,7,0
+P-10141,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-02,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,50.0,JAM-8B-55,DAILY,45,1276,451,230,51,10.7,1.53,6,0
+P-10499,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-03,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,100.0,PUN-5C-89,2X_WEEK,15,431,170,81,182,1.8,0.78,6,0
+P-10262,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-04,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,20.0,PUN-6B-14,2X_WEEK,44,532,374,166,126,7.5,1.23,6,0
+P-10234,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-05,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,24.0,PUN-7D-32,2X_WEEK,65,230,395,151,268,7.7,0.49,7,0
+P-10184,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-06,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,200.0,PUN-8A-65,MONTHLY,17,360,126,64,214,9.3,1.22,2,0
+P-10203,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-07,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,20.0,JAM-1B-12,FORTNIGHTLY,41,34,18,11,153,11.1,0.7,2,0
+P-10098,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-08,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,10.0,JAM-6C-45,WEEKLY,20,58,57,15,30,0.4,0.52,8,0
+P-10175,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-09,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,20.0,PHA-5D-25,MONTHLY,40,1925,1699,317,123,1.6,1.12,4,0
+P-10478,PLT-PUN,Pune Engine Plant,Piston,A,PLN-10,SUP-0017,James Group,Domestic,45,40,85,At risk,50.0,PUN-3B-15,,17,162,191,45,111,10.5,0.62,1,0
+P-10009,PLT-PUN,Pune Engine Plant,Filter,A,PLN-11,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,40,100,Healthy,50.0,PUN-7B-95,DAILY,12,2757,1598,158,112,3.3,1.51,2,0
+P-10433,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-12,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,50.0,PUN-6C-97,DAILY,40,450,251,83,203,0.9,1.39,3,0
+P-10282,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-01,SUP-0023,Perez Inc,Domestic,30,40,70,At risk,,JAM-2C-82,,10,453,218,36,76,3.3,1.31,4,0
+P-10025,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-02,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,10.0,JAM-2B-51,WEEKLY,57,99,54,31,111,5.6,1.47,6,0
+P-10003,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-03,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,100.0,PUN-4D-87,WEEKLY,22,398,301,50,182,5.8,1.28,4,0
+P-10324,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-04,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,200.0,PHA-5B-13,FORTNIGHTLY,8,75,51,12,276,8.0,1.04,6,0
+P-10116,PLT-JAM,Jamshedpur Components,Valve,A,PLN-05,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,10.0,JAM-5D-20,FORTNIGHTLY,12,1930,571,148,74,3.4,1.05,8,0
+P-10427,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-06,SUP-0017,James Group,Domestic,30,25,55,Poor,24.0,,,12,66,66,23,260,49.8,0.55,45,2
+P-10438,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-07,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,100.0,PUN-5B-79,WEEKLY,58,219,129,79,190,4.9,1.18,7,0
+P-10287,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-08,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,200.0,PHA-1B-38,2X_WEEK,12,38,60,13,102,2.1,0.43,4,0
+P-10356,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-09,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,48.0,PUN-5C-59,DAILY,7,66,22,9,82,0.8,1.33,8,0
+P-10190,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-10,SUP-0037,Smith-Bowen,Europe,60,40,100,Healthy,24.0,PUN-2B-17,DAILY,52,132,37,33,117,7.1,1.52,3,0
+P-10083,PLT-PUN,Pune Engine Plant,Filter,A,PLN-11,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,50.0,PUN-1C-28,DAILY,19,1140,1664,456,245,0.2,0.54,6,0
+P-10454,PLT-PUN,Pune Engine Plant,Piston,A,PLN-12,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,200.0,PUN-4B-42,FORTNIGHTLY,56,212,250,77,53,6.8,0.66,5,0
+P-10191,PLT-PHA,Phaltan Megasite,Gasket,A,PLN-01,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,48.0,PHA-7A-62,DAILY,14,3769,980,207,88,6.2,1.54,5,0
+P-10304,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-02,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,48.0,PHA-2B-90,2X_WEEK,23,307,271,94,297,0.3,0.57,2,0
+P-10205,PLT-PHA,Phaltan Megasite,Piston,A,PLN-03,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,24.0,PHA-2D-49,WEEKLY,20,324,300,110,235,0.7,0.65,4,0
+P-10029,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-04,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,50.0,PUN-2C-71,2X_WEEK,54,756,401,187,283,5.6,1.52,2,0
+P-10105,PLT-PHA,Phaltan Megasite,Valve,A,PLN-05,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,100.0,PHA-7B-82,WEEKLY,20,1294,457,210,292,1.9,1.28,3,0
+P-10373,PLT-PUN,Pune Engine Plant,Valve,A,PLN-06,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,48.0,PUN-1C-22,FORTNIGHTLY,10,788,1147,144,202,6.8,0.57,4,0
+P-10296,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-07,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,10.0,PHA-7B-67,WEEKLY,74,97,66,38,230,11.5,1.42,7,0
+P-10454,PLT-JAM,Jamshedpur Components,Piston,A,PLN-08,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,10.0,JAM-7C-30,MONTHLY,56,205,112,89,207,6.4,0.66,3,0
+P-10194,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-09,SUP-0018,Flowers Martin and Kelly,Domestic,45,40,85,At risk,24.0,,2X_WEEK,7,97,80,15,131,2.4,1.0,4,0
+P-10053,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-10,SUP-0017,James Group,Domestic,60,40,100,Healthy,10.0,JAM-8D-27,FORTNIGHTLY,18,412,299,95,292,1.8,0.95,3,0
+P-10248,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-11,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,200.0,PUN-3B-20,DAILY,16,1983,1417,126,157,0.7,1.3,6,0
+P-10187,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-12,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,100.0,PHA-3B-79,DAILY,59,53,38,39,35,6.2,0.67,5,0
+P-10029,PLT-PHA,Phaltan Megasite,Sensor,A,PLN-01,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,10.0,PHA-4C-95,MONTHLY,52,520,113,204,187,2.8,1.07,4,0
+P-10140,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-02,SUP-0042,George Group,Europe,60,40,100,Healthy,200.0,PUN-2A-83,2X_WEEK,50,33,41,16,95,9.0,0.62,6,0
+P-10334,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-03,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,50.0,JAM-1D-12,FORTNIGHTLY,14,91,72,9,223,5.8,1.06,4,0
+P-10050,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-04,SUP-0027,Baker and Sons,Domestic,60,35,95,Healthy,10.0,JAM-4B-58,WEEKLY,20,473,2104,92,232,3.8,0.64,33,2
+P-10186,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-05,SUP-0011,Blair PLC,Domestic,60,30,90,Healthy,100.0,PUN-3A-87,FORTNIGHTLY,15,4267,320,102,225,11.7,5.35,54,3
+P-10196,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-06,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,24.0,PUN-8A-20,FORTNIGHTLY,15,237,169,30,207,0.2,0.86,6,0
+P-10158,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-07,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,50.0,PHA-2C-87,FORTNIGHTLY,12,1083,564,94,253,2.9,1.4,2,0
+P-10413,PLT-JAM,Jamshedpur Components,Piston,A,PLN-08,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,48.0,JAM-5B-64,DAILY,37,414,369,71,162,10.6,0.88,4,0
+P-10074,PLT-JAM,Jamshedpur Components,Valve,A,PLN-09,SUP-0045,Arroyo Miller and Tucker,Europe,60,30,90,Healthy,24.0,JAM-3D-96,MONTHLY,46,10840,819,515,22,4.3,5.41,47,3
+P-10266,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-10,SUP-0019,Adams Zuniga and Wong,Domestic,60,40,100,Healthy,10.0,PHA-5C-43,DAILY,21,1710,1201,182,220,0.2,0.97,5,0
+P-10158,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-11,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,100.0,PUN-6C-72,2X_WEEK,13,395,167,82,175,5.7,0.51,3,0
+P-10071,PLT-PHA,Phaltan Megasite,Valve,A,PLN-12,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,50.0,PHA-3C-22,WEEKLY,21,2171,1045,246,37,0.0,1.36,7,0
+P-10172,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-01,SUP-0019,Adams Zuniga and Wong,Domestic,60,25,85,At risk,10.0,JAM-1D-96,DAILY,29,478,204,111,235,24.9,1.38,48,2
+P-10284,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-02,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,20.0,PUN-5C-11,WEEKLY,21,114,124,41,126,10.5,0.78,2,0
+P-10373,PLT-JAM,Jamshedpur Components,Valve,A,PLN-03,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,10.0,JAM-1B-93,DAILY,9,1778,1211,130,264,3.3,1.37,3,0
+P-10194,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-04,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,24.0,PHA-6D-70,WEEKLY,8,124,76,13,157,9.6,1.34,5,0
+P-10248,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-05,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,10.0,PHA-6A-59,DAILY,16,1810,1414,114,71,8.6,1.24,5,0
+P-10065,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-06,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,100.0,PUN-3C-28,MONTHLY,54,836,675,186,67,9.3,0.93,6,0
+P-10382,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,SUP-0014,Mcclure Ward and Lee,Domestic,30,40,70,At risk,,,DAILY,21,173,124,64,156,5.4,0.67,6,0
+P-10065,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-08,SUP-0047,Anderson Group,Europe,30,40,70,At risk,48.0,,,50,954,350,150,160,7.6,1.08,6,0
+P-10203,PLT-PHA,Phaltan Megasite,Turbocharger,B,PLN-09,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,24.0,PHA-4C-56,2X_WEEK,45,20,33,11,243,6.7,0.5,7,0
+P-10433,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-10,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,100.0,PHA-4D-58,FORTNIGHTLY,38,271,74,51,24,0.8,0.99,7,0
+P-10365,PLT-PUN,Pune Engine Plant,Valve,B,PLN-11,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,10.0,PUN-1A-89,2X_WEEK,42,895,373,299,107,3.3,0.6,6,0
+P-10460,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-12,SUP-0048,Martin Rose and Obrien,APAC,60,40,100,Healthy,10.0,JAM-6D-27,2X_WEEK,48,1818,536,371,254,9.7,1.57,5,0
+P-10270,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-01,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,200.0,PHA-3A-54,DAILY,29,1495,1929,428,263,4.5,0.48,5,0
+P-10147,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-02,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,10.0,PHA-6B-53,FORTNIGHTLY,18,763,944,107,224,5.6,0.74,3,0
+P-10298,PLT-PHA,Phaltan Megasite,Filter,B,PLN-03,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,20.0,PHA-2D-76,2X_WEEK,17,549,315,295,168,0.8,0.4,6,0
+P-10093,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-04,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,20.0,PHA-7C-13,WEEKLY,31,364,525,126,259,0.3,0.5,10,0
+P-10290,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-05,SUP-0017,James Group,Domestic,60,40,100,Healthy,48.0,PHA-6C-14,MONTHLY,17,84,50,12,182,0.6,1.21,11,0
+P-10246,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-06,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,100.0,PUN-6B-55,WEEKLY,15,951,1657,198,108,0.0,0.53,4,0
+P-10081,PLT-PHA,Phaltan Megasite,Filter,B,PLN-07,SUP-0029,Ross Robinson and Bright,Domestic,30,40,70,At risk,,PHA-4B-20,,12,666,1009,227,110,0.0,0.46,6,0
+P-10116,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,SUP-0029,Ross Robinson and Bright,Domestic,60,30,90,Healthy,50.0,PHA-4A-60,WEEKLY,12,1749,907,124,421,2.5,1.15,37,2
+P-10353,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-09,SUP-0045,Arroyo Miller and Tucker,Europe,30,40,70,At risk,,PUN-5C-28,,43,380,307,138,72,8.4,1.09,6,0
+P-10230,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-10,SUP-0058,Johnston Sanchez and Kennedy,Americas,30,40,70,At risk,,,DAILY,56,341,379,102,38,3.9,0.86,6,0
+P-10081,PLT-JAM,Jamshedpur Components,Filter,B,PLN-11,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,48.0,JAM-6C-95,FORTNIGHTLY,12,1288,717,256,130,3.5,0.91,2,0
+P-10050,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-12,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,24.0,PHA-2D-24,WEEKLY,21,731,536,98,225,0.7,1.11,1,0
+P-10156,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-01,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,50.0,PHA-5B-18,DAILY,20,61,74,30,179,1.8,0.67,2,0
+P-10127,PLT-JAM,Jamshedpur Components,Piston,B,PLN-02,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,200.0,JAM-4B-97,2X_WEEK,16,133,136,16,36,2.5,0.76,8,0
+P-10229,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-03,SUP-0011,Blair PLC,Domestic,60,25,85,At risk,24.0,PUN-6C-46,WEEKLY,23,163,195,114,139,34.7,0.47,48,2
+P-10165,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-04,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,200.0,PUN-4B-19,WEEKLY,40,3996,2542,508,176,3.2,1.53,9,0
+P-10304,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-05,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,50.0,PUN-6C-70,MONTHLY,23,658,141,64,141,5.2,1.44,3,0
+P-10004,PLT-PHA,Phaltan Megasite,Valve,B,PLN-06,SUP-0017,James Group,Domestic,45,40,85,At risk,,PHA-1B-66,FORTNIGHTLY,18,1644,934,105,29,5.2,1.55,3,0
+P-10372,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-07,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,40,100,Healthy,100.0,PHA-1A-97,MONTHLY,9,943,598,165,217,9.8,0.58,2,0
+P-10302,PLT-PUN,Pune Engine Plant,Piston,B,PLN-08,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,200.0,PUN-8C-60,FORTNIGHTLY,21,423,310,68,274,4.0,1.26,11,0
+P-10321,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-09,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,20.0,PUN-7C-70,MONTHLY,42,357,113,47,100,9.4,1.34,6,0
+P-10476,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-10,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,50.0,PHA-2A-62,DAILY,62,2235,686,266,123,15.2,0.98,6,0
+P-10061,PLT-PHA,Phaltan Megasite,Piston,B,PLN-11,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,200.0,PHA-2D-20,WEEKLY,16,367,326,54,78,4.2,0.93,8,0
+P-10448,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-12,SUP-0002,Doyle Ltd,Domestic,60,40,100,Healthy,200.0,PUN-6D-27,WEEKLY,9,1456,583,203,205,7.6,0.57,3,0
+P-10211,PLT-JAM,Jamshedpur Components,Piston,B,PLN-01,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,10.0,JAM-6B-47,2X_WEEK,44,243,124,45,104,2.0,1.46,7,0
+P-10138,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-02,SUP-0039,Harrell LLC,Europe,60,30,90,Healthy,50.0,JAM-5B-48,DAILY,41,2144,370,111,29,7.3,5.61,62,3
+P-10049,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-03,SUP-0059,Lee-Davis,Americas,60,25,85,At risk,24.0,PHA-3B-51,2X_WEEK,66,2188,972,482,25,21.7,1.09,6,0
+P-10119,PLT-PHA,Phaltan Megasite,Piston,B,PLN-04,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,10.0,PHA-5D-67,MONTHLY,65,288,144,74,180,12.5,1.58,6,0
+P-10375,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-05,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,200.0,PHA-2C-89,MONTHLY,7,56,92,15,127,7.1,0.61,1,0
+P-10243,PLT-JAM,Jamshedpur Components,Valve,B,PLN-06,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,48.0,JAM-4A-40,DAILY,9,1082,981,170,25,4.4,0.8,10,0
+P-10396,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-08,SUP-0042,George Group,Europe,45,40,85,At risk,100.0,,2X_WEEK,55,652,329,178,287,2.0,0.58,4,0
+P-10351,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-09,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,24.0,PHA-6D-23,DAILY,40,418,812,219,122,1.3,0.42,6,0
+P-10080,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-10,SUP-0011,Blair PLC,Domestic,60,25,85,At risk,200.0,PHA-6D-94,WEEKLY,10,1474,1168,249,210,53.2,0.63,49,2
+P-10466,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-11,SUP-0019,Adams Zuniga and Wong,Domestic,60,30,90,Healthy,20.0,PUN-4A-17,2X_WEEK,21,7290,573,234,121,7.9,7.03,67,3
+P-10242,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-12,SUP-0053,Chapman and Sons,Americas,60,40,100,Healthy,200.0,PUN-7D-79,DAILY,38,814,1075,178,56,5.9,0.73,7,0
+P-10375,PLT-PUN,Pune Engine Plant,Crankshaft,B,PLN-01,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,10.0,PUN-8B-59,WEEKLY,7,89,50,16,57,17.3,0.98,4,0
+P-10226,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-02,SUP-0028,Hoffman Baker and Richards,Domestic,60,25,85,At risk,200.0,JAM-1C-94,FORTNIGHTLY,12,275,387,134,146,28.9,0.5,57,2
+P-10019,PLT-JAM,Jamshedpur Components,Filter,B,PLN-03,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,48.0,JAM-3D-52,MONTHLY,12,817,747,222,27,2.9,0.44,7,0
+P-10043,PLT-JAM,Jamshedpur Components,Valve,B,PLN-04,SUP-0049,Hickman Ltd,APAC,60,40,100,Healthy,10.0,JAM-4A-41,DAILY,34,534,385,250,141,5.0,0.55,9,0
+P-10083,PLT-JAM,Jamshedpur Components,Filter,B,PLN-05,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,20.0,JAM-3B-58,DAILY,20,1095,1155,374,85,5.2,0.68,5,0
+P-10431,PLT-JAM,Jamshedpur Components,Valve,B,PLN-06,SUP-0034,Frazier Inc,Europe,60,40,100,Healthy,200.0,JAM-8B-89,WEEKLY,57,547,645,322,131,10.7,0.59,3,0
+P-10023,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-07,SUP-0057,Washington Ryan and Cummings,Americas,60,35,95,Healthy,20.0,JAM-5B-34,FORTNIGHTLY,45,2660,13093,503,146,5.6,1.08,37,2
+P-10209,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-08,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,24.0,JAM-1D-11,2X_WEEK,8,57,60,10,207,11.2,0.8,4,0
+P-10125,PLT-PUN,Pune Engine Plant,Valve,B,PLN-09,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,100.0,PUN-5B-64,MONTHLY,44,762,473,316,117,9.0,0.77,10,0
+P-10124,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-10,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,10.0,PUN-3A-31,MONTHLY,31,42,14,11,156,1.6,0.82,4,0
+P-10043,PLT-PHA,Phaltan Megasite,Valve,B,PLN-11,SUP-0049,Hickman Ltd,APAC,60,40,100,Healthy,20.0,PHA-3D-66,WEEKLY,34,508,698,280,51,3.9,0.54,2,0
+P-10495,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-12,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,100.0,JAM-4A-98,2X_WEEK,53,1348,412,483,21,1.9,0.67,6,0
+P-10011,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,SUP-0025,Walter Edwards and Rios,Domestic,60,30,90,Healthy,200.0,JAM-5D-61,WEEKLY,13,1717,205,45,202,0.0,4.73,69,3
+P-10220,PLT-JAM,Jamshedpur Components,Filter,B,PLN-02,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,200.0,JAM-7C-21,WEEKLY,20,2845,1536,187,111,6.3,1.48,7,0
+P-10362,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-03,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,50.0,JAM-1B-57,2X_WEEK,41,227,145,64,219,5.2,1.08,3,0
+P-10420,PLT-JAM,Jamshedpur Components,Turbocharger,B,PLN-04,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,100.0,JAM-3D-88,FORTNIGHTLY,66,28,23,12,128,3.6,0.54,3,0
+P-10256,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-05,SUP-0032,Carlson-Cruz,Europe,60,30,90,Healthy,48.0,JAM-3C-19,2X_WEEK,41,401,310,238,443,3.1,0.65,47,2
+P-10345,PLT-JAM,Jamshedpur Components,Valve,B,PLN-06,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,24.0,JAM-6B-46,2X_WEEK,30,1399,634,137,118,0.2,1.49,6,0
+P-10046,PLT-PHA,Phaltan Megasite,Valve,B,PLN-07,SUP-0004,Davis and Sons,Domestic,45,40,85,At risk,24.0,,MONTHLY,17,2409,867,296,199,2.8,1.36,6,0
+P-10358,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-08,SUP-0024,Morales-Jones,Domestic,45,40,85,At risk,48.0,,2X_WEEK,14,344,122,40,221,7.8,1.01,2,0
+P-10213,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-09,SUP-0053,Chapman and Sons,Americas,60,40,100,Healthy,200.0,PHA-3A-56,MONTHLY,37,362,268,108,256,1.6,0.81,5,0
+P-10350,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-10,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,25,85,At risk,24.0,PHA-7A-79,DAILY,8,922,340,72,154,44.1,1.35,48,2
+P-10133,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-11,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,100.0,PUN-4C-63,MONTHLY,40,4331,1844,572,272,1.3,1.5,8,0
+P-10125,PLT-PHA,Phaltan Megasite,Valve,B,PLN-12,SUP-0044,Allen-Allen,Europe,60,30,90,Healthy,200.0,PHA-4B-87,FORTNIGHTLY,41,1346,847,234,417,0.4,1.41,41,2
+P-10304,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,SUP-0026,Wilkerson-Day,Domestic,60,30,90,Healthy,200.0,JAM-6B-47,2X_WEEK,23,418,132,56,523,4.0,1.04,44,2
+P-10306,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-02,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,50.0,JAM-3B-70,MONTHLY,67,466,277,83,93,6.0,0.75,3,0
+P-10493,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-03,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,100.0,JAM-4C-95,FORTNIGHTLY,52,55,25,15,292,7.9,1.18,6,0
+P-10330,PLT-JAM,Jamshedpur Components,Valve,B,PLN-04,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,20.0,JAM-1C-61,WEEKLY,9,1435,229,111,283,11.1,1.49,7,0
+P-10107,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-05,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,20.0,PHA-5D-75,WEEKLY,21,2237,403,197,55,3.0,1.45,5,0
+P-10176,PLT-PUN,Pune Engine Plant,Valve,B,PLN-06,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,200.0,PUN-1C-41,WEEKLY,44,1048,769,359,253,6.9,0.76,11,0
+P-10450,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-07,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,24.0,JAM-7D-30,2X_WEEK,41,42,52,18,280,3.6,0.81,2,0
+P-10277,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-08,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,48.0,PHA-4D-94,2X_WEEK,52,65,31,21,132,7.9,1.45,3,0
+P-10412,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-09,SUP-0040,Romero Gonzalez and Brooks,Europe,60,35,95,Healthy,100.0,PUN-7B-19,MONTHLY,41,2624,6939,202,45,2.4,1.57,45,2
+P-10189,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-10,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,200.0,PHA-7D-52,DAILY,58,446,287,83,211,3.9,1.49,3,0
+P-10247,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-11,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,200.0,PUN-2A-33,FORTNIGHTLY,9,543,308,93,266,9.6,1.07,7,0
+P-10170,PLT-JAM,Jamshedpur Components,Piston,B,PLN-12,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,20.0,JAM-4B-76,FORTNIGHTLY,15,498,126,51,50,2.7,1.59,7,0
+P-10303,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-01,SUP-0016,Galloway-Wyatt,Domestic,60,35,95,Healthy,50.0,PUN-4B-85,MONTHLY,19,292,1705,102,102,2.6,0.6,42,2
+P-10200,PLT-JAM,Jamshedpur Components,Piston,B,PLN-02,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,20.0,JAM-2C-34,DAILY,7,315,71,26,118,10.1,1.4,5,0
+P-10219,PLT-JAM,Jamshedpur Components,Piston,B,PLN-03,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,48.0,JAM-7B-42,FORTNIGHTLY,19,158,147,45,99,6.0,0.85,5,0
+P-10171,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-04,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,100.0,PHA-3C-50,DAILY,15,1516,489,128,97,0.4,1.4,3,0
+P-10488,PLT-PHA,Phaltan Megasite,Valve,B,PLN-05,SUP-0053,Chapman and Sons,Americas,60,40,100,Healthy,200.0,PHA-5C-44,WEEKLY,36,1822,1040,439,94,5.6,1.19,6,0
+P-10025,PLT-PUN,Pune Engine Plant,Crankshaft,B,PLN-06,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,20.0,PUN-2A-62,DAILY,55,46,33,20,290,4.5,1.03,7,0
+P-10365,PLT-PHA,Phaltan Megasite,Valve,B,PLN-07,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,10.0,PHA-1B-53,WEEKLY,41,1740,322,251,248,1.1,1.49,6,0
+P-10357,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-08,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,24.0,PHA-6B-48,2X_WEEK,9,434,373,45,189,5.8,0.95,10,0
+P-10176,PLT-JAM,Jamshedpur Components,Valve,B,PLN-09,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,200.0,JAM-4B-51,2X_WEEK,44,1412,1229,323,74,5.6,1.06,5,0
+P-10297,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-10,SUP-0034,Frazier Inc,Europe,60,40,100,Healthy,24.0,PHA-2C-19,MONTHLY,53,74,36,35,199,6.1,1.01,7,0
+P-10090,PLT-PUN,Pune Engine Plant,Crankshaft,B,PLN-11,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,200.0,PUN-4C-40,DAILY,15,82,47,16,166,7.0,1.05,6,0
+P-10055,PLT-JAM,Jamshedpur Components,Valve,B,PLN-12,SUP-0020,Reid Ferguson and Sanchez,Domestic,30,40,70,At risk,48.0,,,12,1915,980,122,31,0.6,1.5,2,0
+P-10420,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-01,SUP-0059,Lee-Davis,Americas,60,25,85,At risk,10.0,PUN-5C-68,WEEKLY,91,59,36,13,197,31.5,1.27,49,2
+P-10122,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-02,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,50.0,PUN-6C-58,FORTNIGHTLY,16,125,110,50,146,3.2,0.61,6,0
+P-10493,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-03,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,48.0,PHA-7D-42,FORTNIGHTLY,54,50,15,12,274,1.9,1.16,9,0
+P-10064,PLT-PHA,Phaltan Megasite,Filter,B,PLN-04,SUP-0041,Ryan PLC,Europe,45,40,85,At risk,100.0,PHA-7D-80,,38,2429,1902,638,247,1.2,1.23,4,0
+P-10245,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-05,SUP-0053,Chapman and Sons,Americas,60,40,100,Healthy,200.0,PUN-6C-18,WEEKLY,37,272,170,132,237,2.1,0.55,4,0
+P-10497,PLT-PHA,Phaltan Megasite,Piston,B,PLN-06,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,200.0,PHA-5A-29,DAILY,34,267,53,39,273,19.5,1.19,5,0
+P-10127,PLT-PUN,Pune Engine Plant,Piston,B,PLN-07,SUP-0011,Blair PLC,Domestic,60,25,85,At risk,100.0,PUN-4B-87,MONTHLY,10,61,120,8,238,47.8,0.44,59,2
+P-10204,PLT-PHA,Phaltan Megasite,Fuel Injector,B,PLN-08,SUP-0019,Adams Zuniga and Wong,Domestic,60,35,95,Healthy,200.0,PHA-6C-60,FORTNIGHTLY,22,180,380,18,103,1.7,1.3,39,2
+P-10300,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-09,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,100.0,JAM-6A-97,FORTNIGHTLY,22,933,361,86,53,1.0,1.25,7,0
+P-10335,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-10,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,20.0,PUN-5A-97,DAILY,54,1248,1398,429,152,0.7,0.63,4,0
+P-10080,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-11,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,24.0,JAM-4A-38,MONTHLY,15,2042,815,221,190,4.9,1.04,6,0
+P-10031,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-12,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,20.0,PUN-2A-37,FORTNIGHTLY,12,287,136,64,228,1.7,0.98,9,0
+P-10265,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-01,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,48.0,PHA-6B-39,2X_WEEK,51,1770,1750,258,92,2.2,0.82,4,0
+P-10254,PLT-JAM,Jamshedpur Components,Piston,B,PLN-03,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,10.0,JAM-4D-13,MONTHLY,8,192,110,26,202,11.0,0.94,4,0
+P-10494,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-04,SUP-0051,Brooks Lam and Hayes,APAC,60,40,100,Healthy,10.0,PUN-7C-92,2X_WEEK,51,1253,1238,306,280,1.6,0.56,4,0
+P-10084,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-05,SUP-0010,Abbott-Munoz,Domestic,45,40,85,At risk,,PUN-5A-43,MONTHLY,10,2644,807,180,140,9.6,1.03,3,0
+P-10280,PLT-PUN,Pune Engine Plant,Valve,B,PLN-06,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,50.0,PUN-6B-78,FORTNIGHTLY,20,392,773,156,182,5.0,0.42,1,0
+P-10077,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-07,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,48.0,PHA-2A-19,MONTHLY,20,1571,1175,213,248,4.7,0.74,1,0
+P-10284,PLT-JAM,Jamshedpur Components,Fuel Injector,B,PLN-08,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,100.0,JAM-8A-35,MONTHLY,20,98,97,29,255,2.5,0.98,6,0
+P-10358,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-09,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,50.0,PHA-6C-74,2X_WEEK,15,192,119,43,195,2.0,0.66,3,0
+P-10171,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-10,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,24.0,JAM-5B-51,2X_WEEK,13,475,537,127,292,14.1,0.49,12,0
+P-10103,PLT-PHA,Phaltan Megasite,Piston,B,PLN-11,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,48.0,PHA-6A-23,FORTNIGHTLY,8,341,218,36,115,2.5,1.55,2,0
+P-10162,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-12,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,25,85,At risk,48.0,PUN-6C-96,MONTHLY,13,627,339,71,56,56.8,1.31,59,2
+P-10493,PLT-PUN,Pune Engine Plant,Crankshaft,B,PLN-01,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,10.0,PUN-8B-21,WEEKLY,55,36,14,11,81,5.9,0.9,4,0
+P-10185,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-02,SUP-0002,Doyle Ltd,Domestic,60,25,85,At risk,24.0,PHA-3A-39,2X_WEEK,7,1202,472,137,21,22.6,0.56,10,0
+P-10340,PLT-JAM,Jamshedpur Components,Turbocharger,B,PLN-03,SUP-0004,Davis and Sons,Domestic,15,40,55,Poor,,,,18,82,38,17,176,0.3,1.43,2,0
+P-10397,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-04,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,100.0,PHA-5D-50,FORTNIGHTLY,20,870,326,160,53,0.2,1.12,5,0
+P-10102,PLT-PUN,Pune Engine Plant,Filter,B,PLN-05,SUP-0019,Adams Zuniga and Wong,Domestic,30,40,70,At risk,,PUN-2A-76,,21,1201,431,227,186,0.8,1.02,3,0
+P-10003,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-06,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,200.0,JAM-8C-58,WEEKLY,24,85,106,35,97,8.4,0.47,5,0
+P-10106,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-07,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,50.0,PHA-7A-12,DAILY,39,612,251,128,147,2.8,1.13,5,0
+P-10280,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,SUP-0012,Dudley Group,Domestic,60,30,90,Healthy,20.0,PHA-3C-19,2X_WEEK,22,6582,806,139,231,7.6,7.45,65,3
+P-10239,PLT-PUN,Pune Engine Plant,Fuel Injector,B,PLN-09,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,48.0,PUN-3B-42,FORTNIGHTLY,38,75,43,41,175,10.3,0.53,10,0
+P-10048,PLT-PHA,Phaltan Megasite,Piston,B,PLN-10,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,100.0,PHA-5A-65,DAILY,9,298,117,25,50,8.9,1.18,8,0
+P-10047,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-11,SUP-0037,Smith-Bowen,Europe,60,40,100,Healthy,200.0,PHA-1B-85,DAILY,54,46,11,21,197,0.9,1.19,11,0
+P-10209,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-12,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,48.0,PHA-6B-67,FORTNIGHTLY,9,50,37,13,120,2.6,0.89,10,0
+P-10061,PLT-JAM,Jamshedpur Components,Piston,B,PLN-01,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,20.0,JAM-3D-39,MONTHLY,14,306,225,40,71,8.1,1.04,8,0
+P-10126,PLT-PHA,Phaltan Megasite,Crankshaft,B,PLN-02,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,10.0,PHA-3C-84,DAILY,12,33,60,11,192,6.9,0.53,4,0
+P-10330,PLT-PUN,Pune Engine Plant,Valve,B,PLN-03,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,100.0,PUN-3C-53,2X_WEEK,9,763,766,72,152,0.0,0.96,5,0
+P-10144,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-04,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,50.0,JAM-5B-50,DAILY,17,394,458,85,269,2.3,0.47,7,0
+P-10173,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-05,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,48.0,PUN-5B-32,2X_WEEK,18,2557,1004,243,270,5.8,1.01,5,0
+P-10228,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-06,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,10.0,JAM-4A-50,2X_WEEK,19,1446,1370,387,286,9.3,0.76,4,0
+P-10231,PLT-JAM,Jamshedpur Components,Valve,B,PLN-07,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,40,100,Healthy,48.0,JAM-6B-75,2X_WEEK,12,2102,1828,207,77,11.6,1.04,5,0
+P-10474,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,SUP-0021,Gray-Mayo,Domestic,60,40,100,Healthy,10.0,PHA-8D-96,FORTNIGHTLY,18,646,649,118,211,3.9,0.62,3,0
+P-10158,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-09,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,20.0,JAM-5C-33,WEEKLY,13,639,181,58,27,4.7,1.32,6,0
+P-10466,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-10,SUP-0019,Adams Zuniga and Wong,Domestic,60,40,100,Healthy,48.0,PHA-2B-24,FORTNIGHTLY,19,875,717,154,209,12.8,1.14,12,0
+P-10274,PLT-JAM,Jamshedpur Components,Valve,B,PLN-11,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,20.0,JAM-4C-28,WEEKLY,38,255,142,88,205,4.7,0.4,8,0
+P-10369,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-12,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,200.0,PUN-3B-25,WEEKLY,42,55,35,19,157,4.5,1.01,6,0
+P-10167,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-01,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,48.0,JAM-2A-67,WEEKLY,18,3061,1040,324,150,2.9,1.41,6,0
+P-10375,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-02,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,100.0,JAM-5D-17,MONTHLY,7,67,32,11,252,13.0,1.0,4,0
+P-10335,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-03,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,10.0,JAM-8C-47,MONTHLY,56,2180,728,527,68,7.2,1.29,10,0
+P-10279,PLT-JAM,Jamshedpur Components,Filter,B,PLN-04,SUP-0050,Harris Collins and Carney,APAC,60,25,85,At risk,20.0,JAM-7A-21,DAILY,76,1028,399,374,298,40.8,0.98,47,2
+P-10381,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-05,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,100.0,PHA-6B-36,DAILY,55,1884,499,717,154,3.5,0.85,10,0
+P-10246,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-07,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,50.0,PHA-8C-72,MONTHLY,15,1739,396,105,289,1.7,1.47,4,0
+P-10102,PLT-PHA,Phaltan Megasite,Filter,B,PLN-08,SUP-0019,Adams Zuniga and Wong,Domestic,30,40,70,At risk,,PHA-2C-10,,21,1052,345,231,54,1.0,0.98,4,0
+P-10397,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-09,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,100.0,JAM-6A-37,2X_WEEK,19,344,692,144,127,2.2,0.48,6,0
+P-10261,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-10,SUP-0050,Harris Collins and Carney,APAC,60,30,90,Healthy,10.0,JAM-2A-38,DAILY,46,12915,859,223,251,13.8,6.44,72,3
+P-10108,PLT-PHA,Phaltan Megasite,Valve,B,PLN-11,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,100.0,PHA-6A-25,MONTHLY,12,707,486,47,92,7.1,1.19,1,0
+P-10020,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-12,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,10.0,PHA-5A-85,2X_WEEK,17,1208,683,208,167,9.4,0.64,7,0
+P-10264,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-01,SUP-0017,James Group,Domestic,60,40,100,Healthy,24.0,JAM-4A-29,DAILY,17,25,12,6,193,3.3,0.58,5,0
+P-10300,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-02,SUP-0026,Wilkerson-Day,Domestic,60,30,90,Healthy,100.0,PUN-4B-51,WEEKLY,21,3778,595,68,32,11.1,6.11,70,3
+P-10220,PLT-PHA,Phaltan Megasite,Filter,B,PLN-03,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,50.0,PHA-1B-64,DAILY,20,1198,1247,134,84,9.1,0.85,8,0
+P-10212,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-04,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,100.0,JAM-5C-16,FORTNIGHTLY,15,1967,1306,320,290,0.7,0.85,4,0
+P-10014,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-05,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,50.0,PHA-3D-74,FORTNIGHTLY,52,79,72,60,214,4.2,0.46,9,0
+P-10090,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-06,SUP-0024,Morales-Jones,Domestic,60,35,95,Healthy,200.0,JAM-6A-58,FORTNIGHTLY,14,76,158,12,124,2.4,1.2,33,2
+P-10145,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-07,SUP-0010,Abbott-Munoz,Domestic,60,25,85,At risk,48.0,PUN-6B-81,DAILY,6,1326,808,138,204,49.6,0.53,51,2
+P-10274,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,24.0,PHA-8D-66,DAILY,38,567,373,70,155,12.9,0.96,5,0
+P-10028,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-09,SUP-0048,Martin Rose and Obrien,APAC,60,40,100,Healthy,10.0,JAM-2D-41,WEEKLY,49,1308,1175,221,251,4.5,1.01,4,0
+P-10249,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-10,SUP-0032,Carlson-Cruz,Europe,60,25,85,At risk,24.0,JAM-1B-47,2X_WEEK,33,103,71,73,270,20.4,0.57,8,0
+P-10495,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-11,SUP-0036,Rodriguez-Graham,Europe,60,15,75,At risk,20.0,PUN-8A-16,FORTNIGHTLY,85,1923,1343,455,423,39.8,1.38,92,4
+P-10396,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-12,SUP-0042,George Group,Europe,60,40,100,Healthy,10.0,PUN-3A-69,FORTNIGHTLY,51,877,616,143,294,3.7,1.19,5,0
+P-10348,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-01,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,24.0,JAM-5C-65,DAILY,40,2680,722,452,60,2.9,1.23,3,0
+P-10261,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-02,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,200.0,PUN-7D-65,MONTHLY,50,2298,503,346,223,6.7,1.25,6,0
+P-10018,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-03,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,100.0,JAM-2C-97,2X_WEEK,14,2297,1905,405,177,7.7,0.9,5,0
+P-10075,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-04,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,48.0,PHA-2B-20,FORTNIGHTLY,53,3684,1616,549,165,5.4,1.34,4,0
+P-10384,PLT-PUN,Pune Engine Plant,Valve,B,PLN-05,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,10.0,PUN-5B-57,DAILY,45,796,1015,527,243,1.8,0.43,4,0
+P-10280,PLT-JAM,Jamshedpur Components,Valve,B,PLN-06,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,48.0,JAM-3C-54,FORTNIGHTLY,21,680,290,117,298,3.8,0.95,7,0
+P-10176,PLT-PHA,Phaltan Megasite,Valve,B,PLN-07,SUP-0045,Arroyo Miller and Tucker,Europe,30,40,70,At risk,,,FORTNIGHTLY,43,1166,390,297,104,5.6,1.23,3,0
+P-10143,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-08,SUP-0035,Dyer Potter and Mack,Europe,15,40,55,Poor,,,,63,1998,2182,527,150,8.1,0.86,4,0
+P-10075,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-09,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,200.0,PUN-2A-78,WEEKLY,59,3827,2654,634,87,13.1,1.44,7,0
+P-10322,PLT-PUN,Pune Engine Plant,Filter,B,PLN-10,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,20.0,PUN-7B-17,WEEKLY,38,1098,720,239,248,1.8,0.91,2,0
+P-10260,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-11,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,48.0,JAM-3D-82,MONTHLY,20,328,195,86,73,2.7,0.89,5,0
+P-10416,PLT-JAM,Jamshedpur Components,Valve,B,PLN-12,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,20.0,JAM-6B-54,FORTNIGHTLY,62,1294,1043,439,77,5.5,0.9,4,0
+P-10483,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-01,SUP-0056,Jones-Young,Americas,60,30,90,Healthy,50.0,PUN-3A-86,MONTHLY,43,885,1302,332,418,0.4,0.58,43,2
+P-10069,PLT-JAM,Jamshedpur Components,Filter,B,PLN-02,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,200.0,JAM-8B-13,DAILY,15,834,835,129,109,2.3,0.92,7,0
+P-10257,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-03,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,40,100,Healthy,20.0,PUN-1B-27,DAILY,9,184,100,19,229,1.2,1.28,6,0
+P-10017,PLT-PHA,Phaltan Megasite,Valve,B,PLN-04,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,200.0,PHA-7C-61,DAILY,23,595,513,172,280,12.1,0.61,12,0
+P-10279,PLT-PUN,Pune Engine Plant,Filter,B,PLN-05,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,10.0,PUN-5B-24,DAILY,47,911,493,227,246,2.0,1.04,5,0
+P-10122,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-06,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,24.0,JAM-6B-72,2X_WEEK,17,226,44,30,161,5.9,1.56,5,0
+P-10490,PLT-PUN,Pune Engine Plant,Valve,B,PLN-07,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,100.0,PUN-6D-39,2X_WEEK,57,709,827,288,213,1.5,0.55,2,0
+P-10412,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-08,SUP-0040,Romero Gonzalez and Brooks,Europe,30,40,70,At risk,,PHA-3B-48,,42,773,961,177,79,9.6,0.7,5,0
+P-10411,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-09,SUP-0016,Galloway-Wyatt,Domestic,45,40,85,At risk,48.0,JAM-2C-20,,19,2277,1028,215,45,6.7,1.07,8,0
+P-10057,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-10,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,200.0,JAM-4A-66,FORTNIGHTLY,43,2366,357,306,267,5.4,1.33,8,0
+P-10030,PLT-PHA,Phaltan Megasite,Valve,B,PLN-11,SUP-0039,Harrell LLC,Europe,60,40,100,Healthy,10.0,PHA-1C-11,FORTNIGHTLY,40,1294,716,130,297,0.6,1.37,3,0
+P-10094,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-12,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,20.0,PUN-1A-11,MONTHLY,20,2317,772,258,129,1.0,0.97,5,0
+P-10062,PLT-JAM,Jamshedpur Components,Filter,B,PLN-01,SUP-0030,Snyder Campos and Callahan,Europe,15,40,55,Poor,,,,59,2019,999,273,253,2.3,1.39,5,0
+P-10260,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-02,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,20.0,PUN-5D-64,MONTHLY,21,230,240,78,242,3.2,0.67,3,0
+P-10125,PLT-JAM,Jamshedpur Components,Valve,B,PLN-03,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,20.0,JAM-3C-58,2X_WEEK,42,339,560,135,245,1.1,0.58,4,0
+P-10189,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-04,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,24.0,PUN-5A-80,FORTNIGHTLY,54,108,53,60,78,0.3,0.57,5,0
+P-10491,PLT-PHA,Phaltan Megasite,Filter,B,PLN-05,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,10.0,PHA-4A-58,MONTHLY,62,1714,783,394,168,0.8,1.36,3,0
+P-10323,PLT-PHA,Phaltan Megasite,Filter,B,PLN-06,SUP-0024,Morales-Jones,Domestic,60,40,100,Healthy,20.0,PHA-5D-36,MONTHLY,15,646,179,118,233,1.0,0.87,6,0
+P-10245,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-07,SUP-0053,Chapman and Sons,Americas,15,40,55,Poor,,,,39,344,173,80,186,0.8,1.04,5,0
+P-10340,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-08,SUP-0004,Davis and Sons,Domestic,60,30,90,Healthy,20.0,PUN-3B-67,FORTNIGHTLY,17,168,34,11,191,12.9,4.06,69,3
+P-10047,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-09,SUP-0037,Smith-Bowen,Europe,60,25,85,At risk,200.0,JAM-4A-20,MONTHLY,85,35,10,17,100,34.6,1.23,45,2
+P-10157,PLT-JAM,Jamshedpur Components,Valve,B,PLN-11,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,48.0,JAM-2C-14,2X_WEEK,14,588,233,114,243,1.8,0.73,2,0
+P-10062,PLT-PHA,Phaltan Megasite,Filter,B,PLN-12,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,48.0,PHA-4B-87,MONTHLY,57,1820,517,254,156,5.3,1.29,5,0
+P-10312,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-01,SUP-0006,Gardner Robinson and Lawrence,Domestic,60,40,100,Healthy,10.0,PHA-7B-10,2X_WEEK,20,488,539,123,73,4.3,0.47,4,0
+P-10114,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-02,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,20.0,PHA-8C-66,MONTHLY,12,1007,529,62,152,1.5,1.35,4,0
+P-10101,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-03,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,200.0,JAM-4B-48,WEEKLY,8,312,204,56,171,11.8,1.21,3,0
+P-10260,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-04,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,20.0,PHA-7D-82,WEEKLY,20,238,222,88,200,7.3,0.72,1,0
+P-10114,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-05,SUP-0029,Ross Robinson and Bright,Domestic,45,40,85,At risk,20.0,,MONTHLY,12,590,333,62,187,1.7,0.8,6,0
+P-10224,PLT-PUN,Pune Engine Plant,Filter,B,PLN-06,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,48.0,PUN-3B-47,MONTHLY,34,1969,1076,289,38,14.5,1.31,5,0
+P-10137,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-07,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,24.0,PHA-3B-54,FORTNIGHTLY,32,268,103,80,173,6.8,1.02,6,0
+P-10367,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-08,SUP-0012,Dudley Group,Domestic,30,40,70,At risk,,PHA-8A-67,,20,507,147,93,172,5.2,0.91,12,0
+P-10168,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-09,SUP-0039,Harrell LLC,Europe,60,40,100,Healthy,24.0,PHA-2A-64,WEEKLY,39,3765,1145,325,230,0.3,1.45,7,0
+P-10314,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-10,SUP-0033,Ferrell Rice and Maddox,Europe,60,25,85,At risk,20.0,PHA-8D-40,MONTHLY,24,436,657,89,77,74.0,0.6,64,2
+P-10335,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-11,SUP-0058,Johnston Sanchez and Kennedy,Americas,15,40,55,Poor,,,,55,2026,1136,266,179,7.8,1.6,6,0
+P-10137,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-12,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,10.0,JAM-4B-60,FORTNIGHTLY,35,390,258,123,53,16.6,1.5,11,0
+P-10115,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,SUP-0029,Ross Robinson and Bright,Domestic,30,40,70,At risk,,JAM-5A-20,,13,256,88,64,120,5.0,1.02,3,0
+P-10069,PLT-PHA,Phaltan Megasite,Filter,B,PLN-02,SUP-0024,Morales-Jones,Domestic,15,40,55,Poor,,,,15,1100,622,119,78,0.4,1.37,6,0
+P-10017,PLT-PUN,Pune Engine Plant,Valve,B,PLN-03,SUP-0014,Mcclure Ward and Lee,Domestic,60,40,100,Healthy,200.0,PUN-4C-81,2X_WEEK,21,390,639,108,43,0.9,0.46,8,0
+P-10149,PLT-PUN,Pune Engine Plant,Valve,C,PLN-04,SUP-0030,Snyder Campos and Callahan,Europe,60,25,85,At risk,100.0,PUN-7C-39,MONTHLY,38,1164,623,229,51,47.6,1.13,46,2
+P-10430,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-05,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,48.0,JAM-6C-60,MONTHLY,10,655,250,46,173,16.7,1.31,8,0
+P-10126,PLT-PUN,Pune Engine Plant,Crankshaft,C,PLN-06,SUP-0009,Garcia-James,Domestic,60,40,100,Healthy,50.0,PUN-6A-42,2X_WEEK,13,20,39,9,131,2.1,0.46,2,0
+P-10101,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-07,SUP-0018,Flowers Martin and Kelly,Domestic,60,20,80,At risk,48.0,PHA-8B-77,WEEKLY,7,358,1053,44,111,22.9,1.47,42,2
+P-10143,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-08,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,48.0,JAM-2A-77,MONTHLY,64,879,1294,503,187,2.1,0.45,6,0
+P-10490,PLT-JAM,Jamshedpur Components,Valve,C,PLN-09,SUP-0030,Snyder Campos and Callahan,Europe,45,40,85,At risk,200.0,JAM-8A-53,,60,632,703,296,23,0.4,0.57,6,0
+P-10367,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-10,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,24.0,JAM-1D-59,2X_WEEK,21,339,315,89,27,1.3,0.64,7,0
+P-10429,PLT-PUN,Pune Engine Plant,Filter,C,PLN-11,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,50.0,PUN-6C-86,MONTHLY,36,1931,640,302,228,14.4,1.51,13,0
+P-10005,PLT-JAM,Jamshedpur Components,Filter,C,PLN-12,SUP-0004,Davis and Sons,Domestic,15,40,55,Poor,,,,18,2478,962,198,99,1.0,1.41,3,0
+P-10291,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-01,SUP-0024,Morales-Jones,Domestic,60,25,85,At risk,48.0,PHA-8B-88,WEEKLY,8,1277,896,72,186,86.8,1.21,55,2
+P-10308,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-02,SUP-0044,Allen-Allen,Europe,60,40,100,Healthy,48.0,JAM-4B-25,2X_WEEK,41,217,96,97,67,2.4,0.7,6,0
+P-10264,PLT-PHA,Phaltan Megasite,Crankshaft,C,PLN-03,SUP-0017,James Group,Domestic,60,40,100,Healthy,50.0,PHA-3A-30,DAILY,17,39,6,4,29,12.4,1.26,5,0
+P-10381,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-04,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,20.0,JAM-3A-81,WEEKLY,56,1539,392,551,244,3.6,0.99,3,0
+P-10279,PLT-PHA,Phaltan Megasite,Filter,C,PLN-05,SUP-0050,Harris Collins and Carney,APAC,60,35,95,Healthy,48.0,PHA-2C-24,MONTHLY,47,1167,3934,186,256,2.1,1.6,37,2
+P-10328,PLT-PHA,Phaltan Megasite,Filter,C,PLN-06,SUP-0037,Smith-Bowen,Europe,60,15,75,At risk,100.0,PHA-5B-11,2X_WEEK,34,4611,492,186,48,85.3,6.88,103,5
+P-10076,PLT-PUN,Pune Engine Plant,Filter,C,PLN-07,SUP-0008,Henderson Ramirez and Lewis,Domestic,30,40,70,At risk,,,DAILY,10,1911,809,163,194,0.0,1.58,2,0
+P-10034,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-08,SUP-0017,James Group,Domestic,60,40,100,Healthy,50.0,PHA-4C-49,DAILY,18,66,107,29,181,2.3,0.47,6,0
+P-10442,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-09,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,24.0,JAM-6C-78,MONTHLY,30,412,299,39,37,5.6,1.12,7,0
+P-10117,PLT-JAM,Jamshedpur Components,Valve,C,PLN-10,SUP-0003,Mcclain Miller and Henderson,Domestic,30,40,70,At risk,48.0,,,9,193,147,27,208,4.9,0.46,6,0
+P-10208,PLT-JAM,Jamshedpur Components,Filter,C,PLN-11,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,50.0,JAM-8C-25,2X_WEEK,48,694,520,299,110,8.0,0.97,10,0
+P-10364,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-12,SUP-0056,Jones-Young,Americas,60,25,85,At risk,48.0,JAM-7B-21,2X_WEEK,24,638,653,127,273,73.8,0.69,60,2
+P-10099,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-01,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,200.0,PUN-1C-82,DAILY,18,618,353,147,176,4.2,0.44,7,0
+P-10041,PLT-JAM,Jamshedpur Components,Turbocharger,C,PLN-02,SUP-0040,Romero Gonzalez and Brooks,Europe,60,25,85,At risk,50.0,JAM-5D-94,FORTNIGHTLY,27,40,21,11,180,56.6,1.06,46,2
+P-10178,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-03,SUP-0042,George Group,Europe,60,30,90,Healthy,100.0,JAM-8A-88,DAILY,53,255,74,33,432,9.2,1.59,41,2
+P-10139,PLT-PHA,Phaltan Megasite,Valve,C,PLN-04,SUP-0044,Allen-Allen,Europe,60,35,95,Healthy,200.0,PHA-1A-72,MONTHLY,40,487,1615,177,190,0.0,0.87,45,2
+P-10470,PLT-JAM,Jamshedpur Components,Filter,C,PLN-05,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,50.0,JAM-6C-92,MONTHLY,43,1450,534,249,25,4.8,1.11,8,0
+P-10357,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-06,SUP-0010,Abbott-Munoz,Domestic,60,30,90,Healthy,200.0,PUN-7A-43,2X_WEEK,9,265,201,27,429,2.1,1.13,40,2
+P-10285,PLT-PUN,Pune Engine Plant,Filter,C,PLN-07,SUP-0010,Abbott-Munoz,Domestic,45,40,85,At risk,48.0,PUN-2C-64,,9,831,1144,165,39,5.6,0.7,8,0
+P-10052,PLT-JAM,Jamshedpur Components,Valve,C,PLN-08,SUP-0042,George Group,Europe,60,40,100,Healthy,100.0,JAM-8D-17,2X_WEEK,52,560,410,107,275,3.1,0.9,5,0
+P-10041,PLT-PHA,Phaltan Megasite,Turbocharger,C,PLN-09,SUP-0040,Romero Gonzalez and Brooks,Europe,60,40,100,Healthy,24.0,PHA-3A-21,WEEKLY,43,41,32,12,161,7.7,1.13,5,0
+P-10208,PLT-PHA,Phaltan Megasite,Filter,C,PLN-10,SUP-0036,Rodriguez-Graham,Europe,60,40,100,Healthy,10.0,PHA-2C-89,DAILY,55,966,546,204,48,1.2,1.44,10,0
+P-10300,PLT-PHA,Phaltan Megasite,Bearing,C,PLN-11,SUP-0026,Wilkerson-Day,Domestic,60,40,100,Healthy,24.0,PHA-7C-79,FORTNIGHTLY,22,159,244,47,83,1.0,0.4,4,0
+P-10143,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-12,SUP-0035,Dyer Potter and Mack,Europe,60,30,90,Healthy,24.0,PHA-8A-76,DAILY,65,7939,405,306,288,2.3,4.83,65,3
+P-10331,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-01,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,48.0,PUN-6C-45,MONTHLY,18,389,60,37,75,4.6,1.37,6,0
+P-10447,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-02,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,10.0,PHA-6D-97,DAILY,52,1082,1397,345,106,8.2,0.71,9,0
+P-10059,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-03,SUP-0054,Robinson Jones and Welch,Americas,15,40,55,Poor,,,,38,1726,1120,438,277,8.4,0.95,6,0
+P-10380,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-04,SUP-0027,Baker and Sons,Domestic,60,25,85,At risk,48.0,PUN-3B-35,WEEKLY,17,242,248,64,113,24.9,0.92,8,0
+P-10472,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-05,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,100.0,PUN-3D-60,2X_WEEK,63,461,180,358,126,1.3,0.52,6,0
+P-10111,PLT-PHA,Phaltan Megasite,Filter,C,PLN-06,SUP-0042,George Group,Europe,60,40,100,Healthy,24.0,PHA-3C-74,FORTNIGHTLY,50,775,250,201,168,3.7,0.72,4,0
+P-10331,PLT-PHA,Phaltan Megasite,Bearing,C,PLN-07,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,24.0,PHA-6A-65,MONTHLY,18,153,210,37,207,0.2,0.56,2,0
+P-10177,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-08,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,10.0,PUN-3D-32,DAILY,56,1214,1064,453,210,3.3,0.59,4,0
+P-10477,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-09,SUP-0010,Abbott-Munoz,Domestic,15,40,55,Poor,,,,9,1116,321,150,220,1.8,1.26,8,0
+P-10472,PLT-PHA,Phaltan Megasite,Bearing,C,PLN-10,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,20.0,PHA-8C-66,DAILY,67,429,573,306,199,1.6,0.5,5,0
+P-10221,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-11,SUP-0013,Arnold Ltd,Domestic,45,40,85,At risk,,JAM-4C-63,MONTHLY,19,1214,721,195,162,1.2,0.6,4,0
+P-10015,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-12,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,48.0,PUN-6D-31,WEEKLY,55,819,1149,337,115,0.2,0.68,7,0
+P-10425,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-01,SUP-0047,Anderson Group,Europe,60,40,100,Healthy,20.0,JAM-8D-43,DAILY,54,380,131,108,147,3.7,1.18,3,0
+P-10063,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-02,SUP-0050,Harris Collins and Carney,APAC,60,40,100,Healthy,200.0,JAM-2C-29,MONTHLY,47,586,430,107,239,5.0,1.3,3,0
+P-10498,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,SUP-0023,Perez Inc,Domestic,45,40,85,At risk,,JAM-6A-57,FORTNIGHTLY,9,3070,667,168,130,11.1,1.43,6,0
+P-10472,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-04,SUP-0035,Dyer Potter and Mack,Europe,60,40,100,Healthy,100.0,JAM-1A-40,MONTHLY,68,433,358,288,271,7.8,0.52,5,0
+P-10257,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-05,SUP-0008,Henderson Ramirez and Lewis,Domestic,60,40,100,Healthy,200.0,JAM-7A-28,DAILY,10,56,47,15,33,2.8,0.59,8,0
+P-10377,PLT-JAM,Jamshedpur Components,Valve,C,PLN-06,SUP-0047,Anderson Group,Europe,60,35,95,Healthy,20.0,JAM-7C-30,2X_WEEK,55,266,1912,114,224,0.4,0.64,53,2
+P-10461,PLT-PUN,Pune Engine Plant,Valve,C,PLN-07,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,50.0,PUN-8A-28,MONTHLY,39,960,310,120,108,2.1,1.56,1,0
+P-10063,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-08,SUP-0050,Harris Collins and Carney,APAC,60,30,90,Healthy,50.0,PUN-2A-45,MONTHLY,44,2545,329,101,219,6.8,5.79,67,3
+P-10217,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-09,SUP-0034,Frazier Inc,Europe,60,30,90,Healthy,50.0,PHA-3B-55,DAILY,56,8480,1011,329,220,9.4,5.24,57,3
+P-10157,PLT-PHA,Phaltan Megasite,Valve,C,PLN-10,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,200.0,PHA-3B-66,WEEKLY,15,858,184,79,221,1.8,1.56,4,0
+P-10477,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-11,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,20.0,PUN-4A-37,2X_WEEK,9,615,529,125,91,0.7,0.75,6,0
+P-10015,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-12,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,50.0,JAM-4C-88,MONTHLY,56,1291,1097,347,291,4.0,1.14,5,0
+P-10459,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-01,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,48.0,JAM-1B-62,FORTNIGHTLY,53,1586,599,173,79,5.0,1.47,5,0
+P-10259,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-02,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,200.0,PHA-8A-23,DAILY,19,71,64,23,126,3.5,0.46,3,0
+P-10463,PLT-JAM,Jamshedpur Components,Valve,C,PLN-03,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,24.0,JAM-7B-87,2X_WEEK,42,779,401,159,116,0.8,0.7,6,0
+P-10377,PLT-PHA,Phaltan Megasite,Valve,C,PLN-04,SUP-0047,Anderson Group,Europe,60,35,95,Healthy,20.0,PHA-8C-85,FORTNIGHTLY,53,160,1209,77,281,10.5,0.41,37,2
+P-10349,PLT-PUN,Pune Engine Plant,Valve,C,PLN-05,SUP-0005,Guzman Hoffman and Baldwin,Domestic,60,40,100,Healthy,200.0,PUN-2C-56,WEEKLY,16,276,319,55,293,4.3,0.49,6,0
+P-10132,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,SUP-0038,Baker Mason and White,Europe,60,35,95,Healthy,100.0,PHA-4C-73,FORTNIGHTLY,54,1589,4109,375,202,0.5,1.07,30,2
+P-10399,PLT-JAM,Jamshedpur Components,Valve,C,PLN-07,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,50.0,JAM-2C-82,2X_WEEK,55,665,489,175,34,6.7,1.21,3,0
+P-10498,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,10.0,PHA-7D-23,2X_WEEK,10,2874,1883,186,114,2.5,1.45,6,0
+P-10275,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-09,SUP-0030,Snyder Campos and Callahan,Europe,30,40,70,At risk,,,DAILY,57,2429,1551,604,75,8.0,1.54,4,0
+P-10459,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-10,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,50.0,PHA-1B-31,MONTHLY,55,1175,1043,151,123,0.5,1.12,3,0
+P-10333,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-11,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,200.0,PHA-5D-16,2X_WEEK,30,1475,771,145,34,1.0,1.48,9,0
+P-10327,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-12,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,10.0,PUN-4A-12,FORTNIGHTLY,13,3410,805,258,297,3.4,1.46,7,0
+P-10424,PLT-PHA,Phaltan Megasite,Filter,C,PLN-01,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,200.0,PHA-5B-88,2X_WEEK,55,730,145,176,291,6.3,1.56,9,0
+P-10250,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-02,SUP-0007,Blake and Sons,Domestic,60,40,100,Healthy,20.0,PUN-7A-81,MONTHLY,20,426,200,44,58,5.6,1.42,4,0
+P-10387,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,SUP-0057,Washington Ryan and Cummings,Americas,15,40,55,Poor,,,,43,3728,1860,419,191,2.2,1.36,7,0
+P-10058,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,SUP-0032,Carlson-Cruz,Europe,45,40,85,At risk,,PHA-7D-76,FORTNIGHTLY,41,1466,780,323,122,0.8,1.18,7,0
+P-10385,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-05,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,48.0,JAM-7D-23,2X_WEEK,12,3041,973,261,150,4.7,1.42,1,0
+P-10276,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-06,SUP-0006,Gardner Robinson and Lawrence,Domestic,15,40,55,Poor,,,,20,1697,1416,138,236,10.2,1.09,4,0
+P-10269,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-07,SUP-0055,Jones Inc,Americas,60,30,90,Healthy,200.0,JAM-5D-39,MONTHLY,37,1024,335,180,497,0.8,1.26,38,2
+P-10051,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,SUP-0042,George Group,Europe,30,40,70,At risk,48.0,,,52,1378,359,162,99,6.8,1.56,6,0
+P-10079,PLT-PUN,Pune Engine Plant,Valve,C,PLN-09,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,100.0,PUN-6C-89,FORTNIGHTLY,20,431,356,54,24,5.0,1.07,6,0
+P-10461,PLT-JAM,Jamshedpur Components,Valve,C,PLN-10,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,10.0,JAM-1A-83,2X_WEEK,40,656,154,106,29,4.2,1.24,8,0
+P-10079,PLT-JAM,Jamshedpur Components,Valve,C,PLN-11,SUP-0027,Baker and Sons,Domestic,60,25,85,At risk,48.0,JAM-6C-47,FORTNIGHTLY,29,170,160,69,249,30.5,0.43,47,2
+P-10331,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-12,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,20.0,JAM-2A-96,MONTHLY,17,265,71,26,131,7.7,1.21,7,0
+P-10099,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-01,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,24.0,JAM-5A-56,WEEKLY,18,1065,627,128,43,7.3,1.07,5,0
+P-10006,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-02,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,50.0,PHA-7A-93,MONTHLY,41,1043,519,119,275,1.7,1.21,6,0
+P-10419,PLT-PHA,Phaltan Megasite,Filter,C,PLN-03,SUP-0002,Doyle Ltd,Domestic,60,40,100,Healthy,48.0,PHA-8C-55,DAILY,9,1287,249,90,58,2.3,1.26,3,0
+P-10418,PLT-PHA,Phaltan Megasite,Valve,C,PLN-04,SUP-0016,Galloway-Wyatt,Domestic,60,40,100,Healthy,48.0,PHA-2C-21,FORTNIGHTLY,19,508,673,91,243,1.2,0.58,4,0
+P-10251,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-05,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,10.0,PHA-3A-10,FORTNIGHTLY,37,271,102,40,234,10.5,1.52,3,0
+P-10385,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,SUP-0029,Ross Robinson and Bright,Domestic,60,40,100,Healthy,24.0,PHA-1C-50,FORTNIGHTLY,13,1534,1654,257,70,7.7,0.78,4,0
+P-10044,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-07,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,100.0,JAM-2C-35,MONTHLY,20,172,124,34,45,0.9,1.09,7,0
+P-10390,PLT-PHA,Phaltan Megasite,Valve,C,PLN-08,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,50.0,PHA-1B-18,MONTHLY,41,405,151,126,154,7.6,0.76,5,0
+P-10268,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-09,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,200.0,PUN-8D-18,FORTNIGHTLY,7,231,143,23,102,10.0,1.15,2,0
+P-10153,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-10,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,200.0,JAM-5A-23,2X_WEEK,10,3581,1500,290,246,9.5,1.26,1,0
+P-10058,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-11,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,100.0,JAM-4C-13,DAILY,39,714,1084,277,244,5.5,0.65,6,0
+P-10045,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-12,SUP-0045,Arroyo Miller and Tucker,Europe,60,40,100,Healthy,10.0,JAM-8A-26,2X_WEEK,46,755,693,189,145,9.1,0.85,6,0
+P-10267,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-01,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,50.0,PUN-7B-11,2X_WEEK,56,544,243,68,113,4.4,1.04,4,0
+P-10484,PLT-PUN,Pune Engine Plant,Valve,C,PLN-02,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,24.0,PUN-2D-90,2X_WEEK,41,1117,590,185,24,4.7,1.34,4,0
+P-10461,PLT-PHA,Phaltan Megasite,Valve,C,PLN-03,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,200.0,PHA-8A-13,DAILY,38,692,319,77,67,3.6,1.42,4,0
+P-10267,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-04,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,50.0,JAM-5A-25,DAILY,57,604,483,86,74,7.3,1.17,7,0
+P-10267,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-05,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,100.0,PHA-4C-63,WEEKLY,54,431,140,64,254,1.5,0.84,4,0
+P-10379,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-06,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,50.0,JAM-6A-96,FORTNIGHTLY,9,3197,1242,349,210,1.2,1.25,5,0
+P-10181,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-07,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,24.0,JAM-3B-39,FORTNIGHTLY,37,116,36,33,282,5.1,0.9,5,0
+P-10183,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,100.0,PHA-1A-42,DAILY,53,1218,407,269,238,13.7,1.12,14,0
+P-10016,PLT-PUN,Pune Engine Plant,Filter,C,PLN-09,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,100.0,PUN-7D-11,MONTHLY,15,1349,709,101,295,0.4,1.35,6,0
+P-10233,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-10,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,200.0,JAM-5C-66,2X_WEEK,43,548,406,186,264,1.5,0.57,10,0
+P-10444,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,SUP-0054,Robinson Jones and Welch,Americas,45,40,85,At risk,,PUN-2C-40,DAILY,41,318,256,116,156,10.5,0.6,5,0
+P-10445,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-12,SUP-0023,Perez Inc,Domestic,60,30,90,Healthy,24.0,PUN-8A-77,MONTHLY,10,749,75,19,77,3.3,6.33,58,3
+P-10120,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-01,SUP-0032,Carlson-Cruz,Europe,30,40,70,At risk,,,2X_WEEK,38,3831,1206,504,288,6.1,1.53,5,0
+P-10414,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-02,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,24.0,PHA-6C-93,MONTHLY,55,668,379,191,190,2.2,1.16,8,0
+P-10034,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-03,SUP-0017,James Group,Domestic,60,40,100,Healthy,10.0,PUN-7C-14,FORTNIGHTLY,19,33,54,18,113,0.2,0.42,2,0
+P-10484,PLT-JAM,Jamshedpur Components,Valve,C,PLN-04,SUP-0056,Jones-Young,Americas,15,40,55,Poor,,,,42,939,520,159,208,14.9,1.27,6,0
+P-10016,PLT-JAM,Jamshedpur Components,Filter,C,PLN-05,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,50.0,JAM-1A-44,DAILY,15,1179,925,139,179,4.2,1.24,4,0
+P-10130,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,SUP-0027,Baker and Sons,Domestic,30,40,70,At risk,,PHA-2C-78,,20,2126,1434,232,74,2.6,1.23,9,0
+P-10332,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-07,SUP-0025,Walter Edwards and Rios,Domestic,60,40,100,Healthy,200.0,JAM-8C-58,MONTHLY,13,2090,1841,159,35,1.6,0.99,4,0
+P-10283,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,SUP-0045,Arroyo Miller and Tucker,Europe,60,35,95,Healthy,20.0,PHA-5D-76,DAILY,46,1862,11084,500,206,11.4,0.86,34,1
+P-10316,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-09,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,10.0,PUN-8C-41,WEEKLY,51,241,109,68,154,13.5,1.34,8,0
+P-10233,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-10,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,20.0,PUN-3C-34,WEEKLY,41,1242,395,170,282,2.4,1.4,3,0
+P-10414,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,SUP-0058,Johnston Sanchez and Kennedy,Americas,30,40,70,At risk,,,WEEKLY,54,359,303,166,190,2.5,0.65,4,0
+P-10054,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-12,SUP-0059,Lee-Davis,Americas,30,40,70,At risk,,PHA-6C-12,,65,1325,180,207,283,7.5,1.56,4,0
+P-10409,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-01,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,50.0,PHA-5C-85,WEEKLY,69,119,26,31,249,5.3,1.09,6,0
+P-10259,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-02,SUP-0004,Davis and Sons,Domestic,60,40,100,Healthy,100.0,JAM-1B-77,FORTNIGHTLY,18,137,48,16,127,0.6,1.3,5,0
+P-10468,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,SUP-0032,Carlson-Cruz,Europe,60,40,100,Healthy,48.0,JAM-2B-93,FORTNIGHTLY,39,1409,1200,184,105,0.0,0.87,4,0
+P-10236,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,SUP-0031,Burton Ltd,Europe,30,40,70,At risk,24.0,,,55,1172,479,211,22,2.1,1.43,3,0
+P-10468,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-05,SUP-0032,Carlson-Cruz,Europe,60,25,85,At risk,10.0,PHA-4C-62,MONTHLY,27,1406,1422,151,23,46.4,0.89,50,2
+P-10453,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,SUP-0053,Chapman and Sons,Americas,60,30,90,Healthy,100.0,PHA-7B-36,FORTNIGHTLY,37,1452,217,229,576,3.2,1.48,30,1
+P-10255,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-07,SUP-0060,Gomez-Jenkins,EMEA,60,30,90,Healthy,20.0,JAM-1B-11,2X_WEEK,40,9307,572,297,37,2.5,4.68,67,3
+P-10399,PLT-PUN,Pune Engine Plant,Valve,C,PLN-08,SUP-0031,Burton Ltd,Europe,60,40,100,Healthy,48.0,PUN-3C-43,2X_WEEK,55,217,252,107,69,1.4,0.6,5,0
+P-10163,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-09,SUP-0013,Arnold Ltd,Domestic,60,40,100,Healthy,100.0,JAM-6B-71,FORTNIGHTLY,18,102,73,46,76,3.5,0.63,3,0
+P-10130,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-10,SUP-0027,Baker and Sons,Domestic,60,40,100,Healthy,50.0,PUN-2B-54,WEEKLY,20,1608,1284,231,132,1.2,1.11,10,0
+P-10295,PLT-PUN,Pune Engine Plant,Filter,C,PLN-11,SUP-0055,Jones Inc,Americas,60,30,90,Healthy,24.0,PUN-1D-65,MONTHLY,37,385,157,53,516,4.2,0.83,32,2
+P-10436,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-12,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,24.0,JAM-6A-49,WEEKLY,7,1204,756,90,256,9.5,1.54,3,0
+P-10366,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-01,SUP-0041,Ryan PLC,Europe,60,40,100,Healthy,100.0,PHA-6A-33,2X_WEEK,37,1065,406,142,237,4.3,0.82,4,0
+P-10233,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-02,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,24.0,PHA-3C-62,WEEKLY,42,1170,184,146,21,5.1,1.57,2,0
+P-10181,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-03,SUP-0041,Ryan PLC,Europe,60,30,90,Healthy,200.0,PHA-6A-77,2X_WEEK,39,551,61,23,260,8.3,5.75,58,3
+P-10215,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-04,SUP-0043,Rodriguez LLC,Europe,60,40,100,Healthy,48.0,PUN-3D-73,MONTHLY,46,865,1163,375,36,1.0,0.51,3,0
+P-10255,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-05,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,10.0,PUN-6C-48,FORTNIGHTLY,39,1593,1425,270,228,1.7,0.95,5,0
+P-10079,PLT-PHA,Phaltan Megasite,Valve,C,PLN-06,SUP-0027,Baker and Sons,Domestic,15,40,55,Poor,,,,20,372,181,28,75,4.7,1.55,2,0
+P-10269,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-07,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,200.0,PHA-2A-70,MONTHLY,39,201,471,123,211,11.4,0.42,7,0
+P-10444,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-08,SUP-0054,Robinson Jones and Welch,Americas,45,40,85,At risk,100.0,,FORTNIGHTLY,41,196,174,68,162,7.9,0.54,7,0
+P-10444,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-09,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,50.0,JAM-5B-76,WEEKLY,41,423,91,75,89,3.7,1.18,3,0
+P-10073,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-10,SUP-0039,Harrell LLC,Europe,60,40,100,Healthy,20.0,PHA-3B-60,2X_WEEK,41,350,375,91,71,5.5,0.58,4,0
+P-10096,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,SUP-0039,Harrell LLC,Europe,60,30,90,Healthy,10.0,PUN-7B-90,2X_WEEK,39,4390,503,122,77,0.9,7.09,55,3
+P-10222,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-12,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,200.0,JAM-8B-31,2X_WEEK,41,829,1323,190,273,2.0,0.55,2,0
+P-10400,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-01,SUP-0051,Brooks Lam and Hayes,APAC,60,40,100,Healthy,24.0,PHA-5D-75,FORTNIGHTLY,50,845,1157,436,201,6.4,0.51,7,0
+P-10458,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-02,SUP-0038,Baker Mason and White,Europe,60,25,85,At risk,50.0,JAM-2A-97,2X_WEEK,39,2468,731,480,227,23.4,1.37,49,2
+P-10446,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,50.0,JAM-7D-56,DAILY,41,1286,552,150,219,1.4,1.34,6,0
+P-10441,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-04,SUP-0022,Watts Robinson and Nguyen,Domestic,60,40,100,Healthy,20.0,PUN-4D-78,2X_WEEK,7,235,244,80,82,6.2,0.41,8,0
+P-10441,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-05,SUP-0022,Watts Robinson and Nguyen,Domestic,15,40,55,Poor,,,,8,751,154,71,267,1.4,1.33,3,0
+P-10151,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-06,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,200.0,PHA-4A-12,DAILY,55,414,413,260,61,0.5,0.41,4,0
+P-10128,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-07,SUP-0034,Frazier Inc,Europe,60,40,100,Healthy,200.0,PUN-1A-14,MONTHLY,56,648,281,155,215,2.6,0.98,7,0
+P-10235,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-08,SUP-0020,Reid Ferguson and Sanchez,Domestic,60,40,100,Healthy,50.0,JAM-4D-69,MONTHLY,13,320,190,41,292,7.0,0.55,4,0
+P-10179,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-09,SUP-0041,Ryan PLC,Europe,30,40,70,At risk,100.0,,,38,532,274,63,166,0.9,1.36,5,0
+P-10218,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-10,SUP-0028,Hoffman Baker and Richards,Domestic,30,40,70,At risk,20.0,,,9,235,140,20,189,2.9,0.62,5,0
+P-10360,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-11,SUP-0049,Hickman Ltd,APAC,60,40,100,Healthy,48.0,JAM-5C-51,DAILY,34,1335,437,156,243,3.1,1.28,5,0
+P-10368,PLT-JAM,Jamshedpur Components,Filter,C,PLN-12,SUP-0060,Gomez-Jenkins,EMEA,60,25,85,At risk,100.0,JAM-2D-59,FORTNIGHTLY,56,551,684,145,126,30.7,0.75,47,2
+P-10010,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-01,SUP-0030,Snyder Campos and Callahan,Europe,60,40,100,Healthy,24.0,JAM-1C-98,WEEKLY,59,1014,683,224,254,0.2,0.9,4,0
+P-10255,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-02,SUP-0060,Gomez-Jenkins,EMEA,60,40,100,Healthy,20.0,PHA-8A-91,WEEKLY,38,1972,616,152,196,1.6,1.58,4,0
+P-10368,PLT-PUN,Pune Engine Plant,Filter,C,PLN-03,SUP-0060,Gomez-Jenkins,EMEA,60,35,95,Healthy,100.0,PUN-8B-93,WEEKLY,38,320,2949,129,251,0.5,0.46,34,2
+P-10467,PLT-PUN,Pune Engine Plant,Filter,C,PLN-04,SUP-0023,Perez Inc,Domestic,60,40,100,Healthy,50.0,PUN-3D-80,DAILY,10,294,582,45,163,3.3,0.5,6,0
+P-10134,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-05,SUP-0056,Jones-Young,Americas,60,15,75,At risk,24.0,JAM-5D-10,FORTNIGHTLY,44,18438,1670,556,157,22.7,7.47,59,3
+P-10394,PLT-PUN,Pune Engine Plant,Filter,C,PLN-06,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,20.0,PUN-6A-19,DAILY,21,348,144,80,31,0.3,0.58,7,0
+P-10240,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-07,SUP-0055,Jones Inc,Americas,60,40,100,Healthy,20.0,PUN-6A-18,MONTHLY,36,3356,1384,536,204,15.6,1.57,1,0
+P-10378,PLT-JAM,Jamshedpur Components,Filter,C,PLN-08,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,20.0,JAM-5D-93,FORTNIGHTLY,53,375,372,63,205,12.6,0.97,5,0
+P-10218,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-09,SUP-0028,Hoffman Baker and Richards,Domestic,60,40,100,Healthy,20.0,PUN-1D-79,2X_WEEK,9,447,200,17,249,16.0,1.48,6,0
+P-10458,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-10,SUP-0038,Baker Mason and White,Europe,60,40,100,Healthy,100.0,PHA-4C-56,WEEKLY,53,573,1021,413,294,3.0,0.45,7,0
+P-10195,PLT-PUN,Pune Engine Plant,Filter,C,PLN-11,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,48.0,PUN-4C-32,MONTHLY,41,645,381,171,146,5.3,1.21,6,0
+P-10479,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-12,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,100.0,JAM-7A-95,MONTHLY,53,809,1188,305,195,6.6,0.67,6,0
+P-10128,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-01,SUP-0034,Frazier Inc,Europe,60,40,100,Healthy,50.0,PHA-4C-62,2X_WEEK,52,579,238,146,109,5.2,1.17,8,0
+P-10394,PLT-PHA,Phaltan Megasite,Filter,C,PLN-02,SUP-0012,Dudley Group,Domestic,60,40,100,Healthy,50.0,PHA-5B-70,2X_WEEK,22,796,405,61,290,2.6,1.45,5,0
+P-10479,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-03,SUP-0046,Spence PLC,Europe,60,40,100,Healthy,20.0,PHA-1B-82,WEEKLY,56,1263,945,311,269,5.3,1.06,1,0
+P-10096,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,SUP-0039,Harrell LLC,Europe,60,25,85,At risk,100.0,PHA-8D-36,FORTNIGHTLY,25,263,332,66,172,59.6,0.67,54,2
+P-10480,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-05,SUP-0059,Lee-Davis,Americas,60,40,100,Healthy,20.0,JAM-8C-26,MONTHLY,66,313,325,184,202,1.8,0.51,4,0
+P-10207,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-06,SUP-0033,Ferrell Rice and Maddox,Europe,60,40,100,Healthy,20.0,PUN-5C-72,2X_WEEK,43,1470,553,336,61,4.3,1.06,6,0
+P-10469,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-07,SUP-0052,Walker LLC,APAC,60,30,90,Healthy,50.0,PUN-5D-31,2X_WEEK,32,402,28,10,72,7.0,5.75,56,3
+P-10386,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-08,SUP-0002,Doyle Ltd,Domestic,15,40,55,Poor,,,,8,723,456,81,222,0.4,0.73,4,0
+P-10161,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-09,SUP-0033,Ferrell Rice and Maddox,Europe,60,30,90,Healthy,48.0,PHA-4B-56,WEEKLY,43,2938,140,158,260,10.2,4.43,51,3
+P-10469,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-10,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,10.0,PHA-7C-46,WEEKLY,31,69,18,11,185,0.8,1.03,10,0
+P-10088,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-11,SUP-0015,Williams and Sons,Domestic,60,40,100,Healthy,200.0,PHA-6C-95,2X_WEEK,15,502,556,41,203,3.9,0.89,4,0
+P-10339,PLT-PHA,Phaltan Megasite,Filter,C,PLN-12,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,50.0,PHA-7D-47,FORTNIGHTLY,15,341,136,30,141,3.2,0.87,4,0
+P-10469,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-01,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,48.0,JAM-8B-44,DAILY,30,53,21,9,54,4.4,0.87,4,0
+P-10225,PLT-PHA,Phaltan Megasite,Filter,C,PLN-02,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,24.0,PHA-4B-16,MONTHLY,41,481,94,55,203,1.1,1.4,4,0
+P-10225,PLT-JAM,Jamshedpur Components,Filter,C,PLN-03,SUP-0054,Robinson Jones and Welch,Americas,60,40,100,Healthy,200.0,JAM-2A-63,MONTHLY,39,517,287,50,55,4.3,1.53,4,0
+P-10066,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-04,SUP-0056,Jones-Young,Americas,60,40,100,Healthy,100.0,JAM-8A-22,FORTNIGHTLY,44,929,299,202,64,12.3,1.12,7,0
+P-10210,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-05,SUP-0058,Johnston Sanchez and Kennedy,Americas,15,40,55,Poor,,,,55,634,317,79,84,4.4,1.05,4,0
+P-10339,PLT-PUN,Pune Engine Plant,Filter,C,PLN-06,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,48.0,PUN-6A-79,FORTNIGHTLY,15,483,118,25,88,1.3,1.47,3,0
+P-10210,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-07,SUP-0058,Johnston Sanchez and Kennedy,Americas,60,40,100,Healthy,24.0,PHA-8C-68,MONTHLY,54,539,176,82,226,0.0,0.93,4,0
+P-10457,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-08,SUP-0037,Smith-Bowen,Europe,30,40,70,At risk,24.0,,,55,690,456,145,170,7.3,1.33,5,0
+P-10457,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-09,SUP-0037,Smith-Bowen,Europe,60,40,100,Healthy,200.0,PHA-8A-39,DAILY,53,484,303,104,119,5.7,1.18,5,0
+P-10307,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-10,SUP-0035,Dyer Potter and Mack,Europe,60,25,85,At risk,100.0,PUN-7B-41,2X_WEEK,40,1488,306,147,267,56.1,1.57,51,2
+P-10078,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-11,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,100.0,JAM-4A-44,2X_WEEK,19,214,143,60,63,1.5,0.68,4,0
+P-10078,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-12,SUP-0001,Rodriguez Figueroa and Sanchez,Domestic,60,40,100,Healthy,200.0,PUN-4A-56,DAILY,20,295,250,48,80,0.9,1.06,3,0
+P-10007,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-01,SUP-0010,Abbott-Munoz,Domestic,45,40,85,At risk,,JAM-4A-87,DAILY,9,674,478,39,74,2.3,1.2,8,0
+P-10355,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-02,SUP-0011,Blair PLC,Domestic,60,30,90,Healthy,20.0,PHA-8B-83,MONTHLY,15,502,209,39,511,2.0,1.41,43,2
+P-10355,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-03,SUP-0011,Blair PLC,Domestic,60,40,100,Healthy,10.0,PUN-3C-35,FORTNIGHTLY,14,180,160,27,67,1.1,0.73,2,0
+P-10086,PLT-JAM,Jamshedpur Components,Piston,A,PLN-09,SUP-0052,Walker LLC,APAC,60,40,100,Healthy,10.0,JAM-2D-95,WEEKLY,31,752,309,123,110,2.8,1.57,0,0
+P-10266,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-07,SUP-0019,Adams Zuniga and Wong,Domestic,15,40,55,Poor,,,,22,1309,993,173,93,3.5,0.88,0,0
+P-10243,PLT-PUN,Pune Engine Plant,Valve,B,PLN-02,SUP-0010,Abbott-Munoz,Domestic,60,40,100,Healthy,100.0,PUN-5D-53,2X_WEEK,10,1338,262,142,108,5.3,1.22,0,0
+P-10103,PLT-JAM,Jamshedpur Components,Piston,B,PLN-06,SUP-0018,Flowers Martin and Kelly,Domestic,60,40,100,Healthy,24.0,JAM-8B-65,2X_WEEK,8,212,96,29,294,2.8,1.07,0,0
+P-10328,PLT-PUN,Pune Engine Plant,Filter,B,PLN-10,SUP-0037,Smith-Bowen,Europe,15,40,55,Poor,,,,53,801,647,238,253,2.2,1.06,0,0

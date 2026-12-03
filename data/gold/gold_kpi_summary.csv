@@ -1,0 +1,2 @@
+planning_records,distinct_parts,records_with_recurring,recurring_exceptions_per_100_records,detections,high_conf_detections,avg_pfep_health_score,excess_inventory_inr,expedite_freight_inr,shortage_exposure_inr,total_impact_inr,total_impact_inr_cr
+723,500,116,16.0,221,216,94.0,204625574.0,39834000.0,92541136.0,337000711.0,33.7

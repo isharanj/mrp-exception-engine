@@ -1,0 +1,2 @@
+defect_type,part_id,plant_id,receipts_n,lt_drift_pct,moq_months,lot_months,ss_review_age_days,cv_shift_pct,why_missed
+STALE_LEAD_TIME,P-10328,PLT-PHA,3,85.3,6.88,0.73,48,8.0,blocked by min-receipts gate (3 receipts)

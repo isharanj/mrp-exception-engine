@@ -1,0 +1,61 @@
+supplier_id,supplier_name,country,region,incoterm,reliability_tier
+SUP-0001,Rodriguez Figueroa and Sanchez,India,Domestic,FOB,B
+SUP-0002,Doyle Ltd,India,Domestic,CIF,B
+SUP-0003,Mcclain Miller and Henderson,India,Domestic,FOB,C
+SUP-0004,Davis and Sons,India,Domestic,EXW,A
+SUP-0005,Guzman Hoffman and Baldwin,India,Domestic,FCA,B
+SUP-0006,Gardner Robinson and Lawrence,India,Domestic,FOB,C
+SUP-0007,Blake and Sons,India,Domestic,FCA,A
+SUP-0008,Henderson Ramirez and Lewis,India,Domestic,DAP,C
+SUP-0009,Garcia-James,India,Domestic,FOB,A
+SUP-0010,Abbott-Munoz,India,Domestic,FOB,B
+SUP-0011,Blair PLC,India,Domestic,EXW,A
+SUP-0012,Dudley Group,India,Domestic,EXW,A
+SUP-0013,Arnold Ltd,India,Domestic,FCA,A
+SUP-0014,Mcclure Ward and Lee,India,Domestic,DAP,B
+SUP-0015,Williams and Sons,India,Domestic,DAP,A
+SUP-0016,Galloway-Wyatt,India,Domestic,FOB,B
+SUP-0017,James Group,India,Domestic,DAP,A
+SUP-0018,Flowers Martin and Kelly,India,Domestic,FOB,B
+SUP-0019,Adams Zuniga and Wong,India,Domestic,FCA,A
+SUP-0020,Reid Ferguson and Sanchez,India,Domestic,DAP,B
+SUP-0021,Gray-Mayo,India,Domestic,FOB,A
+SUP-0022,Watts Robinson and Nguyen,India,Domestic,FCA,B
+SUP-0023,Perez Inc,India,Domestic,DAP,B
+SUP-0024,Morales-Jones,India,Domestic,FOB,B
+SUP-0025,Walter Edwards and Rios,India,Domestic,FCA,C
+SUP-0026,Wilkerson-Day,India,Domestic,DAP,C
+SUP-0027,Baker and Sons,India,Domestic,DAP,A
+SUP-0028,Hoffman Baker and Richards,India,Domestic,CIF,A
+SUP-0029,Ross Robinson and Bright,India,Domestic,DAP,C
+SUP-0030,Snyder Campos and Callahan,Germany,Europe,DAP,B
+SUP-0031,Burton Ltd,Germany,Europe,DAP,B
+SUP-0032,Carlson-Cruz,Germany,Europe,FOB,A
+SUP-0033,Ferrell Rice and Maddox,Germany,Europe,DAP,C
+SUP-0034,Frazier Inc,Germany,Europe,FOB,A
+SUP-0035,Dyer Potter and Mack,Germany,Europe,FOB,A
+SUP-0036,Rodriguez-Graham,Italy,Europe,FOB,B
+SUP-0037,Smith-Bowen,Italy,Europe,FCA,B
+SUP-0038,Baker Mason and White,Italy,Europe,FCA,C
+SUP-0039,Harrell LLC,United Kingdom,Europe,DAP,B
+SUP-0040,Romero Gonzalez and Brooks,United Kingdom,Europe,DAP,B
+SUP-0041,Ryan PLC,United Kingdom,Europe,CIF,A
+SUP-0042,George Group,France,Europe,FOB,C
+SUP-0043,Rodriguez LLC,France,Europe,CIF,B
+SUP-0044,Allen-Allen,Poland,Europe,CIF,A
+SUP-0045,Arroyo Miller and Tucker,Poland,Europe,CIF,B
+SUP-0046,Spence PLC,Czechia,Europe,EXW,A
+SUP-0047,Anderson Group,Czechia,Europe,DAP,A
+SUP-0048,Martin Rose and Obrien,China,APAC,FCA,A
+SUP-0049,Hickman Ltd,China,APAC,EXW,A
+SUP-0050,Harris Collins and Carney,China,APAC,EXW,A
+SUP-0051,Brooks Lam and Hayes,China,APAC,CIF,A
+SUP-0052,Walker LLC,China,APAC,FCA,B
+SUP-0053,Chapman and Sons,United States,Americas,DAP,B
+SUP-0054,Robinson Jones and Welch,United States,Americas,EXW,B
+SUP-0055,Jones Inc,United States,Americas,FCA,B
+SUP-0056,Jones-Young,United States,Americas,FOB,C
+SUP-0057,Washington Ryan and Cummings,Mexico,Americas,CIF,B
+SUP-0058,Johnston Sanchez and Kennedy,Mexico,Americas,FCA,B
+SUP-0059,Lee-Davis,Brazil,Americas,DAP,C
+SUP-0060,Gomez-Jenkins,Turkey,EMEA,EXW,A

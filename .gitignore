@@ -1,0 +1,14 @@
+# Generated artefacts — everything here is reproducible with `python src/run_all.py`
+data/mrp.duckdb
+data/bronze/
+__pycache__/
+*.pyc
+
+# Keep the gold layer and ground truth committed: they are what a reviewer
+# wants to open without installing anything, and they are small.
+!data/gold/
+!data/ground_truth.csv
+
+# Power BI
+*.pbix.bak
+~$*

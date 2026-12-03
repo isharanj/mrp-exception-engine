@@ -1,0 +1,222 @@
+impact_rank,part_id,plant_id,plant_name,commodity,abc_class,planner_id,supplier_name,supplier_country,supplier_region,root_cause_code,parameter_name,confidence,current_setting,recommended_setting,excess_cycle_stock_inr,excess_safety_stock_inr,expedite_freight_inr,shortage_exposure_inr,total_impact_inr,annual_carrying_cost_inr
+1,P-10131,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-07,Doyle Ltd,India,Domestic,OVERSIZED_MOQ,moq,HIGH,4208,677,19840565.0,0.0,0.0,0.0,19840565.0,4364924.0
+2,P-10056,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,Gardner Robinson and Lawrence,India,Domestic,OVERSIZED_MOQ,moq,HIGH,6252,868,17798831.0,0.0,0.0,0.0,17798831.0,3915743.0
+3,P-10085,PLT-JAM,Jamshedpur Components,Piston,A,PLN-09,Henderson Ramirez and Lewis,India,Domestic,OVERSIZED_MOQ,moq,HIGH,4872,662,16367196.0,0.0,0.0,0.0,16367196.0,3600783.0
+4,P-10310,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-01,Arroyo Miller and Tucker,Poland,Europe,OVERSIZED_MOQ,moq,HIGH,2349,429,16311869.0,0.0,0.0,0.0,16311869.0,3588611.0
+5,P-10310,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-01,Arroyo Miller and Tucker,Poland,Europe,WRONG_LOT_SIZE,lot_size,HIGH,1435,214,16311869.0,0.0,0.0,0.0,16311869.0,3588611.0
+6,P-10289,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-10,Anderson Group,Czechia,Europe,OVERSIZED_MOQ,moq,HIGH,912,137,15502701.0,0.0,0.0,0.0,15502701.0,3410594.0
+7,P-10465,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-05,Dyer Potter and Mack,Germany,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,159,385,0.0,0.0,1035000.0,9111269.0,10146269.0,0.0
+8,P-10008,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-01,Harris Collins and Carney,China,APAC,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,176,376,0.0,0.0,520000.0,8138005.0,8658005.0,0.0
+9,P-10371,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-02,Baker and Sons,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,1092,126,8384148.0,0.0,0.0,0.0,8384148.0,1844512.0
+10,P-10398,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-07,Rodriguez Figueroa and Sanchez,India,Domestic,OVERSIZED_MOQ,moq,HIGH,639,138,8096638.0,0.0,0.0,0.0,8096638.0,1781260.0
+11,P-10286,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,Allen-Allen,Poland,Europe,OVERSIZED_MOQ,moq,HIGH,1054,169,7927038.0,0.0,0.0,0.0,7927038.0,1743948.0
+12,P-10241,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-04,Snyder Campos and Callahan,Germany,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,89,222,0.0,0.0,990000.0,6034134.0,7024134.0,0.0
+13,P-10374,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-11,Johnston Sanchez and Kennedy,Mexico,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,40,108,0.0,0.0,1248000.0,5327752.0,6575752.0,0.0
+14,P-10301,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-07,Dudley Group,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,33,92,0.0,0.0,72000.0,6435562.0,6507562.0,0.0
+15,P-10142,PLT-PHA,Phaltan Megasite,Piston,A,PLN-03,Jones-Young,United States,Americas,WRONG_LOT_SIZE,lot_size,HIGH,2442,238,5574062.0,0.0,0.0,0.0,5574062.0,1226294.0
+16,P-10113,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-02,Burton Ltd,Germany,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,183,327,0.0,0.0,945000.0,4558795.0,5503795.0,0.0
+17,P-10253,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-09,Lee-Davis,Brazil,Americas,WRONG_LOT_SIZE,lot_size,HIGH,7498,850,5328855.0,0.0,0.0,0.0,5328855.0,1172348.0
+18,P-10097,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-09,Gomez-Jenkins,Turkey,EMEA,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,148,257,0.0,0.0,704000.0,4450737.0,5154737.0,0.0
+19,P-10113,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-12,Burton Ltd,Germany,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,119,244,0.0,0.0,1080000.0,3957288.0,5037288.0,0.0
+20,P-10317,PLT-PHA,Phaltan Megasite,Bearing,A,PLN-05,Anderson Group,Czechia,Europe,WRONG_LOT_SIZE,lot_size,HIGH,4966,510,4621666.0,0.0,0.0,0.0,4621666.0,1016767.0
+21,P-10232,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,Dyer Potter and Mack,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,36,64,0.0,0.0,1260000.0,3268430.0,4528430.0,0.0
+22,P-10466,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-11,Adams Zuniga and Wong,India,Domestic,OVERSIZED_MOQ,moq,HIGH,7290,1037,4420715.0,0.0,0.0,0.0,4420715.0,972557.0
+23,P-10338,PLT-PHA,Phaltan Megasite,Filter,A,PLN-10,Galloway-Wyatt,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,8988,947,3946948.0,0.0,0.0,0.0,3946948.0,868329.0
+24,P-10074,PLT-JAM,Jamshedpur Components,Valve,A,PLN-09,Arroyo Miller and Tucker,Poland,Europe,OVERSIZED_MOQ,moq,HIGH,10840,2003,3861062.0,0.0,0.0,0.0,3861062.0,849434.0
+25,P-10186,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-05,Blair PLC,India,Domestic,OVERSIZED_MOQ,moq,HIGH,4267,797,3856159.0,0.0,0.0,0.0,3856159.0,848355.0
+26,P-10280,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,Dudley Group,India,Domestic,OVERSIZED_MOQ,moq,HIGH,6582,883,3657305.0,0.0,0.0,0.0,3657305.0,804607.0
+27,P-10164,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-11,Rodriguez Figueroa and Sanchez,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,30,70,0.0,0.0,184000.0,3441949.0,3625949.0,0.0
+28,P-10371,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-02,Baker and Sons,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,82,150,0.0,0.0,168000.0,3389548.0,3557548.0,0.0
+29,P-10138,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-02,Harrell LLC,United Kingdom,Europe,OVERSIZED_MOQ,moq,HIGH,2144,382,3431724.0,0.0,0.0,0.0,3431724.0,754979.0
+30,P-10023,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-07,Washington Ryan and Cummings,Mexico,Americas,WRONG_LOT_SIZE,lot_size,HIGH,13093,1231,3075655.0,0.0,0.0,0.0,3075655.0,676644.0
+31,P-10042,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,Lee-Davis,Brazil,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,142,317,0.0,0.0,960000.0,2105268.0,3065268.0,0.0
+32,P-10086,PLT-PUN,Pune Engine Plant,Piston,A,PLN-12,Walker LLC,China,APAC,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,155,272,0.0,0.0,442000.0,2596973.0,3038973.0,0.0
+33,P-10256,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-05,Carlson-Cruz,Germany,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,238,567,0.0,0.0,1125000.0,1830531.0,2955531.0,0.0
+34,P-10319,PLT-PHA,Phaltan Megasite,Piston,A,PLN-05,Baker Mason and White,Italy,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,38,54,0.0,0.0,1440000.0,1467878.0,2907878.0,0.0
+35,P-10261,PLT-JAM,Jamshedpur Components,Oil Seal,B,PLN-10,Harris Collins and Carney,China,APAC,OVERSIZED_MOQ,moq,HIGH,12915,2005,2825254.0,0.0,0.0,0.0,2825254.0,621556.0
+36,P-10125,PLT-PHA,Phaltan Megasite,Valve,B,PLN-12,Allen-Allen,Poland,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,234,732,0.0,0.0,990000.0,1785342.0,2775342.0,0.0
+37,P-10428,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-04,Lee-Davis,Brazil,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,42,69,0.0,0.0,1440000.0,1311273.0,2751273.0,0.0
+38,P-10300,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-02,Wilkerson-Day,India,Domestic,OVERSIZED_MOQ,moq,HIGH,3778,619,2619285.0,0.0,0.0,0.0,2619285.0,576243.0
+39,P-10011,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,Walter Edwards and Rios,India,Domestic,OVERSIZED_MOQ,moq,HIGH,1717,363,2618683.0,0.0,0.0,0.0,2618683.0,576110.0
+40,P-10449,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-01,Jones Inc,United States,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,25,38,0.0,0.0,1392000.0,980572.0,2372572.0,0.0
+41,P-10180,PLT-JAM,Jamshedpur Components,Valve,A,PLN-08,Hickman Ltd,China,APAC,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,231,767,0.0,0.0,260000.0,1995809.0,2255809.0,0.0
+42,P-10407,PLT-PUN,Pune Engine Plant,Sensor,A,PLN-08,Lee-Davis,Brazil,Americas,WRONG_LOT_SIZE,lot_size,HIGH,1599,308,2222922.0,0.0,0.0,0.0,2222922.0,489043.0
+43,P-10328,PLT-PHA,Phaltan Megasite,Filter,C,PLN-06,Smith-Bowen,Italy,Europe,OVERSIZED_MOQ,moq,HIGH,4611,670,2158052.0,0.0,0.0,0.0,2158052.0,474771.0
+44,P-10473,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-10,Romero Gonzalez and Brooks,United Kingdom,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,32,43,0.0,0.0,1125000.0,1032998.0,2157998.0,0.0
+45,P-10412,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-09,Romero Gonzalez and Brooks,United Kingdom,Europe,WRONG_LOT_SIZE,lot_size,HIGH,6939,838,2077490.0,0.0,0.0,0.0,2077490.0,457048.0
+46,P-10492,PLT-PHA,Phaltan Megasite,Piston,A,PLN-08,Gray-Mayo,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,94,192,0.0,0.0,176000.0,1827992.0,2003992.0,0.0
+47,P-10129,PLT-PHA,Phaltan Megasite,Piston,A,PLN-04,Chapman and Sons,United States,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,61,129,0.0,0.0,816000.0,1176376.0,1992376.0,0.0
+48,P-10364,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-12,Jones-Young,United States,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,24,42,0.0,0.0,1536000.0,266598.0,1802598.0,0.0
+49,P-10314,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-10,Ferrell Rice and Maddox,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,24,42,0.0,0.0,1485000.0,308281.0,1793281.0,0.0
+50,P-10337,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,Robinson Jones and Welch,United States,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,22,35,0.0,0.0,1104000.0,622360.0,1726360.0,0.0
+51,P-10303,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-01,Galloway-Wyatt,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,1705,243,1644471.0,0.0,0.0,0.0,1644471.0,361784.0
+52,P-10050,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-04,Baker and Sons,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,2104,370,1636260.0,0.0,0.0,0.0,1636260.0,359977.0
+53,P-10279,PLT-PHA,Phaltan Megasite,Filter,C,PLN-05,Harris Collins and Carney,China,APAC,WRONG_LOT_SIZE,lot_size,HIGH,3934,366,1606732.0,0.0,0.0,0.0,1606732.0,353481.0
+54,P-10489,PLT-PUN,Pune Engine Plant,Piston,A,PLN-12,Rodriguez-Graham,Italy,Europe,STALE_LEAD_TIME,planned_lead_time_days,MEDIUM,46,60,0.0,0.0,90000.0,1516199.0,1606199.0,0.0
+55,P-10363,PLT-PHA,Phaltan Megasite,Valve,A,PLN-10,Harris Collins and Carney,China,APAC,STALE_LEAD_TIME,planned_lead_time_days,HIGH,28,45,0.0,0.0,780000.0,804785.0,1584785.0,0.0
+56,P-10272,PLT-JAM,Jamshedpur Components,Turbocharger,A,PLN-06,Reid Ferguson and Sanchez,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,13,30,0.0,0.0,152000.0,1385197.0,1537197.0,0.0
+57,P-10096,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,Harrell LLC,United Kingdom,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,25,40,0.0,0.0,1440000.0,57744.0,1497744.0,0.0
+58,P-10178,PLT-JAM,Jamshedpur Components,Sensor,C,PLN-03,George Group,France,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,33,72,0.0,0.0,1035000.0,409524.0,1444524.0,0.0
+59,P-10149,PLT-PUN,Pune Engine Plant,Valve,C,PLN-04,Snyder Campos and Callahan,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,38,57,0.0,0.0,1125000.0,317175.0,1442175.0,0.0
+60,P-10301,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-07,Dudley Group,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,13,22,0.0,0.0,72000.0,1363155.0,1435155.0,0.0
+61,P-10307,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-10,Dyer Potter and Mack,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,40,63,0.0,0.0,1350000.0,46868.0,1396868.0,0.0
+62,P-10483,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-01,Jones-Young,United States,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,332,596,0.0,0.0,1008000.0,387281.0,1395281.0,0.0
+63,P-10063,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-08,Harris Collins and Carney,China,APAC,OVERSIZED_MOQ,moq,HIGH,2545,440,1375933.0,0.0,0.0,0.0,1375933.0,302705.0
+64,P-10041,PLT-JAM,Jamshedpur Components,Turbocharger,C,PLN-02,Romero Gonzalez and Brooks,United Kingdom,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,27,43,0.0,0.0,1125000.0,236424.0,1361424.0,0.0
+65,P-10269,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-07,Jones Inc,United States,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,180,306,0.0,0.0,1104000.0,195139.0,1299139.0,0.0
+66,P-10101,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-07,Flowers Martin and Kelly,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,1053,122,1286073.0,0.0,0.0,0.0,1286073.0,282936.0
+67,P-10340,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-08,Davis and Sons,India,Domestic,OVERSIZED_MOQ,moq,HIGH,168,41,1269972.0,0.0,0.0,0.0,1269972.0,279394.0
+68,P-10143,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-12,Dyer Potter and Mack,Germany,Europe,OVERSIZED_MOQ,moq,HIGH,7939,1644,1236716.0,0.0,0.0,0.0,1236716.0,272077.0
+69,P-10136,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,Ross Robinson and Bright,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,32,79,0.0,0.0,192000.0,1032651.0,1224651.0,0.0
+70,P-10217,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-09,Frazier Inc,Germany,Europe,OVERSIZED_MOQ,moq,HIGH,8480,1619,1211035.0,0.0,0.0,0.0,1211035.0,266428.0
+71,P-10495,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-11,Rodriguez-Graham,Italy,Europe,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,455,842,0.0,0.0,472500.0,677743.0,1150243.0,0.0
+72,P-10004,PLT-PUN,Pune Engine Plant,Valve,A,PLN-02,James Group,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,163,441,0.0,0.0,144000.0,1003872.0,1147872.0,0.0
+73,P-10180,PLT-JAM,Jamshedpur Components,Valve,A,PLN-08,Hickman Ltd,China,APAC,STALE_LEAD_TIME,planned_lead_time_days,HIGH,21,34,0.0,0.0,260000.0,871305.0,1131305.0,0.0
+74,P-10445,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-12,Perez Inc,India,Domestic,OVERSIZED_MOQ,moq,HIGH,749,118,1099309.0,0.0,0.0,0.0,1099309.0,241848.0
+75,P-10204,PLT-PHA,Phaltan Megasite,Fuel Injector,B,PLN-08,Adams Zuniga and Wong,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,380,69,1082376.0,0.0,0.0,0.0,1082376.0,238123.0
+76,P-10468,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-05,Carlson-Cruz,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,27,40,0.0,0.0,945000.0,101076.0,1046076.0,0.0
+77,P-10377,PLT-JAM,Jamshedpur Components,Valve,C,PLN-06,Anderson Group,Czechia,Europe,WRONG_LOT_SIZE,lot_size,HIGH,1912,208,1044500.0,0.0,0.0,0.0,1044500.0,229790.0
+78,P-10458,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-02,Baker Mason and White,Italy,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,39,49,0.0,0.0,945000.0,59492.0,1004492.0,0.0
+79,P-10304,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,Wilkerson-Day,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,56,149,0.0,0.0,192000.0,786092.0,978092.0,0.0
+80,P-10453,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,Chapman and Sons,United States,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,229,396,0.0,0.0,816000.0,154149.0,970149.0,0.0
+81,P-10342,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-11,Baker and Sons,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,13,23,0.0,0.0,144000.0,784831.0,928831.0,0.0
+82,P-10096,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,Harrell LLC,United Kingdom,Europe,OVERSIZED_MOQ,moq,HIGH,4390,619,859713.0,0.0,0.0,0.0,859713.0,189137.0
+83,P-10283,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,Arroyo Miller and Tucker,Poland,Europe,WRONG_LOT_SIZE,lot_size,HIGH,11084,1079,817981.0,0.0,0.0,0.0,817981.0,179956.0
+84,P-10181,PLT-PHA,Phaltan Megasite,Sensor,C,PLN-03,Ryan PLC,United Kingdom,Europe,OVERSIZED_MOQ,moq,HIGH,551,96,767985.0,0.0,0.0,0.0,767985.0,168957.0
+85,P-10090,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-06,Morales-Jones,India,Domestic,WRONG_LOT_SIZE,lot_size,HIGH,158,32,765993.0,0.0,0.0,0.0,765993.0,168518.0
+86,P-10295,PLT-PUN,Pune Engine Plant,Filter,C,PLN-11,Jones Inc,United States,Americas,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,53,113,0.0,0.0,624000.0,107226.0,731226.0,0.0
+87,P-10146,PLT-PUN,Pune Engine Plant,Valve,A,PLN-02,Dudley Group,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,13,21,0.0,0.0,208000.0,498826.0,706826.0,0.0
+88,P-10134,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-05,Jones-Young,United States,Americas,OVERSIZED_MOQ,moq,HIGH,18438,2468,690543.0,0.0,0.0,0.0,690543.0,151919.0
+89,P-10255,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-07,Gomez-Jenkins,Turkey,EMEA,OVERSIZED_MOQ,moq,HIGH,9307,1989,659718.0,0.0,0.0,0.0,659718.0,145138.0
+90,P-10116,PLT-PHA,Phaltan Megasite,Valve,B,PLN-08,Ross Robinson and Bright,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,124,310,0.0,0.0,152000.0,485962.0,637962.0,0.0
+91,P-10139,PLT-PHA,Phaltan Megasite,Valve,C,PLN-04,Allen-Allen,Poland,Europe,WRONG_LOT_SIZE,lot_size,HIGH,1615,280,631898.0,0.0,0.0,0.0,631898.0,139017.0
+92,P-10377,PLT-PHA,Phaltan Megasite,Valve,C,PLN-04,Anderson Group,Czechia,Europe,WRONG_LOT_SIZE,lot_size,HIGH,1209,196,570425.0,0.0,0.0,0.0,570425.0,125494.0
+93,P-10201,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-12,Watts Robinson and Nguyen,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,5,8,0.0,0.0,184000.0,302860.0,486860.0,0.0
+94,P-10132,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,Baker Mason and White,Italy,Europe,WRONG_LOT_SIZE,lot_size,HIGH,4109,742,482974.0,0.0,0.0,0.0,482974.0,106254.0
+95,P-10495,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-11,Rodriguez-Graham,Italy,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,85,52,0.0,0.0,472500.0,0.0,472500.0,0.0
+96,P-10427,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-06,James Group,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,12,18,0.0,0.0,216000.0,244441.0,460441.0,0.0
+97,P-10162,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-12,Gardner Robinson and Lawrence,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,13,21,0.0,0.0,208000.0,198398.0,406398.0,0.0
+98,P-10469,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-07,Walker LLC,China,APAC,OVERSIZED_MOQ,moq,HIGH,402,70,405810.0,0.0,0.0,0.0,405810.0,89278.0
+99,P-10080,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-10,Blair PLC,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,10,16,0.0,0.0,200000.0,188939.0,388939.0,0.0
+100,P-10127,PLT-PUN,Pune Engine Plant,Piston,B,PLN-07,Blair PLC,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,10,15,0.0,0.0,240000.0,132403.0,372403.0,0.0
+101,P-10291,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-01,Morales-Jones,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,8,15,0.0,0.0,248000.0,113179.0,361179.0,0.0
+102,P-10368,PLT-PUN,Pune Engine Plant,Filter,C,PLN-03,Gomez-Jenkins,Turkey,EMEA,WRONG_LOT_SIZE,lot_size,HIGH,2949,347,359558.0,0.0,0.0,0.0,359558.0,79103.0
+103,P-10357,PLT-PUN,Pune Engine Plant,Sensor,C,PLN-06,Abbott-Munoz,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,27,54,0.0,0.0,168000.0,191485.0,359485.0,0.0
+104,P-10350,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-10,Reid Ferguson and Sanchez,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,8,12,0.0,0.0,192000.0,117760.0,309760.0,0.0
+105,P-10145,PLT-PUN,Pune Engine Plant,Gasket,B,PLN-07,Abbott-Munoz,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,6,9,0.0,0.0,232000.0,65105.0,297105.0,0.0
+106,P-10161,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-09,Ferrell Rice and Maddox,Germany,Europe,OVERSIZED_MOQ,moq,HIGH,2938,664,282908.0,0.0,0.0,0.0,282908.0,62240.0
+107,P-10249,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-10,Carlson-Cruz,Germany,Europe,STALE_LEAD_TIME,planned_lead_time_days,MEDIUM,33,40,0.0,0.0,45000.0,147167.0,192167.0,0.0
+108,P-10355,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-02,Blair PLC,India,Domestic,STALE_SAFETY_STOCK,safety_stock_qty,HIGH,39,97,0.0,0.0,168000.0,18778.0,186778.0,0.0
+109,P-10420,PLT-PUN,Pune Engine Plant,Turbocharger,B,PLN-01,Lee-Davis,Brazil,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,91,63,0.0,0.0,96000.0,0.0,96000.0,0.0
+110,P-10039,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,Romero Gonzalez and Brooks,United Kingdom,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,66,40,0.0,0.0,90000.0,0.0,90000.0,0.0
+111,P-10380,PLT-PUN,Pune Engine Plant,Bearing,C,PLN-04,Baker and Sons,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,MEDIUM,17,22,0.0,0.0,8000.0,66676.0,74676.0,0.0
+112,P-10185,PLT-PHA,Phaltan Megasite,Oil Seal,B,PLN-02,Doyle Ltd,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,MEDIUM,7,9,0.0,0.0,8000.0,49508.0,57508.0,0.0
+113,P-10049,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-03,Lee-Davis,Brazil,Americas,STALE_LEAD_TIME,planned_lead_time_days,MEDIUM,66,52,0.0,0.0,48000.0,0.0,48000.0,0.0
+114,P-10368,PLT-JAM,Jamshedpur Components,Filter,C,PLN-12,Gomez-Jenkins,Turkey,EMEA,STALE_LEAD_TIME,planned_lead_time_days,HIGH,56,39,0.0,0.0,32000.0,0.0,32000.0,0.0
+115,P-10118,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,Hickman Ltd,China,APAC,STALE_LEAD_TIME,planned_lead_time_days,HIGH,55,35,0.0,0.0,26000.0,0.0,26000.0,0.0
+116,P-10229,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-03,Blair PLC,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,23,16,0.0,0.0,24000.0,0.0,24000.0,0.0
+117,P-10347,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-04,Flowers Martin and Kelly,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,11,8,0.0,0.0,16000.0,0.0,16000.0,0.0
+118,P-10238,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-04,Blake and Sons,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,32,21,0.0,0.0,16000.0,0.0,16000.0,0.0
+119,P-10226,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-02,Hoffman Baker and Richards,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,12,9,0.0,0.0,16000.0,0.0,16000.0,0.0
+120,P-10389,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-09,Galloway-Wyatt,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,29,20,0.0,0.0,8000.0,0.0,8000.0,0.0
+121,P-10496,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-03,Johnston Sanchez and Kennedy,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+122,P-10120,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-01,Carlson-Cruz,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+123,P-10401,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-08,Flowers Martin and Kelly,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+124,P-10440,PLT-JAM,Jamshedpur Components,Filter,A,PLN-03,Robinson Jones and Welch,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+125,P-10060,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-07,Williams and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+126,P-10343,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-11,Ross Robinson and Bright,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,17,13,0.0,0.0,0.0,0.0,0.0,0.0
+127,P-10478,PLT-PUN,Pune Engine Plant,Piston,A,PLN-10,James Group,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+128,P-10282,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-01,Perez Inc,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+129,P-10194,PLT-JAM,Jamshedpur Components,Crankshaft,A,PLN-09,Flowers Martin and Kelly,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+130,P-10032,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-03,Blair PLC,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+131,P-10415,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-10,Washington Ryan and Cummings,Mexico,Americas,STALE_LEAD_TIME,planned_lead_time_days,HIGH,59,45,0.0,0.0,0.0,0.0,0.0,0.0
+132,P-10443,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,Romero Gonzalez and Brooks,United Kingdom,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+133,P-10382,PLT-PUN,Pune Engine Plant,Piston,A,PLN-07,Mcclure Ward and Lee,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+134,P-10065,PLT-JAM,Jamshedpur Components,Bearing,A,PLN-08,Anderson Group,Czechia,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+135,P-10081,PLT-PHA,Phaltan Megasite,Filter,B,PLN-07,Ross Robinson and Bright,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+136,P-10353,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-09,Arroyo Miller and Tucker,Poland,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+137,P-10230,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-10,Johnston Sanchez and Kennedy,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+138,P-10004,PLT-PHA,Phaltan Megasite,Valve,B,PLN-06,James Group,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+139,P-10427,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-06,James Group,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+140,P-10396,PLT-JAM,Jamshedpur Components,Bearing,B,PLN-08,George Group,France,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+141,P-10172,PLT-JAM,Jamshedpur Components,Sensor,A,PLN-01,Adams Zuniga and Wong,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,29,22,0.0,0.0,0.0,0.0,0.0,0.0
+142,P-10393,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-08,Blake and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+143,P-10317,PLT-PUN,Pune Engine Plant,Bearing,A,PLN-06,Anderson Group,Czechia,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+144,P-10046,PLT-PHA,Phaltan Megasite,Valve,B,PLN-07,Davis and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+145,P-10358,PLT-PUN,Pune Engine Plant,Sensor,B,PLN-08,Morales-Jones,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+146,P-10383,PLT-JAM,Jamshedpur Components,Piston,A,PLN-01,Smith-Bowen,Italy,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+147,P-10197,PLT-PHA,Phaltan Megasite,Crankshaft,A,PLN-05,Harris Collins and Carney,China,APAC,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+148,P-10055,PLT-JAM,Jamshedpur Components,Valve,B,PLN-12,Reid Ferguson and Sanchez,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+149,P-10064,PLT-PHA,Phaltan Megasite,Filter,B,PLN-04,Ryan PLC,United Kingdom,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+150,P-10047,PLT-JAM,Jamshedpur Components,Crankshaft,B,PLN-09,Smith-Bowen,Italy,Europe,STALE_LEAD_TIME,planned_lead_time_days,HIGH,85,56,0.0,0.0,0.0,0.0,0.0,0.0
+151,P-10084,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-05,Abbott-Munoz,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+152,P-10340,PLT-JAM,Jamshedpur Components,Turbocharger,B,PLN-03,Davis and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+153,P-10102,PLT-PUN,Pune Engine Plant,Filter,B,PLN-05,Adams Zuniga and Wong,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+154,P-10079,PLT-JAM,Jamshedpur Components,Valve,C,PLN-11,Baker and Sons,India,Domestic,STALE_LEAD_TIME,planned_lead_time_days,HIGH,29,21,0.0,0.0,0.0,0.0,0.0,0.0
+155,P-10102,PLT-PHA,Phaltan Megasite,Filter,B,PLN-08,Adams Zuniga and Wong,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+156,P-10219,PLT-PUN,Pune Engine Plant,Piston,A,PLN-06,Arnold Ltd,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+157,P-10150,PLT-PHA,Phaltan Megasite,Fuel Injector,A,PLN-01,Adams Zuniga and Wong,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+158,P-10329,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-02,Gray-Mayo,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+159,P-10176,PLT-PHA,Phaltan Megasite,Valve,B,PLN-07,Arroyo Miller and Tucker,Poland,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+160,P-10143,PLT-PUN,Pune Engine Plant,Oil Seal,B,PLN-08,Dyer Potter and Mack,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+161,P-10412,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-08,Romero Gonzalez and Brooks,United Kingdom,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+162,P-10411,PLT-JAM,Jamshedpur Components,Gasket,B,PLN-09,Galloway-Wyatt,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+163,P-10062,PLT-JAM,Jamshedpur Components,Filter,B,PLN-01,Snyder Campos and Callahan,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+164,P-10245,PLT-PHA,Phaltan Megasite,Sensor,B,PLN-07,Chapman and Sons,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+165,P-10104,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-07,Rodriguez Figueroa and Sanchez,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+166,P-10114,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-05,Ross Robinson and Bright,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+167,P-10367,PLT-PHA,Phaltan Megasite,Bearing,B,PLN-08,Dudley Group,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+168,P-10335,PLT-PHA,Phaltan Megasite,Gasket,B,PLN-11,Johnston Sanchez and Kennedy,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+169,P-10115,PLT-JAM,Jamshedpur Components,Sensor,B,PLN-01,Ross Robinson and Bright,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+170,P-10069,PLT-PHA,Phaltan Megasite,Filter,B,PLN-02,Morales-Jones,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+171,P-10471,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,Martin Rose and Obrien,China,APAC,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+172,P-10490,PLT-JAM,Jamshedpur Components,Valve,C,PLN-09,Snyder Campos and Callahan,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+173,P-10005,PLT-JAM,Jamshedpur Components,Filter,C,PLN-12,Davis and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+174,P-10166,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-06,Perez Inc,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+175,P-10278,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-03,Doyle Ltd,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+176,P-10076,PLT-PUN,Pune Engine Plant,Filter,C,PLN-07,Henderson Ramirez and Lewis,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+177,P-10117,PLT-JAM,Jamshedpur Components,Valve,C,PLN-10,Mcclain Miller and Henderson,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+178,P-10252,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-12,Dudley Group,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+179,P-10285,PLT-PUN,Pune Engine Plant,Filter,C,PLN-07,Abbott-Munoz,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+180,P-10152,PLT-PHA,Phaltan Megasite,Piston,A,PLN-02,Wilkerson-Day,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+181,P-10059,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-03,Robinson Jones and Welch,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+182,P-10477,PLT-JAM,Jamshedpur Components,Bearing,C,PLN-09,Abbott-Munoz,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+183,P-10221,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-11,Arnold Ltd,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+184,P-10498,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,Perez Inc,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+185,P-10237,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-07,Spence PLC,Czechia,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+186,P-10326,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-08,Watts Robinson and Nguyen,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+187,P-10408,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-10,Henderson Ramirez and Lewis,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+188,P-10406,PLT-PUN,Pune Engine Plant,Piston,A,PLN-01,Mcclain Miller and Henderson,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+189,P-10437,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-09,Robinson Jones and Welch,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+190,P-10275,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-09,Snyder Campos and Callahan,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+191,P-10387,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-03,Washington Ryan and Cummings,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+192,P-10058,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,Carlson-Cruz,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+193,P-10276,PLT-PUN,Pune Engine Plant,Oil Seal,C,PLN-06,Gardner Robinson and Lawrence,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+194,P-10051,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-08,George Group,France,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+195,P-10444,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,Robinson Jones and Welch,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+196,P-10035,PLT-JAM,Jamshedpur Components,Piston,A,PLN-11,George Group,France,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+197,P-10328,PLT-PUN,Pune Engine Plant,Filter,B,PLN-10,Smith-Bowen,Italy,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+198,P-10484,PLT-JAM,Jamshedpur Components,Valve,C,PLN-04,Jones-Young,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+199,P-10130,PLT-PHA,Phaltan Megasite,Oil Seal,C,PLN-06,Baker and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+200,P-10104,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-01,Rodriguez Figueroa and Sanchez,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+201,P-10414,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-11,Johnston Sanchez and Kennedy,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+202,P-10054,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-12,Lee-Davis,Brazil,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+203,P-10236,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-04,Burton Ltd,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+204,P-10451,PLT-JAM,Jamshedpur Components,Piston,A,PLN-04,Henderson Ramirez and Lewis,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+205,P-10263,PLT-PHA,Phaltan Megasite,Turbocharger,A,PLN-07,Lee-Davis,Brazil,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+206,P-10079,PLT-PHA,Phaltan Megasite,Valve,C,PLN-06,Baker and Sons,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+207,P-10444,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-08,Robinson Jones and Welch,United States,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+208,P-10410,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-08,Frazier Inc,Germany,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+209,P-10441,PLT-JAM,Jamshedpur Components,Gasket,C,PLN-05,Watts Robinson and Nguyen,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+210,P-10179,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-09,Ryan PLC,United Kingdom,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+211,P-10218,PLT-PHA,Phaltan Megasite,Gasket,C,PLN-10,Hoffman Baker and Richards,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+212,P-10160,PLT-PUN,Pune Engine Plant,Turbocharger,A,PLN-10,Rodriguez Figueroa and Sanchez,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+213,P-10500,PLT-JAM,Jamshedpur Components,Fuel Injector,A,PLN-02,Brooks Lam and Hayes,China,APAC,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+214,P-10422,PLT-PUN,Pune Engine Plant,Crankshaft,A,PLN-07,Martin Rose and Obrien,China,APAC,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+215,P-10386,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-08,Doyle Ltd,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+216,P-10343,PLT-PUN,Pune Engine Plant,Fuel Injector,A,PLN-05,Ross Robinson and Bright,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+217,P-10210,PLT-PUN,Pune Engine Plant,Gasket,C,PLN-05,Johnston Sanchez and Kennedy,Mexico,Americas,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+218,P-10457,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-08,Smith-Bowen,Italy,Europe,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+219,P-10007,PLT-JAM,Jamshedpur Components,Oil Seal,C,PLN-01,Abbott-Munoz,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+220,P-10266,PLT-PUN,Pune Engine Plant,Bearing,B,PLN-07,Adams Zuniga and Wong,India,Domestic,PFEP_INCOMPLETE,pfep_attributes,HIGH,incomplete,populate PFEP,0.0,0.0,0.0,0.0,0.0,0.0
+221,P-10279,PLT-JAM,Jamshedpur Components,Filter,B,PLN-04,Harris Collins and Carney,China,APAC,STALE_LEAD_TIME,planned_lead_time_days,HIGH,76,45,0.0,0.0,0.0,0.0,0.0,0.0
